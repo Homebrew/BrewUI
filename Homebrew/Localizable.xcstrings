@@ -4,16 +4,16 @@
     "Administrator password" : {
       "comment" : "Askpass: secure password field label",
       "localizations" : {
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Administratörslösenord"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "관리자 암호"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administratörslösenord"
           }
         }
       }
@@ -21,16 +21,16 @@
     "Authenticate" : {
       "comment" : "Askpass: submit the administrator password",
       "localizations" : {
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Autentisera"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "인증"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autentisera"
           }
         }
       }
@@ -44,6 +44,18 @@
             "value" : "Explora y busca %lld+ paquetes"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "패키지 %lld개 이상 둘러보기 및 검색"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bläddra bland och sök i %lld+ paket"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -54,18 +66,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "瀏覽並搜尋 %lld 多個套件"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bläddra bland och sök i %lld+ paket"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "패키지 %lld개 이상 둘러보기 및 검색"
           }
         }
       }
@@ -79,6 +79,18 @@
             "value" : "Explora o busca tus paquetes instalados"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치된 패키지 둘러보기 및 검색"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bläddra bland eller sök i dina installerade paket"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -90,34 +102,22 @@
             "state" : "translated",
             "value" : "瀏覽或搜尋已安裝的套件"
           }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bläddra bland eller sök i dina installerade paket"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치된 패키지 둘러보기 및 검색"
-          }
         }
       }
     },
     "Cancel" : {
       "comment" : "Askpass: cancel administrator authentication",
       "localizations" : {
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avbryt"
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "취소"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avbryt"
           }
         }
       }
@@ -131,6 +131,18 @@
             "value" : "Busca problemas en tu instalación de Homebrew"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 설치의 문제 확인"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrollera din installation av Homebrew efter problem"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -141,18 +153,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檢查 Homebrew 安裝是否有問題"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontrollera din installation av Homebrew efter problem"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew 설치의 문제 확인"
           }
         }
       }
@@ -172,6 +172,18 @@
             "value" : "Configuración"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구성"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguration"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -182,18 +194,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "配置"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Konfiguration"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "구성"
           }
         }
       }
@@ -213,6 +213,18 @@
             "value" : "Descubrir"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "둘러보기"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upptäck"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -223,18 +235,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "探索"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Upptäck"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "둘러보기"
           }
         }
       }
@@ -254,6 +254,18 @@
             "value" : "Doctor"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "진단"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagnostik"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -265,34 +277,22 @@
             "state" : "translated",
             "value" : "診斷"
           }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diagnostik"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "진단"
-          }
         }
       }
     },
     "Enter your password to allow this." : {
       "comment" : "Askpass: explains that the password allows the change",
       "localizations" : {
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ange ditt lösenord för att tillåta detta."
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "이 작업을 허용하려면 암호를 입력하세요."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ange ditt lösenord för att tillåta detta."
           }
         }
       }
@@ -306,6 +306,18 @@
             "value" : "Ocultar barra lateral"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바 가리기"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dölj sidofält"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -316,18 +328,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隱藏側邊欄"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dölj sidofält"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사이드바 가리기"
           }
         }
       }
@@ -341,6 +341,18 @@
             "value" : "Documentación de Homebrew"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 문서"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-dokumentation"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -351,18 +363,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrew 說明文件"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew-dokumentation"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew 문서"
           }
         }
       }
@@ -376,6 +376,18 @@
             "value" : "Entorno y diagnóstico de Homebrew"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 환경 및 진단 정보"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-miljö och diagnostik"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -387,34 +399,22 @@
             "state" : "translated",
             "value" : "Homebrew 環境與診斷資訊"
           }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew-miljö och diagnostik"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew 환경 및 진단 정보"
-          }
         }
       }
     },
     "Homebrew wants to make changes." : {
       "comment" : "Askpass: primary message, standard macOS authorization wording",
       "localizations" : {
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew vill göra ändringar."
-          }
-        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrew가 변경하려고 합니다."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew vill göra ändringar."
           }
         }
       }
@@ -434,6 +434,18 @@
             "value" : "Instalado"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치됨"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installerade"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -444,18 +456,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已安裝"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installerade"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치됨"
           }
         }
       }
@@ -469,6 +469,18 @@
             "value" : "OK"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확인"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -479,18 +491,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "好"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "확인"
           }
         }
       }
@@ -504,6 +504,18 @@
             "value" : "Informar de un problema…"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "문제 신고…"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapportera ett problem…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -514,18 +526,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "回報問題…"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rapportera ett problem…"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "문제 신고…"
           }
         }
       }
@@ -539,6 +539,18 @@
             "value" : "Revisa y actualiza paquetes desactualizados"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구버전 패키지 검토 및 업그레이드"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Granska och uppgradera inaktuella paket"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -550,17 +562,22 @@
             "state" : "translated",
             "value" : "檢視並升級可升級套件"
           }
+        }
+      }
+    },
+    "Save Brewfile…" : {
+      "comment" : "File menu: save the installed packages as a Brewfile",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brewfile 저장…"
+          }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Granska och uppgradera inaktuella paket"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "구버전 패키지 검토 및 업그레이드"
+            "value" : "Spara Brewfile…"
           }
         }
       }
@@ -568,6 +585,18 @@
     "Services" : {
       "comment" : "Sidebar: read-only Homebrew service inventory",
       "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "서비스"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tjänster"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -578,35 +607,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "服務"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tjänster"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "서비스"
-          }
-        }
-      }
-    },
-    "Save Brewfile…" : {
-      "comment" : "File menu: save the installed packages as a Brewfile",
-      "localizations" : {
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Spara Brewfile…"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brewfile 저장…"
           }
         }
       }
@@ -620,6 +620,18 @@
             "value" : "Mostrar barra lateral"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바 보기"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa sidofält"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -631,28 +643,29 @@
             "state" : "translated",
             "value" : "顯示側邊欄"
           }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visa sidofält"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사이드바 보기"
-          }
         }
       }
     },
     "The Homebrew app quit unexpectedly" : {
       "comment" : "Crash report dialog title",
+      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "La app de Homebrew se cerró inesperadamente"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 앱이 예기치 않게 종료되었습니다"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-appen avslutades oväntat"
           }
         },
         "zh-Hans" : {
@@ -666,18 +679,6 @@
             "state" : "translated",
             "value" : "Homebrew App 意外結束"
           }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew-appen avslutades oväntat"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew 앱이 예기치 않게 종료되었습니다"
-          }
         }
       }
     },
@@ -690,6 +691,18 @@
             "value" : "No se encuentra el asistente de actualización en esta compilación de la app de Homebrew."
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Homebrew 앱 빌드에 업그레이드 도우미가 없습니다."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgraderingshjälparen saknas i den här versionen av Homebrew-appen."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -700,18 +713,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這個版本的 Homebrew App 缺少升級輔助程式。"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uppgraderingshjälparen saknas i den här versionen av Homebrew-appen."
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 Homebrew 앱 빌드에 업그레이드 도우미가 없습니다."
           }
         }
       }
@@ -731,6 +732,18 @@
             "value" : "Actualizaciones"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업그레이드"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgraderingar"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -742,24 +755,24 @@
             "state" : "translated",
             "value" : "升級"
           }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uppgraderingar"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "업그레이드"
-          }
         }
       }
     },
     "View your Homebrew services" : {
       "comment" : "Window subtitle, read-only Services tab",
       "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 서비스 보기"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa dina tjänster i Homebrew"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -770,18 +783,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檢視你的 Homebrew 服務"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visa dina tjänster i Homebrew"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew 서비스 보기"
           }
         }
       }
@@ -795,6 +796,18 @@
             "value" : "Espera a que termine el comando de Homebrew en ejecución y luego actualiza la app de Homebrew."
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 중인 Homebrew 명령이 끝난 후 Homebrew 앱을 업그레이드하세요."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vänta tills det pågående Homebrew-kommandot är klart och uppgradera sedan Homebrew-appen."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -805,18 +818,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請等待執行中的 Homebrew 指令完成，再升級 Homebrew App。"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vänta tills det pågående Homebrew-kommandot är klart och uppgradera sedan Homebrew-appen."
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "실행 중인 Homebrew 명령이 끝난 후 Homebrew 앱을 업그레이드하세요."
           }
         }
       }
