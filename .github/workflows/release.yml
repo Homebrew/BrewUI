@@ -172,7 +172,7 @@ jobs:
 
           base=$(basename "$PKG_PATH")
           VERSION="${base#Homebrew-}"; VERSION="${VERSION%.pkg}"
-          if ! grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' <<<"$VERSION"; then
+          if ! grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' <<< "$VERSION"; then
             echo "::error::Could not parse a semver from artifact name '$base'."
             exit 1
           fi

@@ -121,11 +121,11 @@ jobs:
           BASIC_IDENTITIES=$(security find-identity -v -p basic "$KEYCHAIN_PATH" || true)
           echo "$CODESIGN_IDENTITIES"
           echo "$BASIC_IDENTITIES"
-          if ! grep -q "Developer ID Application" <<<"$CODESIGN_IDENTITIES"; then
+          if ! grep -q "Developer ID Application" <<< "$CODESIGN_IDENTITIES"; then
             echo "Missing Developer ID Application identity in imported keychain."
             exit 1
           fi
-          if ! grep -q "Developer ID Installer" <<<"$BASIC_IDENTITIES"; then
+          if ! grep -q "Developer ID Installer" <<< "$BASIC_IDENTITIES"; then
             echo "Missing Developer ID Installer identity in imported keychain."
             exit 1
           fi
