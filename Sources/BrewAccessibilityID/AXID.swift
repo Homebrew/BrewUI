@@ -67,6 +67,7 @@ public enum AXID: Hashable, Sendable {
     case cleanupCancelButton
     case cleanupDoneButton
     case cleanupPruneAllToggle
+    case cleanupWaitingNote
     /// A formula name or a path, whichever the row shows.
     case cleanupRow(name: String)
 
@@ -139,6 +140,7 @@ public enum AXID: Hashable, Sendable {
         case .cleanupCancelButton: "cleanup.cancel"
         case .cleanupDoneButton: "cleanup.done"
         case .cleanupPruneAllToggle: "cleanup.pruneAll"
+        case .cleanupWaitingNote: "cleanup.waiting"
         case let .cleanupRow(name): "cleanup.row.\(name)"
         case .brewNotFoundState: "brew.not.found"
         case .packageDetail: "package.detail"

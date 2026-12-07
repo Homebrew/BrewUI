@@ -247,6 +247,7 @@ struct CleanupSheet: View {
                 .font(.brewCallout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .fixedSize(horizontal: false, vertical: true)
+                .axid(.cleanupWaitingNote)
             }
             Spacer(minLength: 0)
             if viewModel.showsDoneButton {

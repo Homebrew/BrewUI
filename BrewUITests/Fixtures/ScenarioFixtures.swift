@@ -33,6 +33,8 @@ enum ScenarioFixtures {
             doctorHasIssuesFixtures()
         case .cleanupHasItems:
             cleanupHasItemsFixtures()
+        case .cleanupDuringUninstall:
+            cleanupDuringUninstallFixtures()
         case .discoverSearch:
             discoverSearchFixtures()
         case .catalogueServerError:
@@ -247,6 +249,21 @@ enum ScenarioFixtures {
             ==> This operation would free approximately 5.7MB of disk space.
             """,
         )
+        return set
+    }
+
+    /// Ticking *Remove all cached downloads* runs the `--prune=all` preview, which releases the uninstall.
+    private static func cleanupDuringUninstallFixtures() -> FixtureSet {
+        var set = installedBasicFixtures()
+        let preview = text(
+            """
+            Would remove: /fixtures/Caches/Homebrew/wget--1.24.5.arm64_sequoia.bottle.tar.gz (1.6MB)
+            ==> This operation would free approximately 1.6MB of disk space.
+            """,
+        )
+        set.brewFiles["cleanup_--dry-run.stdout"] = preview
+        set.brewFiles["cleanup_--dry-run_--prune=all.stdout"] = preview
+        set.brewFiles["uninstall_--formula_wget.hold-until"] = text("cleanup_--dry-run_--prune=all")
         return set
     }
 

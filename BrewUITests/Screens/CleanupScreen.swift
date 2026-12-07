@@ -39,6 +39,33 @@ struct CleanupScreen: Screen {
         return self
     }
 
+    /// Another command is running or queued, so Clean Up is held back and the sheet says why.
+    @discardableResult
+    func assertWaitsForOtherOperation(file: StaticString = #filePath, line: UInt = #line) -> Self {
+        BrewUIElement(app, .cleanupWaitingNote, in: root.element).waitToExist(file: file, line: line)
+        BrewUIButton(app, .cleanupButton, in: root.element).assertIsDisabled(file: file, line: line)
+        return self
+    }
+
+    /// Command timeout: the other operation finishes and reconciles, then the preview runs again.
+    @discardableResult
+    func assertCanCleanUp(
+        timeout: TimeInterval = BrewUITestTimeout.command,
+        file: StaticString = #filePath,
+        line: UInt = #line,
+    ) -> Self {
+        BrewUIButton(app, .cleanupButton, in: root.element).waitToBeEnabled(timeout: timeout, file: file, line: line)
+        BrewUIElement(app, .cleanupWaitingNote, in: root.element).assertDoesNotExist(file: file, line: line)
+        return self
+    }
+
+    /// Ticks *Remove all cached downloads*, which previews again with `--prune=all`.
+    @discardableResult
+    func removeAllCachedDownloads(file: StaticString = #filePath, line: UInt = #line) -> Self {
+        BrewUIButton(app, .cleanupPruneAllToggle, in: root.element).tap(file: file, line: line)
+        return self
+    }
+
     @discardableResult
     func cancel(file: StaticString = #filePath, line: UInt = #line) -> Self {
         BrewUIButton(app, .cleanupCancelButton, in: root.element).tap(file: file, line: line)

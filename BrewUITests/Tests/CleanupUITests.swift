@@ -19,6 +19,20 @@ final class CleanupUITests: BrewUITestCase {
             .assertIsClosed()
     }
 
+    /// Commands run one at a time, so Clean Up pressed now would run after the uninstall, against files
+    /// the preview never listed. The fixture holds the uninstall until the `--prune=all` preview runs.
+    @MainActor
+    func testWaitsForAnotherOperationBeforeCleaningUp() {
+        launch(.cleanupDuringUninstall)
+            .openDetail(for: "wget")
+            .uninstall()
+            .openCleanup()
+            .assertListsItem("/fixtures/Caches/Homebrew/wget--1.24.5.arm64_sequoia.bottle.tar.gz")
+            .assertWaitsForOtherOperation()
+            .removeAllCachedDownloads()
+            .assertCanCleanUp()
+    }
+
     @MainActor
     func testShowsCleanStateWhenThereIsNothingToRemove() {
         let installed = launch(.empty)

@@ -54,6 +54,25 @@ final class BrewUIButton: BrewUIElement {
         return self
     }
 
+    /// Waits, unlike ``assertIsEnabled(timeout:file:line:)``, for a button that enables once work finishes.
+    @discardableResult
+    func waitToBeEnabled(
+        timeout: TimeInterval = BrewUITestTimeout.default,
+        file: StaticString = #filePath,
+        line: UInt = #line,
+    ) -> Self {
+        let enabled = NSPredicate(format: "exists == true AND isEnabled == true")
+        let expectation = XCTNSPredicateExpectation(predicate: enabled, object: element)
+        XCTAssertEqual(
+            XCTWaiter().wait(for: [expectation], timeout: timeout),
+            .completed,
+            "Expected \(id.rawValue) to become enabled within \(timeout)s",
+            file: file,
+            line: line,
+        )
+        return self
+    }
+
     @discardableResult
     func assertIsDisabled(
         timeout: TimeInterval = BrewUITestTimeout.default,
