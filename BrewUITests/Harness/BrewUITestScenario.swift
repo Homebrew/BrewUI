@@ -22,6 +22,11 @@ enum BrewUITestScenario: String, CaseIterable {
     case installedLarge
     /// `brew doctor` reports warnings and exits non-zero, which is data rather than failure.
     case doctorHasIssues
+    /// `brew cleanup --dry-run` reports an unneeded formula and stale files.
+    case cleanupHasItems
+    /// `installedBasic`, plus a cleanup preview, with `brew uninstall wget` held until the
+    /// `--prune=all` preview runs, so Clean Up can be seen waiting for it.
+    case cleanupDuringUninstall
     /// Empty inventory with a populated catalogue, so Discover search has something to find.
     case discoverSearch
     /// The catalogue endpoint answers 500.
