@@ -70,6 +70,9 @@
     "This also uninstalls %@." : {
       "comment" : "Cleanup confirmation message; %@ is a comma-separated list of formula names"
     },
+    "Wait for the current operation to finish." : {
+      "comment" : "Clean Up sheet footer, beside the disabled Clean Up button, while another brew command runs or is queued"
+    },
     "brew cleanup found no old versions, stale downloads or unneeded dependencies." : {
       "comment" : "Cleanup empty state body"
     }

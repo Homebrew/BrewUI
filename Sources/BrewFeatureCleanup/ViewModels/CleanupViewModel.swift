@@ -28,6 +28,10 @@ final class CleanupViewModel {
     /// Adds `--prune=all` to both the preview and the run, so what runs is what was reviewed.
     private(set) var pruneAll = false
 
+    /// Unfinished mutations in the command center. Commands run one at a time, so Clean Up pressed now
+    /// would run after them, against files they changed since the preview.
+    private var otherOperations: Set<BrewOperationID> = []
+
     init(
         repository: any CleanupRepository,
         commandCenter: any BrewCommandCenter,
@@ -82,11 +86,18 @@ final class CleanupViewModel {
 
     /// Clean Up waits for a fresh, non-empty preview made with the same option, so the run matches what
     /// the sheet shows (apart from unreferenced downloads, which the dry run never lists). A failed refresh leaves a stale report on screen, so it blocks too.
+    /// So does another operation running or queued, which would change the files before Clean Up ran.
     var canCleanUp: Bool {
         presentation == .removable
             && !isRefreshing
             && repository.refreshFailure == nil
             && state.value?.pruneAll == pruneAll
+            && otherOperations.isEmpty
+    }
+
+    /// Explains a Clean Up held back by another operation, when there is something to clean up.
+    var isWaitingForOtherOperation: Bool {
+        presentation == .removable && !otherOperations.isEmpty
     }
 
     /// With nothing to remove the sheet offers only Done, rather than Cancel beside a dead Clean Up.
@@ -148,6 +159,26 @@ final class CleanupViewModel {
         }
         self.pruneAll = pruneAll
         await load()
+    }
+
+    /// Tracks unfinished mutations for the life of the sheet, and previews again once the last one
+    /// settles, since it may have left new old versions and downloads behind. Subscribes before taking
+    /// the snapshot, because the stream does not replay work already in flight.
+    func observeOtherOperations() async {
+        let stream = await commandCenter.allPhaseChanges()
+        let running = await commandCenter.runningPhases()
+        otherOperations.formUnion(running.filter(\.value.isUnfinishedMutation).keys)
+        for await (id, phase) in stream {
+            let wasWaiting = !otherOperations.isEmpty
+            if phase.isUnfinishedMutation {
+                otherOperations.insert(id)
+            } else {
+                otherOperations.remove(id)
+            }
+            if wasWaiting, otherOperations.isEmpty {
+                await load()
+            }
+        }
     }
 
     /// Runs `brew cleanup` as a maintenance operation, so it streams in the console and reconciles the

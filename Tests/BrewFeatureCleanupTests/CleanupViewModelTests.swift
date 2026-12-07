@@ -211,4 +211,143 @@ struct CleanupViewModelTests {
         let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.emptyReport))
         #expect(viewModel.cleanUp() == nil)
     }
+
+    // MARK: - Other operations
+
+    private static let upgradeAll = BrewOperationID.bulkUpgrade(.all)
+
+    @Test func `clean up waits for an operation already running when the sheet opens`() async {
+        let center = ControllableJobsCommandCenter()
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.report), commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+
+        await Self.waitUntil { viewModel.isWaitingForOtherOperation }
+
+        #expect(!viewModel.canCleanUp)
+    }
+
+    @Test func `clean up waits for an operation queued while the sheet is open`() async {
+        let center = ControllableJobsCommandCenter()
+        let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.report), commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        await Self.waitUntil { viewModel.isWaitingForOtherOperation }
+
+        #expect(!viewModel.canCleanUp)
+    }
+
+    @Test func `the preview is checked again once the other operation finishes`() async {
+        let center = ControllableJobsCommandCenter()
+        let repository = StubCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        await center.emitPhase(id: Self.upgradeAll, phase: .idle)
+        await Self.waitUntil { !repository.loadedOptions.isEmpty }
+
+        #expect(repository.loadedOptions == [false])
+    }
+
+    /// The read-only `brew doctor` changes nothing the preview lists, so it never holds Clean Up back:
+    /// once the upgrade alone settles the preview re-checks and Clean Up is available again.
+    @Test func `a read-only operation does not hold clean up back`() async {
+        let center = ControllableJobsCommandCenter()
+        let repository = StubCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+        let doctor = BrewOperationID.maintenance(token: "doctor", displayCommand: "brew doctor")
+
+        await center.emitPhase(id: doctor, phase: .running(.doctorRead))
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        await center.emitPhase(id: Self.upgradeAll, phase: .idle)
+        await Self.waitUntil { !repository.loadedOptions.isEmpty }
+
+        #expect(viewModel.canCleanUp)
+    }
+
+    /// Against the real serial center: `brew doctor` holds the queue, so the upgrade submitted after it is
+    /// only queued when the sheet opens. Clean Up waits for both, then re-previews and becomes available.
+    @Test func `clean up waits for a queued upgrade on the real command center`() async throws {
+        let runner = HeldBrewCommandRunner()
+        let center = RecordingSerialBrewCommandCenter(executionContext: BrewCommandExecutionContext(
+            commandRunner: runner,
+            locator: BrewExecutableLocator(overrideURL: Self.brewURL),
+        ))
+        let doctor = Task { try await center.capture(BrewCommands.doctorRead(), id: .maintenance(token: "doctor", displayCommand: "brew doctor")) }
+        await Self.waitUntil { await runner.startedCount == 1 }
+        let upgrade = Task { try await center.perform(BrewCommands.bulkUpgrade(.all), id: Self.upgradeAll) }
+        await Self.waitUntil { await center.runningPhases()[Self.upgradeAll] != nil }
+        let repository = StubCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitUntil { viewModel.isWaitingForOtherOperation }
+        try #require(!viewModel.canCleanUp)
+
+        await runner.release()
+        _ = try await (doctor.value, upgrade.value)
+        await Self.waitUntil { !repository.loadedOptions.isEmpty }
+
+        #expect(viewModel.canCleanUp)
+    }
+
+    private static func waitUntil(_ condition: () async -> Bool) async {
+        for _ in 0 ..< 1000 {
+            if await condition() {
+                return
+            }
+            await Task.yield()
+        }
+    }
+
+    private static func waitForSubscriber(_ center: ControllableJobsCommandCenter) async {
+        for _ in 0 ..< 200 {
+            if await center.hasPhaseSubscriber() {
+                return
+            }
+            await Task.yield()
+        }
+    }
+
+    /// Yields until `condition` holds, with a bounded budget so a regression fails the caller's
+    /// assertion rather than hanging the suite.
+    private static func waitUntil(_ condition: () -> Bool) async {
+        for _ in 0 ..< 200 {
+            if condition() {
+                return
+            }
+            await Task.yield()
+        }
+    }
+}
+
+/// Holds every `brew` run until the test releases it, so a command can be kept in flight.
+private actor HeldBrewCommandRunner: BrewCommandRunning {
+    private(set) var startedCount = 0
+    private var isReleased = false
+    private var waiters: [CheckedContinuation<Void, Never>] = []
+
+    func run(executableURL _: URL, arguments _: [String], options _: BrewRunOptions) async throws -> CommandOutput {
+        startedCount += 1
+        if !isReleased {
+            await withCheckedContinuation { waiters.append($0) }
+        }
+        return CommandOutput(standardOutput: "", standardError: "", terminationStatus: 0)
+    }
+
+    func release() {
+        isReleased = true
+        waiters.forEach { $0.resume() }
+        waiters.removeAll()
+    }
 }

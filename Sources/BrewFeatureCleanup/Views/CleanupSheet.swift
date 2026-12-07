@@ -65,6 +65,9 @@ struct CleanupSheet: View {
         .task {
             await viewModel.load()
         }
+        .task {
+            await viewModel.observeOtherOperations()
+        }
     }
 
     private var pruneAllToggle: some View {
@@ -235,6 +238,16 @@ struct CleanupSheet: View {
 
     private var footer: some View {
         HStack(spacing: BrewSpacing.sm) {
+            if viewModel.isWaitingForOtherOperation {
+                Text(
+                    "Wait for the current operation to finish.",
+                    bundle: #bundle,
+                    comment: "Clean Up sheet footer, beside the disabled Clean Up button, while another brew command runs or is queued",
+                )
+                .font(.brewCallout)
+                .foregroundStyle(Color.brewTextSecondary)
+                .fixedSize(horizontal: false, vertical: true)
+            }
             Spacer(minLength: 0)
             if viewModel.showsDoneButton {
                 Button(String(localized: "Done", bundle: #bundle, comment: "Clean Up sheet: close when there is nothing to remove")) {
