@@ -9,6 +9,7 @@ import BrewCore
 import BrewRepositoryInterfaces
 import BrewServicesTestSupport
 import Foundation
+import Observation
 import Testing
 
 @MainActor
@@ -175,7 +176,7 @@ struct CleanupViewModelTests {
         let viewModel = Self.viewModel(repository: StubCleanupRepository(report: report), commandCenter: center)
         await viewModel.setPruneAll(true)
 
-        try await #require(viewModel.cleanUp()).value
+        try await #require(await viewModel.cleanUp()).value
 
         let entries = await center.recordedSubmitEntries
         #expect(entries.first?.id == .maintenance(token: "cleanup", displayCommand: "brew cleanup --prune=all"))
@@ -190,7 +191,7 @@ struct CleanupViewModelTests {
         let center = Self.recordingCenter(exitCode: 0)
         let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.report), commandCenter: center)
 
-        try await #require(viewModel.cleanUp()).value
+        try await #require(await viewModel.cleanUp()).value
 
         let entries = await center.recordedSubmitEntries
         #expect(entries.map(\.kind) == [.cleanup])
@@ -201,15 +202,15 @@ struct CleanupViewModelTests {
         let center = Self.recordingCenter(exitCode: 0)
         let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.cacheOnlyReport), commandCenter: center)
 
-        try await #require(viewModel.cleanUp()).value
+        try await #require(await viewModel.cleanUp()).value
 
         let entries = await center.recordedSubmitEntries
         #expect(entries.map(\.kind) == [.cleanup])
     }
 
-    @Test func `an empty report never runs brew cleanup`() {
+    @Test func `an empty report never runs brew cleanup`() async {
         let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.emptyReport))
-        #expect(viewModel.cleanUp() == nil)
+        #expect(await viewModel.cleanUp() == nil)
     }
 
     // MARK: - Other operations
@@ -317,6 +318,72 @@ struct CleanupViewModelTests {
         #expect(viewModel.canCleanUp)
     }
 
+    @Test func `a read-only operation finishing does not re-preview`() async {
+        let center = ControllableJobsCommandCenter()
+        let repository = StubCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+        let doctor = BrewOperationID.maintenance(token: "doctor", displayCommand: "brew doctor")
+
+        await center.emitPhase(id: doctor, phase: .running(.doctorRead))
+        await center.emitPhase(id: doctor, phase: .idle)
+        // Waits for a second re-preview, which only the doctor finishing could add.
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        await center.emitPhase(id: Self.upgradeAll, phase: .idle)
+        await Self.waitUntil { repository.reloadedOptions.count > 1 }
+
+        #expect(repository.reloadedOptions == [false])
+    }
+
+    /// The report on screen predates the operation until the fresh preview lands, even between the old
+    /// dry run finishing and the new one starting, when the repository is not refreshing.
+    @Test func `clean up waits for the preview that follows an operation`() async {
+        let center = ControllableJobsCommandCenter()
+        let repository = HeldReloadCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        await center.emitPhase(id: Self.upgradeAll, phase: .idle)
+        await Self.waitUntil { repository.reloadCount == 1 }
+
+        #expect(!viewModel.canCleanUp)
+        repository.releaseReloads()
+    }
+
+    @Test func `clean up returns once the preview that follows an operation lands`() async {
+        let center = ControllableJobsCommandCenter()
+        let repository = HeldReloadCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        await center.emitPhase(id: Self.upgradeAll, phase: .idle)
+        await Self.waitUntil { repository.reloadCount == 1 }
+        repository.releaseReloads()
+        await Self.waitUntil { viewModel.canCleanUp }
+
+        #expect(viewModel.canCleanUp)
+    }
+
+    /// An operation the observer has not consumed yet still holds the run back, and the sheet says why
+    /// instead of closing on a press that did nothing.
+    @Test func `pressing clean up checks the command center first`() async {
+        let center = ControllableJobsCommandCenter()
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.report), commandCenter: center)
+
+        let run = await viewModel.cleanUp()
+
+        #expect(run == nil && viewModel.isWaitingForOtherOperation)
+    }
+
     private static func waitUntil(_ condition: () async -> Bool) async {
         for _ in 0 ..< 1000 {
             if await condition() {
@@ -363,6 +430,33 @@ private actor HeldBrewCommandRunner: BrewCommandRunning {
 
     func release() {
         isReleased = true
+        waiters.forEach { $0.resume() }
+        waiters.removeAll()
+    }
+}
+
+/// Holds every `reload` until the test releases it, as a dry run that is still running would.
+@Observable
+@MainActor
+private final class HeldReloadCleanupRepository: CleanupRepository {
+    let state: LoadState<CleanupReport, any Error>
+    let refreshFailure: (any Error)? = nil
+    let isRefreshing = false
+    private(set) var reloadCount = 0
+    @ObservationIgnored private var waiters: [CheckedContinuation<Void, Never>] = []
+
+    init(report: CleanupReport) {
+        state = .loaded(report)
+    }
+
+    func load(pruneAll _: Bool) async {}
+
+    func reload(pruneAll _: Bool) async {
+        reloadCount += 1
+        await withCheckedContinuation { waiters.append($0) }
+    }
+
+    func releaseReloads() {
         waiters.forEach { $0.resume() }
         waiters.removeAll()
     }

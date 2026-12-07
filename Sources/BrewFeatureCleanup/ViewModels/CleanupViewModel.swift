@@ -32,6 +32,14 @@ final class CleanupViewModel {
     /// would run after them, against files they changed since the preview.
     private var otherOperations: Set<BrewOperationID> = []
 
+    /// Read-only operations seen running, so their finish is not mistaken for a mutation's.
+    @ObservationIgnored private var readOnlyOperations: Set<BrewOperationID> = []
+
+    /// Set from an operation settling until the preview started after it lands, since the report on
+    /// screen until then may predate it.
+    private var isAwaitingFreshPreview = false
+    @ObservationIgnored private var freshPreviewGeneration = 0
+
     init(
         repository: any CleanupRepository,
         commandCenter: any BrewCommandCenter,
@@ -86,13 +94,15 @@ final class CleanupViewModel {
 
     /// Clean Up waits for a fresh, non-empty preview made with the same option, so the run matches what
     /// the sheet shows (apart from unreferenced downloads, which the dry run never lists). A failed refresh leaves a stale report on screen, so it blocks too.
-    /// So does another operation running or queued, which would change the files before Clean Up ran.
+    /// So does another operation running or queued, which would change the files before Clean Up ran, and
+    /// the wait for the preview that follows one.
     var canCleanUp: Bool {
         presentation == .removable
             && !isRefreshing
             && repository.refreshFailure == nil
             && state.value?.pruneAll == pruneAll
             && otherOperations.isEmpty
+            && !isAwaitingFreshPreview
     }
 
     /// Explains a Clean Up held back by another operation, when there is something to clean up.
@@ -164,30 +174,59 @@ final class CleanupViewModel {
     /// Tracks unfinished mutations for the life of the sheet, and previews again whenever one settles
     /// with none left, since it may have left new old versions and downloads behind. Subscribes before
     /// taking the snapshot, because the stream does not replay work already in flight. An operation can
-    /// settle between the two, so a settle counts even when the snapshot never listed it.
+    /// settle between the two, so a settle counts even when the snapshot never listed it, unless it was
+    /// seen running as read-only.
     func observeOtherOperations() async {
         let stream = await commandCenter.allPhaseChanges()
         let running = await commandCenter.runningPhases()
         otherOperations.formUnion(running.filter(\.value.isUnfinishedMutation).keys)
+        readOnlyOperations.formUnion(running.filter { $0.value.activeKind?.isMutating == false }.keys)
         for await (id, phase) in stream {
             if phase.isUnfinishedMutation {
                 otherOperations.insert(id)
             } else {
                 otherOperations.remove(id)
             }
-            if phase.isSettled, otherOperations.isEmpty {
-                // A dry run already in flight may predate the change, so this one never joins it.
-                await repository.reload(pruneAll: pruneAll)
+            if phase.activeKind?.isMutating == false {
+                readOnlyOperations.insert(id)
+            } else if phase.isSettled, readOnlyOperations.remove(id) == nil, otherOperations.isEmpty {
+                requestFreshPreview()
             }
+        }
+    }
+
+    /// Runs apart from the observer, so phases that arrive meanwhile are still consumed and hold Clean Up
+    /// back. Only the latest request clears the wait, since an earlier preview may predate a later settle.
+    private func requestFreshPreview() {
+        isAwaitingFreshPreview = true
+        freshPreviewGeneration += 1
+        let generation = freshPreviewGeneration
+        let repository = repository
+        let pruneAll = pruneAll
+        Task { [weak self] in
+            // A dry run already in flight may predate the change, so this one never joins it.
+            await repository.reload(pruneAll: pruneAll)
+            guard let self, generation == freshPreviewGeneration else {
+                return
+            }
+            isAwaitingFreshPreview = false
         }
     }
 
     /// Runs `brew cleanup` as a maintenance operation, so it streams in the console and reconciles the
     /// installed inventory like any other mutation. The sheet closes as soon as it starts, so the console
     /// reports the outcome, including Homebrew's stderr when it fails.
+    ///
+    /// Asks the command center first, since a mutation may be queued that the observer has not consumed
+    /// yet. Returns `nil` without running when one is, recording it so the sheet stays open and says why.
     @discardableResult
-    func cleanUp() -> Task<Void, Never>? {
+    func cleanUp() async -> Task<Void, Never>? {
         guard canCleanUp else {
+            return nil
+        }
+        let unfinished = await commandCenter.runningPhases().filter(\.value.isUnfinishedMutation).keys
+        guard unfinished.isEmpty, canCleanUp else {
+            otherOperations.formUnion(unfinished)
             return nil
         }
         let command = commandFactory.cleanupCommand(pruneAll: pruneAll)

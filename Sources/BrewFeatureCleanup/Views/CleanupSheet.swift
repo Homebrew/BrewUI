@@ -264,8 +264,11 @@ struct CleanupSheet: View {
                 .axid(.cleanupCancelButton)
                 // Destructive and never the default action, so Return cannot remove anything by accident.
                 Button(String(localized: "Clean Up", bundle: #bundle, comment: "Cleanup: run brew cleanup"), role: .destructive) {
-                    viewModel.cleanUp()
-                    dismiss()
+                    Task {
+                        if await viewModel.cleanUp() != nil {
+                            dismiss()
+                        }
+                    }
                 }
                 .disabled(!viewModel.canCleanUp)
                 .axid(.cleanupButton)
