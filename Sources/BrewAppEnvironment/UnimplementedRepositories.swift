@@ -106,6 +106,10 @@ final class UnimplementedCleanupRepository: CleanupRepository {
     func load(pruneAll _: Bool) async {
         unimplemented()
     }
+
+    func reload(pruneAll _: Bool) async {
+        unimplemented()
+    }
 }
 
 @Observable

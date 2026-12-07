@@ -155,6 +155,22 @@ struct BrewCleanupRepositoryTests {
 
         #expect(await runner.runs == [Self.preview, Self.pruneAllPreview])
     }
+
+    /// A run already in flight may have read the cache before an upgrade wrote to it.
+    @Test func `a reload starts a new dry run rather than joining one in flight`() async {
+        let runner = GatedRunner()
+        let repository = BrewCleanupRepository(commandRunner: runner, locator: BrewExecutableLocator(overrideURL: Self.brewURL))
+        let load = Task { await repository.load(pruneAll: false) }
+        var started = runner.firstRunStarted.makeAsyncIterator()
+        _ = await started.next()
+        let reload = Task { await repository.reload(pruneAll: false) }
+        await Task.yield()
+        await runner.release()
+        await load.value
+        await reload.value
+
+        #expect(await runner.runs == [Self.preview, Self.preview])
+    }
 }
 
 /// Holds the first run until released and records the arguments of every run.

@@ -28,4 +28,8 @@ public protocol CleanupRepository: Observable, Sendable {
     /// Runs `brew cleanup --dry-run`, adding `--prune=all` when `pruneAll`, and updates ``state``.
     /// Concurrent calls for the same option share one run.
     func load(pruneAll: Bool) async
+
+    /// Like ``load(pruneAll:)``, but waits out any run in flight and then always starts a new one, so the
+    /// report reflects the world as it is when this is called rather than when an earlier run began.
+    func reload(pruneAll: Bool) async
 }

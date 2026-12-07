@@ -61,6 +61,17 @@ public final class BrewCleanupRepository: CleanupRepository {
         }
     }
 
+    public func reload(pruneAll: Bool) async {
+        while let running = inFlight {
+            await running.value
+            if inFlight == running {
+                inFlight = nil
+            }
+        }
+        // Nothing is in flight and nothing suspends before `load` starts its own run, so it never joins one.
+        await load(pruneAll: pruneAll)
+    }
+
     private func fetch(pruneAll: Bool) async {
         let showsSameOption = state.value?.pruneAll == pruneAll
         if showsSameOption {

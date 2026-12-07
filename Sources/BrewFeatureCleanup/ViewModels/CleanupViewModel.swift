@@ -161,22 +161,23 @@ final class CleanupViewModel {
         await load()
     }
 
-    /// Tracks unfinished mutations for the life of the sheet, and previews again once the last one
-    /// settles, since it may have left new old versions and downloads behind. Subscribes before taking
-    /// the snapshot, because the stream does not replay work already in flight.
+    /// Tracks unfinished mutations for the life of the sheet, and previews again whenever one settles
+    /// with none left, since it may have left new old versions and downloads behind. Subscribes before
+    /// taking the snapshot, because the stream does not replay work already in flight. An operation can
+    /// settle between the two, so a settle counts even when the snapshot never listed it.
     func observeOtherOperations() async {
         let stream = await commandCenter.allPhaseChanges()
         let running = await commandCenter.runningPhases()
         otherOperations.formUnion(running.filter(\.value.isUnfinishedMutation).keys)
         for await (id, phase) in stream {
-            let wasWaiting = !otherOperations.isEmpty
             if phase.isUnfinishedMutation {
                 otherOperations.insert(id)
             } else {
                 otherOperations.remove(id)
             }
-            if wasWaiting, otherOperations.isEmpty {
-                await load()
+            if phase.isSettled, otherOperations.isEmpty {
+                // A dry run already in flight may predate the change, so this one never joins it.
+                await repository.reload(pruneAll: pruneAll)
             }
         }
     }

@@ -251,9 +251,25 @@ struct CleanupViewModelTests {
 
         await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
         await center.emitPhase(id: Self.upgradeAll, phase: .idle)
-        await Self.waitUntil { !repository.loadedOptions.isEmpty }
+        await Self.waitUntil { !repository.reloadedOptions.isEmpty }
 
-        #expect(repository.loadedOptions == [false])
+        #expect(repository.reloadedOptions == [false])
+    }
+
+    /// An operation can settle after the sheet subscribes but before its snapshot, so the sheet sees it
+    /// finish without ever having seen it run. The preview may predate it, so it is checked again.
+    @Test func `an operation that settles before the snapshot still re-previews`() async {
+        let center = ControllableJobsCommandCenter()
+        let repository = StubCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+
+        await center.emitPhase(id: Self.upgradeAll, phase: .idle)
+        await Self.waitUntil { !repository.reloadedOptions.isEmpty }
+
+        #expect(repository.reloadedOptions == [false])
     }
 
     /// The read-only `brew doctor` changes nothing the preview lists, so it never holds Clean Up back:
@@ -270,7 +286,7 @@ struct CleanupViewModelTests {
         await center.emitPhase(id: doctor, phase: .running(.doctorRead))
         await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
         await center.emitPhase(id: Self.upgradeAll, phase: .idle)
-        await Self.waitUntil { !repository.loadedOptions.isEmpty }
+        await Self.waitUntil { !repository.reloadedOptions.isEmpty }
 
         #expect(viewModel.canCleanUp)
     }
@@ -296,7 +312,7 @@ struct CleanupViewModelTests {
 
         await runner.release()
         _ = try await (doctor.value, upgrade.value)
-        await Self.waitUntil { !repository.loadedOptions.isEmpty }
+        await Self.waitUntil { !repository.reloadedOptions.isEmpty }
 
         #expect(viewModel.canCleanUp)
     }
