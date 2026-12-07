@@ -258,6 +258,7 @@ struct CleanupSheet: View {
                 .axid(.cleanupDoneButton)
             } else {
                 Button(String(localized: "Cancel", bundle: #bundle, comment: "Clean Up sheet: close without removing anything"), role: .cancel) {
+                    viewModel.cancel()
                     dismiss()
                 }
                 .keyboardShortcut(.cancelAction)

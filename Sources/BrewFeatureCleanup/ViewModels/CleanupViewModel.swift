@@ -40,6 +40,9 @@ final class CleanupViewModel {
     private var isAwaitingFreshPreview = false
     @ObservationIgnored private var freshPreviewGeneration = 0
 
+    /// Set when the sheet closes, so a Clean Up press still checking the command center runs nothing.
+    @ObservationIgnored private var isCancelled = false
+
     init(
         repository: any CleanupRepository,
         commandCenter: any BrewCommandCenter,
@@ -201,15 +204,20 @@ final class CleanupViewModel {
         isAwaitingFreshPreview = true
         freshPreviewGeneration += 1
         let generation = freshPreviewGeneration
-        let repository = repository
-        let pruneAll = pruneAll
         Task { [weak self] in
-            // A dry run already in flight may predate the change, so this one never joins it.
-            await repository.reload(pruneAll: pruneAll)
-            guard let self, generation == freshPreviewGeneration else {
-                return
+            // Previews again if the option changed while it ran, so the report is for the option selected.
+            while let self {
+                let pruneAll = pruneAll
+                // A dry run already in flight may predate the change, so this one never joins it.
+                await repository.reload(pruneAll: pruneAll)
+                guard generation == freshPreviewGeneration else {
+                    return
+                }
+                if pruneAll == self.pruneAll {
+                    isAwaitingFreshPreview = false
+                    return
+                }
             }
-            isAwaitingFreshPreview = false
         }
     }
 
@@ -218,15 +226,15 @@ final class CleanupViewModel {
     /// reports the outcome, including Homebrew's stderr when it fails.
     ///
     /// Asks the command center first, since a mutation may be queued that the observer has not consumed
-    /// yet. Returns `nil` without running when one is, recording it so the sheet stays open and says why.
+    /// yet. Returns `nil` without running when one is, so the sheet stays open while the observer catches
+    /// up and shows why, or when the sheet closed while it asked.
     @discardableResult
     func cleanUp() async -> Task<Void, Never>? {
         guard canCleanUp else {
             return nil
         }
-        let unfinished = await commandCenter.runningPhases().filter(\.value.isUnfinishedMutation).keys
-        guard unfinished.isEmpty, canCleanUp else {
-            otherOperations.formUnion(unfinished)
+        let isOtherOperationUnfinished = await commandCenter.runningPhases().values.contains(where: \.isUnfinishedMutation)
+        guard !isOtherOperationUnfinished, !isCancelled, canCleanUp else {
             return nil
         }
         let command = commandFactory.cleanupCommand(pruneAll: pruneAll)
@@ -235,6 +243,11 @@ final class CleanupViewModel {
         return Task {
             try? await commandCenter.perform(command, id: operationID)
         }
+    }
+
+    /// The sheet is closing without cleaning up.
+    func cancel() {
+        isCancelled = true
     }
 
     private static func message(for error: any Error) -> String {

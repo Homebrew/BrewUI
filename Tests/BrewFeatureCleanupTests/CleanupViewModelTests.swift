@@ -372,16 +372,44 @@ struct CleanupViewModelTests {
         #expect(viewModel.canCleanUp)
     }
 
-    /// An operation the observer has not consumed yet still holds the run back, and the sheet says why
-    /// instead of closing on a press that did nothing.
+    /// An operation the observer has not consumed yet still holds the run back; the observer then shows why.
     @Test func `pressing clean up checks the command center first`() async {
         let center = ControllableJobsCommandCenter()
         await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
         let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.report), commandCenter: center)
 
-        let run = await viewModel.cleanUp()
+        #expect(await viewModel.cleanUp() == nil)
+    }
 
-        #expect(run == nil && viewModel.isWaitingForOtherOperation)
+    @Test func `cancelling while clean up checks the command center runs nothing`() async {
+        let center = Self.recordingCenter(exitCode: 0)
+        let viewModel = Self.viewModel(repository: StubCleanupRepository(report: Self.report), commandCenter: center)
+
+        let pending = Task { await viewModel.cleanUp() }
+        viewModel.cancel()
+        await pending.value?.value
+
+        #expect(await center.recordedSubmitEntries.isEmpty)
+    }
+
+    /// The option can change while the preview that follows an operation waits for a dry run in flight.
+    @Test func `the preview that follows an operation uses the option selected when it runs`() async {
+        let center = ControllableJobsCommandCenter()
+        let repository = HeldReloadCleanupRepository(report: Self.report)
+        let viewModel = Self.viewModel(repository: repository, commandCenter: center)
+        let observing = Task { await viewModel.observeOtherOperations() }
+        defer { observing.cancel() }
+        await Self.waitForSubscriber(center)
+
+        await center.emitPhase(id: Self.upgradeAll, phase: .running(.upgradeAll))
+        await center.emitPhase(id: Self.upgradeAll, phase: .idle)
+        await Self.waitUntil { repository.reloadCount == 1 }
+        await viewModel.setPruneAll(true)
+        repository.releaseReloads()
+        await Self.waitUntil { repository.reloadCount == 2 }
+        repository.releaseReloads()
+
+        #expect(repository.reloadedOptions.last == true)
     }
 
     private static func waitUntil(_ condition: () async -> Bool) async {
@@ -442,7 +470,11 @@ private final class HeldReloadCleanupRepository: CleanupRepository {
     let state: LoadState<CleanupReport, any Error>
     let refreshFailure: (any Error)? = nil
     let isRefreshing = false
-    private(set) var reloadCount = 0
+    private(set) var reloadedOptions: [Bool] = []
+    var reloadCount: Int {
+        reloadedOptions.count
+    }
+
     @ObservationIgnored private var waiters: [CheckedContinuation<Void, Never>] = []
 
     init(report: CleanupReport) {
@@ -451,8 +483,8 @@ private final class HeldReloadCleanupRepository: CleanupRepository {
 
     func load(pruneAll _: Bool) async {}
 
-    func reload(pruneAll _: Bool) async {
-        reloadCount += 1
+    func reload(pruneAll: Bool) async {
+        reloadedOptions.append(pruneAll)
         await withCheckedContinuation { waiters.append($0) }
     }
 
