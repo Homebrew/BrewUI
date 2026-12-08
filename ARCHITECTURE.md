@@ -133,11 +133,17 @@ See [zsh's startup-file documentation](https://zsh.sourceforge.io/Doc/Release/Fi
   data. Discover repositories enrich analytics through catalogue lookups.
 - Storage is namespaced as `<root>/sh.brew.app/…`. Rebuildable catalogue and analytics data belong in
   `~/Library/Caches`; transcripts belong in `~/Library/Logs`. Keep these roots separate by
-  recoverability. Crash reports are not written by the app: it reads the ones macOS writes to
-  `~/Library/Logs/DiagnosticReports` on the next launch and remembers the last one acknowledged.
+  recoverability.
 - The services repository caches the service inventory for the app lifetime. Services change outside
   the app, so the cache is shown immediately and re-read on each visit and app activation; a failed
   refresh keeps the cached data.
+- *Tools › Clean Up…* opens a sheet that runs `brew cleanup --dry-run` each time it opens, since installs
+  and upgrades change what is stale. The dry run changes nothing, so it runs outside the command centre
+  and the console and never waits behind a mutation. The cleanup repository parses only the line shapes
+  Homebrew prints and keeps Homebrew's own sizes; the sheet shows any other line verbatim as a partial
+  error. The sheet's Clean Up button runs `brew cleanup` with the same flags as the preview, so what
+  runs is what was reviewed, then closes and leaves the outcome to the console. Homebrew autoremoves
+  unneeded dependencies as part of `brew cleanup` unless `HOMEBREW_NO_AUTOREMOVE` is set.
 
 ## Self-upgrades and console
 

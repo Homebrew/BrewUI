@@ -13,7 +13,6 @@ let package = Package(
         .library(name: "BrewSelfUpgradeContract", targets: ["BrewSelfUpgradeContract"]),
         .library(name: "BrewSelfUpgradeHelperCore", targets: ["BrewSelfUpgradeHelperCore"]),
         .library(name: "BrewCore", targets: ["BrewCore"]),
-        .library(name: "BrewCrashReporting", targets: ["BrewCrashReporting"]),
         .library(name: "BrewUIComponents", targets: ["BrewUIComponents"]),
         .library(name: "BrewCLI", targets: ["BrewCLI"]),
         .library(name: "BrewNetworking", targets: ["BrewNetworking"]),
@@ -27,6 +26,7 @@ let package = Package(
         .library(name: "BrewFeatureSelfUpgrade", targets: ["BrewFeatureSelfUpgrade"]),
         .library(name: "BrewFeatureDiscover", targets: ["BrewFeatureDiscover"]),
         .library(name: "BrewFeatureDoctor", targets: ["BrewFeatureDoctor"]),
+        .library(name: "BrewFeatureCleanup", targets: ["BrewFeatureCleanup"]),
         .library(name: "BrewFeatureConfig", targets: ["BrewFeatureConfig"]),
         .library(name: "BrewFeatureServices", targets: ["BrewFeatureServices"]),
     ],
@@ -74,13 +74,6 @@ let package = Package(
         ),
         .target(
             name: "BrewCore",
-            swiftSettings: [
-                .defaultIsolation(nil),
-                .swiftLanguageMode(.v6),
-            ],
-        ),
-        .target(
-            name: "BrewCrashReporting",
             swiftSettings: [
                 .defaultIsolation(nil),
                 .swiftLanguageMode(.v6),
@@ -249,6 +242,23 @@ let package = Package(
             ],
         ),
         .target(
+            name: "BrewFeatureCleanup",
+            dependencies: [
+                "BrewAccessibilityID",
+                "BrewCore",
+                "BrewUIComponents",
+                "BrewRepositoryInterfaces",
+                "BrewAppEnvironment",
+            ],
+            resources: [
+                .process("Resources/Localizable.xcstrings"),
+            ],
+            swiftSettings: [
+                .defaultIsolation(MainActor.self),
+                .swiftLanguageMode(.v6),
+            ],
+        ),
+        .target(
             name: "BrewFeatureConfig",
             dependencies: [
                 "BrewAccessibilityID",
@@ -300,17 +310,6 @@ let package = Package(
         .testTarget(
             name: "BrewSelfUpgradeHelperCoreTests",
             dependencies: ["BrewSelfUpgradeHelperCore", "BrewCore"],
-            swiftSettings: [
-                .defaultIsolation(nil),
-                .swiftLanguageMode(.v6),
-            ],
-        ),
-        .testTarget(
-            name: "BrewCrashReportingTests",
-            dependencies: ["BrewCrashReporting"],
-            resources: [
-                .copy("Fixtures"),
-            ],
             swiftSettings: [
                 .defaultIsolation(nil),
                 .swiftLanguageMode(.v6),
@@ -437,6 +436,21 @@ let package = Package(
                 "BrewUIComponents",
                 "BrewRepositoryInterfaces",
                 "BrewRepositories",
+                "BrewCoreTestSupport",
+                "BrewServicesTestSupport",
+            ],
+            swiftSettings: [
+                .defaultIsolation(MainActor.self),
+                .swiftLanguageMode(.v6),
+            ],
+        ),
+        .testTarget(
+            name: "BrewFeatureCleanupTests",
+            dependencies: [
+                "BrewFeatureCleanup",
+                "BrewCLI",
+                "BrewCore",
+                "BrewRepositoryInterfaces",
                 "BrewCoreTestSupport",
                 "BrewServicesTestSupport",
             ],

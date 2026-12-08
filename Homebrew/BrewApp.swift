@@ -8,7 +8,6 @@
 import BrewAppEnvironment
 import BrewCLI
 import BrewCore
-import BrewCrashReporting
 import BrewFeatureConsole
 import BrewFeatureSelfUpgrade
 import BrewNetworking
@@ -22,12 +21,12 @@ import SwiftUI
 @main
 struct BrewApp: App {
     private static let documentationURL = URL(string: "https://docs.brew.sh/")!
-    private static let reportIssueURL = URL(string: "https://github.com/Homebrew/BrewUI/issues/new/choose")!
+    private static let reportIssueURL = URL(string: "https://github.com/Homebrew/BrewUI/issues/new?template=bug.yml")!
 
     @Environment(\.scenePhase) private var scenePhase
 
     private let commandCenter: SerialBrewCommandCenter
-    private let commandFactory: LiveBrewMutatingCommandFactory
+    private let commandFactory = LiveBrewMutatingCommandFactory()
     private let installedInventoryCache: InstalledInventoryCache
     private let catalogueCache: CatalogueCache
     private let discoverAnalyticsCache: DiscoverAnalyticsCache
@@ -38,9 +37,9 @@ struct BrewApp: App {
     private let catalogueRepository: BrewCatalogueRepository
     private let discoverPackagesRepository: BrewDiscoverPackagesRepository
     private let doctorRepository: BrewDoctorRepository
+    private let cleanupRepository: BrewCleanupRepository
     private let configRepository: BrewConfigRepository
     private let servicesRepository: BrewServicesRepository
-    private let crashReportController: CrashReportController
     private let selfUpgradeCoordinator: SelfUpgradeCoordinator
     #if DEBUG
         private let selfUpgradeDebugControl = SelfUpgradeDebugControl()
@@ -53,7 +52,6 @@ struct BrewApp: App {
         let uiTesting = BrewUITestingLaunchConfiguration.current()
         // Writes this run's fixture tree into the app's own temp directory, before anything reads it.
         let fixtures = Self.prepareUITestingProcess(uiTesting: uiTesting)
-        crashReportController = Self.makeCrashReportController(fixtures: fixtures)
         let selfUpgradeKeyPrefix = Self.defaultsKeyPrefix(base: "selfUpgrade", fixtures: fixtures)
         // Before the caches are built: `makeCatalogueCache` sweeps every `UITesting.`-prefixed default.
         let launchOutcome = SelfUpgradeLaunchNotice(defaultsKeyPrefix: selfUpgradeKeyPrefix).consume()
@@ -71,7 +69,6 @@ struct BrewApp: App {
         catalogueCache = catalogue
         discoverAnalyticsCache = discoverAnalytics
         commandCenter = center
-        commandFactory = LiveBrewMutatingCommandFactory()
         installedPackagesRepository = installedPackages
         installedPreferences = UserDefaultsInstalledPreferences(
             defaultsKeyPrefix: Self.defaultsKeyPrefix(base: "installed", fixtures: fixtures),
@@ -86,6 +83,7 @@ struct BrewApp: App {
             defaultsKeyPrefix: Self.defaultsKeyPrefix(base: "DiscoverAnalytics", fixtures: fixtures),
         )
         doctorRepository = BrewDoctorRepository(commandCenter: center, executionContext: executionContext)
+        cleanupRepository = BrewCleanupRepository(executionContext: executionContext)
         configRepository = BrewConfigRepository(executionContext: executionContext)
         servicesRepository = BrewServicesRepository(executionContext: executionContext, commandCenter: center)
 
@@ -120,6 +118,7 @@ struct BrewApp: App {
                 .environment(\.catalogueRepository, catalogueRepository)
                 .environment(\.discoverPackagesRepository, discoverPackagesRepository)
                 .environment(\.doctorRepository, doctorRepository)
+                .environment(\.cleanupRepository, cleanupRepository)
                 .environment(\.configRepository, configRepository)
                 .environment(\.servicesRepository, servicesRepository)
                 .environment(\.selfUpgradeCoordinator, selfUpgradeCoordinator)
@@ -145,7 +144,6 @@ struct BrewApp: App {
                     minWidth: BrewLayout.minWindowWidth,
                     minHeight: BrewLayout.minWindowHeight,
                 )
-                .crashReportSheet(controller: crashReportController)
         }
         .defaultSize(
             width: BrewLayout.defaultWindowWidth,
@@ -157,6 +155,7 @@ struct BrewApp: App {
             RefreshCommands()
             ConsoleCommands()
             BrewfileCommands()
+            ToolsCommands()
 
             // Replace the default "Homebrew Help" item (which points at a
             // non-existent help book) with a link to the online documentation.

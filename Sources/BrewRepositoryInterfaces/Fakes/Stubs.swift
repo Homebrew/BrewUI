@@ -139,6 +139,37 @@ public final class StubDoctorRepository: DoctorRepository {
     public func load(forceRefresh _: Bool) async {}
 }
 
+/// Observable cleanup repository preloaded with a fixed ``CleanupReport`` (or error) — for previews/tests.
+/// `load(pruneAll:)` and `reload(pruneAll:)` record the option they were asked for and otherwise leave the
+/// preset state alone.
+@Observable
+@MainActor
+public final class StubCleanupRepository: CleanupRepository {
+    public private(set) var state: LoadState<CleanupReport, any Error>
+    /// Settable so a test can leave a stale report on screen after a failed refresh.
+    public var refreshFailure: (any Error)?
+    /// Settable so a test can hold the report mid-refresh.
+    public var isRefreshing = false
+    public private(set) var loadedOptions: [Bool] = []
+    public private(set) var reloadedOptions: [Bool] = []
+
+    public init(report: CleanupReport) {
+        state = .loaded(report)
+    }
+
+    public init(error: any Error) {
+        state = .failed(error)
+    }
+
+    public func load(pruneAll: Bool) async {
+        loadedOptions.append(pruneAll)
+    }
+
+    public func reload(pruneAll: Bool) async {
+        reloadedOptions.append(pruneAll)
+    }
+}
+
 /// No-op command center for previews/tests: immediate, with no phase bookkeeping. Uses only BrewCore.
 public actor StubBrewCommandCenter: BrewCommandCenter {
     public init() {}
@@ -207,5 +238,9 @@ public struct StubMutatingCommandFactory: BrewMutatingCommandFactory {
 
     public func bundleDumpCommand(fileURL: URL) -> BrewCommand {
         BrewCommands.bundleDump(fileURL: fileURL)
+    }
+
+    public func cleanupCommand(pruneAll: Bool) -> BrewCommand {
+        BrewCommands.cleanup(pruneAll: pruneAll)
     }
 }
