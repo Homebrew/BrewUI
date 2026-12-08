@@ -194,7 +194,15 @@
       }
     },
     "Clean Up…" : {
-      "comment" : "Tools menu: preview and run brew cleanup"
+      "comment" : "Tools menu: preview and run brew cleanup",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリーンアップ…"
+          }
+        }
+      }
     },
     "Configuration" : {
       "comment" : "Sidebar: brew config and environment",
@@ -735,7 +743,15 @@
       }
     },
     "Tools" : {
-      "comment" : "Menu bar: occasional Homebrew maintenance commands"
+      "comment" : "Menu bar: occasional Homebrew maintenance commands",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツール"
+          }
+        }
+      }
     },
     "Upgrades" : {
       "comment" : "Sidebar: outdated packages",
