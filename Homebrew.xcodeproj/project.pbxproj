@@ -393,6 +393,7 @@
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				uk,
 				en,
 				"en-GB",
 				"zh-Hans",
