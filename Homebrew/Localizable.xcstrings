@@ -154,7 +154,7 @@
       }
     },
     "Cancel": {
-      "comment": "Askpass: cancel administrator authentication",
+      "comment": "Askpass: cancel administrator authentication\nCancel the current action",
       "localizations": {
         "ja": {
           "stringUnit": {
