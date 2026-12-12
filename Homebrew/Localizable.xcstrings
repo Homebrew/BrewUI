@@ -428,6 +428,9 @@
         }
       }
     },
+    "Homebrew can run code from this file. Continue only if you trust its source.\n\nFile: %@": {
+      "comment": "Brewfile install warning; the placeholder is the full path of the selected file"
+    },
     "Homebrew Documentation": {
       "comment": "Help menu",
       "localizations": {
@@ -550,6 +553,15 @@
           }
         }
       }
+    },
+    "Install": {
+      "comment": "Brewfile install confirmation button"
+    },
+    "Install from Brewfile…": {
+      "comment": "File menu: choose a Brewfile to install from"
+    },
+    "Install from this Brewfile?": {
+      "comment": "Brewfile install confirmation title"
     },
     "Installed": {
       "comment": "Sidebar: installed packages",
