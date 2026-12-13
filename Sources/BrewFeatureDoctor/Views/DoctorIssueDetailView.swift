@@ -53,7 +53,7 @@ struct DoctorIssueDetailView: View {
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             DoctorSeverityBadge(severity: item.severity)
             Text(item.title)
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
                 .textSelection(.enabled)
         }
@@ -79,7 +79,7 @@ struct DoctorIssueDetailView: View {
 
     private func proseView(lines: [String]) -> some View {
         Text(lines.joined(separator: "\n"))
-            .font(.brewBody)
+            .brewFont(.body)
             .foregroundStyle(Color.brewTextSecondary)
             .textSelection(.enabled)
     }
@@ -90,7 +90,7 @@ struct DoctorIssueDetailView: View {
     private func captionText(_ caption: String?) -> some View {
         if let caption {
             Text(caption)
-                .font(.brewBody)
+                .brewFont(.body)
                 .foregroundStyle(Color.brewTextSecondary)
                 .textSelection(.enabled)
         }
@@ -107,7 +107,7 @@ struct DoctorIssueDetailView: View {
                     bundle: #bundle,
                     comment: "Doctor fix note: the command needs sudo so it opens in Terminal",
                 ), systemImage: "lock.fill")
-                    .font(.brewCaption)
+                    .brewFont(.caption)
                     .foregroundStyle(Color.brewTextTertiary)
             }
             CommandBlockView(commands: steps.map(\.displayCommand))
@@ -140,7 +140,7 @@ struct DoctorIssueDetailView: View {
 
             if let fixError = viewModel.fixError(item) {
                 Text(fixError)
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewStatusError)
                     .textSelection(.enabled)
             }
@@ -155,7 +155,7 @@ struct DoctorIssueDetailView: View {
             VStack(alignment: .leading, spacing: BrewSpacing.xs) {
                 ForEach(items, id: \.self) { affected in
                     Text(affected)
-                        .font(.brewCode)
+                        .brewFont(.code)
                         .foregroundStyle(Color.brewTextPrimary)
                         .textSelection(.enabled)
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -196,7 +196,7 @@ private struct DoctorSeverityBadge: View {
     var body: some View {
         Label(DoctorSeverityStyle.displayName(severity),
               systemImage: DoctorSeverityStyle.icon(severity))
-            .font(.brewCaption.weight(.semibold))
+            .brewFont(.caption, weight: .semibold)
             .foregroundStyle(DoctorSeverityStyle.foreground(severity))
             .padding(.horizontal, BrewSpacing.sm)
             .padding(.vertical, BrewSpacing.xxs)
@@ -217,12 +217,12 @@ private struct DoctorLinkRow: View {
         case .action:
             Link(destination: link.url) {
                 Label(link.url.absoluteString, systemImage: "arrow.up.right.square.fill")
-                    .font(.brewCallout.weight(.semibold))
+                    .brewFont(.callout, weight: .semibold)
             }
         case .reference:
             Link(destination: link.url) {
                 Label(link.url.absoluteString, systemImage: "doc.text")
-                    .font(.brewCallout)
+                    .brewFont(.callout)
             }
         }
     }
@@ -233,10 +233,10 @@ struct DoctorDetailPlaceholder: View {
     var body: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             Text("No selection", bundle: #bundle, comment: "Doctor detail placeholder title when nothing is selected")
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
             Text("Run diagnostics, then choose an issue to see details and fixes.", bundle: #bundle, comment: "Doctor detail placeholder body when nothing is selected")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
             Spacer()
         }

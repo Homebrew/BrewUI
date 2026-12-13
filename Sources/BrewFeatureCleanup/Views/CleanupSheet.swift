@@ -50,7 +50,7 @@ struct CleanupSheet: View {
     var body: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.lg) {
             Text("Clean Up Homebrew", bundle: #bundle, comment: "Clean Up sheet title")
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
                 .accessibilityAddTraits(.isHeader)
             pruneAllToggle
@@ -77,7 +77,7 @@ struct CleanupSheet: View {
                 set: { pruneAll in Task { await viewModel.setPruneAll(pruneAll) } },
             )) {
                 Text("Remove all cached downloads", bundle: #bundle, comment: "Cleanup option: add --prune=all")
-                    .font(.brewCallout)
+                    .brewFont(.callout)
             }
             .toggleStyle(.checkbox)
             .disabled(viewModel.isPruneAllToggleDisabled)
@@ -87,7 +87,7 @@ struct CleanupSheet: View {
                 bundle: #bundle,
                 comment: "Cleanup option caption explaining --prune=all",
             )
-            .font(.brewCaption)
+            .brewFont(.caption)
             .foregroundStyle(Color.brewTextSecondary)
             .padding(.leading, BrewSpacing.lg + BrewSpacing.xs)
         }
@@ -117,14 +117,14 @@ struct CleanupSheet: View {
     private var cleanState: some View {
         VStack(spacing: BrewSpacing.md) {
             Image(systemName: "sparkles")
-                .font(.system(size: 44))
+                .brewScaledFont(size: 44)
                 .foregroundStyle(Color.brewStatusSuccess)
                 .accessibilityHidden(true)
             Text("Nothing to clean up", bundle: #bundle, comment: "Cleanup empty state title")
-                .font(.brewTitle3)
+                .brewFont(.title3)
                 .foregroundStyle(Color.brewTextPrimary)
             Text("brew cleanup found no old versions, stale downloads or unneeded dependencies.", bundle: #bundle, comment: "Cleanup empty state body")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .multilineTextAlignment(.center)
         }
@@ -137,7 +137,7 @@ struct CleanupSheet: View {
         VStack(alignment: .leading, spacing: BrewSpacing.md) {
             HStack(spacing: BrewSpacing.sm) {
                 Text(verbatim: viewModel.headline(for: report))
-                    .font(.brewTitle3)
+                    .brewFont(.title3)
                     .foregroundStyle(Color.brewTextPrimary)
                 if viewModel.isRefreshing {
                     refreshSpinner
@@ -149,7 +149,7 @@ struct CleanupSheet: View {
                 bundle: #bundle,
                 comment: "Clean Up sheet warning above the list of what will be removed",
             )
-            .font(.brewCallout)
+            .brewFont(.callout)
             .foregroundStyle(Color.brewTextSecondary)
             .fixedSize(horizontal: false, vertical: true)
             removalList(report: report)
@@ -177,7 +177,7 @@ struct CleanupSheet: View {
         if let message = viewModel.refreshFailureMessage {
             HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
                 Text(verbatim: message)
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewStatusError)
                     .textSelection(.enabled)
                 Button(String(localized: "Retry", bundle: #bundle, comment: "Clean Up: re-run the preview after a re-check failed")) {
@@ -217,7 +217,7 @@ struct CleanupSheet: View {
                 // Inside the scroll region: the message names every unneeded formula, so it can outgrow the sheet.
                 if let message = viewModel.uninstallMessage {
                     Text(verbatim: message)
-                        .font(.brewCallout)
+                        .brewFont(.callout)
                         .foregroundStyle(Color.brewTextSecondary)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -244,7 +244,7 @@ struct CleanupSheet: View {
                     bundle: #bundle,
                     comment: "Clean Up sheet footer, beside the disabled Clean Up button, while another brew command runs or is queued",
                 )
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .fixedSize(horizontal: false, vertical: true)
                 .axid(.cleanupWaitingNote)
@@ -288,12 +288,12 @@ private struct CleanupSection<Rows: View>: View {
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             VStack(alignment: .leading, spacing: BrewSpacing.xxs) {
                 Text(verbatim: title)
-                    .font(.brewSubheadline.weight(.semibold))
+                    .brewFont(.subheadline, weight: .semibold)
                     .foregroundStyle(Color.brewTextPrimary)
                     .accessibilityAddTraits(.isHeader)
                 if let caption {
                     Text(caption)
-                        .font(.brewCaption)
+                        .brewFont(.caption)
                         .foregroundStyle(Color.brewTextSecondary)
                 }
             }
@@ -319,10 +319,10 @@ private struct CleanupUnreadOutput: View {
             } icon: {
                 Image(systemName: "exclamationmark.triangle")
             }
-            .font(.brewCallout)
+            .brewFont(.callout)
             .foregroundStyle(Color.brewStatusWarning)
             Text(verbatim: lines.joined(separator: "\n"))
-                .font(.brewCode)
+                .brewFont(.code)
                 .foregroundStyle(Color.brewTextPrimary)
                 .textSelection(.enabled)
                 .fixedSize(horizontal: false, vertical: true)
@@ -338,14 +338,14 @@ private struct CleanupRow: View {
     var body: some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.md) {
             Text(verbatim: primary)
-                .font(.brewCode)
+                .brewFont(.code)
                 .foregroundStyle(Color.brewTextPrimary)
                 .textSelection(.enabled)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .fixedSize(horizontal: false, vertical: true)
             if let detail {
                 Text(verbatim: detail)
-                    .font(.brewCaption)
+                    .brewFont(.caption)
                     .foregroundStyle(Color.brewTextSecondary)
                     .monospacedDigit()
             }

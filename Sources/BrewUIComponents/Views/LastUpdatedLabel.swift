@@ -50,7 +50,7 @@ public struct LastUpdatedLabel: View {
                 bundle: #bundle,
                 comment: "Last-updated label: %1$@ is the lead phrase (e.g. “Last checked”), %2$@ the relative time",
             ))
-            .font(.brewCaption)
+            .brewFont(.caption)
             .foregroundStyle(Color.brewTextTertiary)
         }
     }

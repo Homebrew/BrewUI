@@ -48,7 +48,7 @@ public struct BrewActionButton: View {
             confirm()
         } label: {
             Label(appearance.title, systemImage: appearance.systemImage)
-                .font(.brewCaption)
+                .brewFont(.caption)
         }
         .buttonStyle(BrewActionButtonStyle(isHovered: isHovered))
         .onHover { isHovered = $0 }

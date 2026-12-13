@@ -570,6 +570,8 @@ The brew.sh site uses a clean sans-serif for prose and a monospaced font for all
 | `fontSize.code` | 12 | 18 | Terminal / command output (SF Mono) |
 | `fontSize.codeSmall` | 11 | 16 | Inline code references |
 
+Apply typography tokens with `.brewFont(_:weight:)` (defined in `Sources/BrewUIComponents/Theme/BrewFonts.swift`) rather than raw `.font(...)` modifiers so every text surface honours View menu text zoom (`⌘+`, `⌘=`, `⌘-` and `⌘0`) via `EnvironmentValues.brewTextScale`. Use `.brewScaledFont(size:weight:design:)` only for symbol sizes outside the type ramp.
+
 ---
 
 ### 4. Semantic colour tokens

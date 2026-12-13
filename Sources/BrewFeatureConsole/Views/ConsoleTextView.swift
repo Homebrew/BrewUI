@@ -23,6 +23,7 @@ struct ConsoleTextView: NSViewRepresentable {
 
     /// Stored rather than read off `context.environment`, so a flip is guaranteed to re-invoke the update.
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.brewTextScale) private var textScale
 
     func makeCoordinator() -> Coordinator {
         Coordinator()
@@ -71,9 +72,10 @@ struct ConsoleTextView: NSViewRepresentable {
         }
         let coordinator = context.coordinator
         // A different job, or a restyle of every line, is a re-render rather than an edit.
-        if coordinator.jobID != jobID || coordinator.colorScheme != colorScheme {
+        if coordinator.jobID != jobID || coordinator.colorScheme != colorScheme || coordinator.textScale != textScale {
             coordinator.jobID = jobID
             coordinator.colorScheme = colorScheme
+            coordinator.textScale = textScale
             coordinator.transcript = ConsoleTranscript()
             storage.setAttributedString(NSAttributedString())
         }
@@ -87,6 +89,7 @@ struct ConsoleTextView: NSViewRepresentable {
             with: ANSIConsoleText.attributed(
                 for: edit.lines,
                 standardErrorIsNormalOutput: standardErrorIsNormalOutput,
+                scale: textScale,
             ),
         )
         textView.selectedRanges = ConsoleTextSelection
@@ -100,6 +103,7 @@ struct ConsoleTextView: NSViewRepresentable {
         var transcript = ConsoleTranscript()
         var jobID: CommandJobID?
         var colorScheme: ColorScheme?
+        var textScale: CGFloat?
     }
 }
 

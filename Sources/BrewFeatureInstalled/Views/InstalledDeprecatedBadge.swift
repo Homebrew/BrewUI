@@ -19,7 +19,7 @@ struct InstalledDeprecatedBadge: View {
                 comment: "Installed deprecated status badge label",
             ),
         )
-        .font(.brewCaption2.weight(.semibold))
+        .brewFont(.caption2, weight: .semibold)
         .foregroundStyle(Color.brewTextOnBrand)
         .padding(.horizontal, BrewSpacing.sm)
         .padding(.vertical, BrewSpacing.xs)

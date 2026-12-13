@@ -25,6 +25,9 @@ struct BrewApp: App {
 
     @Environment(\.scenePhase) private var scenePhase
 
+    private let textSizeStorageKey: String
+    @AppStorage private var textSizeStep: Int
+
     private let commandCenter: SerialBrewCommandCenter
     private let commandFactory = LiveBrewMutatingCommandFactory()
     private let installedInventoryCache: InstalledInventoryCache
@@ -57,6 +60,7 @@ struct BrewApp: App {
         let launchOutcome = SelfUpgradeLaunchNotice(defaultsKeyPrefix: selfUpgradeKeyPrefix).consume()
         let catalogue = Self.makeCatalogueCache(fixtures: fixtures)
         let discoverAnalytics = Self.makeDiscoverAnalyticsCache(fixtures: fixtures)
+        (textSizeStorageKey, _textSizeStep) = Self.makeTextSizeStorage(fixtures: fixtures)
         // One context for every brew invocation: command center, installed inventory and `brew config`.
         let executionContext = Self.executionContext(uiTesting: uiTesting, fixtures: fixtures)
         let installedPackages = BrewInstalledPackagesRepository(executionContext: executionContext, cache: inventoryCache)
@@ -106,9 +110,34 @@ struct BrewApp: App {
         NSWindow.allowsAutomaticWindowTabbing = false
     }
 
+    /// Under `-uiTesting` the step lives under the run's prefixed key, isolated from the host user's setting.
+    private static func makeTextSizeStorage(
+        fixtures: BrewUITestingFixtureInstaller.Installation?,
+    ) -> (key: String, step: AppStorage<Int>) {
+        let key = defaultsKeyPrefix(base: BrewTextSize.storageKey, fixtures: fixtures)
+        return (key, AppStorage(wrappedValue: BrewTextSize.defaultStep, key))
+    }
+
     var body: some Scene {
+        let textSize = BrewTextSize(step: textSizeStep)
+        let textScale = textSize.scale
         WindowGroup {
             MainWindowView()
+                .environment(\.brewTextScale, textScale)
+                .font(BrewFontStyle.body.font(scale: textScale))
+                .background {
+                    // US and similar keyboards place `+` on `⇧=`, so also handle unshifted `⌘=`.
+                    Button {
+                        textSizeStep = textSize.bigger().step
+                    } label: {
+                        EmptyView()
+                    }
+                    .keyboardShortcut("=", modifiers: .command)
+                    .disabled(!textSize.canGrow)
+                    .accessibilityHidden(true)
+                    .frame(width: 0, height: 0)
+                    .opacity(0)
+                }
                 .environment(\.brewCommandCenter, commandCenter)
                 .environment(\.mutatingCommandFactory, commandFactory)
                 .environment(\.installedPackagesRepository, installedPackagesRepository)
@@ -153,6 +182,7 @@ struct BrewApp: App {
             SearchCommands()
             SidebarCommands()
             RefreshCommands()
+            TextSizeCommands(storageKey: textSizeStorageKey)
             ConsoleCommands()
             BrewfileCommands()
             ToolsCommands()

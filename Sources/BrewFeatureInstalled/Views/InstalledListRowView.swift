@@ -54,7 +54,7 @@ struct InstalledListRowView: View {
             titleRow(viewModel: viewModel)
             if viewModel.hasDescription {
                 Text(viewModel.descriptionText)
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewTextSecondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -69,7 +69,7 @@ struct InstalledListRowView: View {
     private func titleRow(viewModel: InstalledListRowViewModel) -> some View {
         HStack(spacing: BrewSpacing.sm) {
             Text(viewModel.name)
-                .font(.brewBodyEmphasized)
+                .brewFont(.bodyEmphasized)
                 .foregroundStyle(Color.brewTextPrimary)
                 .lineLimit(1)
 
@@ -80,7 +80,7 @@ struct InstalledListRowView: View {
             }
 
             Text(viewModel.kind.chrome.badgeLabel)
-                .font(.brewCaption2)
+                .brewFont(.caption2)
                 .foregroundStyle(accentColor(viewModel.kind.chrome.accent))
                 .padding(.horizontal, BrewSpacing.sm)
                 .padding(.vertical, BrewSpacing.xs)
@@ -111,7 +111,7 @@ struct InstalledListRowView: View {
             }
             if !viewModel.showsUpgradeAvailable, !viewModel.isDeprecated {
                 Image(systemName: "checkmark.circle.fill")
-                    .font(.body)
+                    .brewFont(.body)
                     .foregroundStyle(Color.brewStatusSuccess)
                     .help(String(localized: "Installed and up to date", bundle: #bundle, comment: "Installed list: tooltip on the up-to-date tick"))
             }
@@ -123,7 +123,7 @@ struct InstalledListRowView: View {
         switch viewModel.versionPresentation {
         case let .installed(version):
             Text(version)
-                .font(.brewCaption)
+                .brewFont(.caption)
                 .foregroundStyle(Color.brewTextTertiary)
         case let .upgrade(current, latest):
             HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.xs) {
@@ -134,7 +134,7 @@ struct InstalledListRowView: View {
                 Text(latest)
                     .foregroundStyle(Color.brewTextBrand)
             }
-            .font(.brewCaption)
+            .brewFont(.caption)
             .fixedSize(horizontal: false, vertical: true)
         }
     }

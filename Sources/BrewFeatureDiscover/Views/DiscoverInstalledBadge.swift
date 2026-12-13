@@ -14,7 +14,7 @@ struct DiscoverInstalledBadge: View {
                 ),
             )
         }
-        .font(.brewCaption2)
+        .brewFont(.caption2)
         .foregroundStyle(Color.brewStatusSuccess)
         .padding(.horizontal, BrewSpacing.sm)
         .padding(.vertical, BrewSpacing.xs)
