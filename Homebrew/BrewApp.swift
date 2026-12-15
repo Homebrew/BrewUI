@@ -25,7 +25,6 @@ struct BrewApp: App {
 
     @Environment(\.scenePhase) private var scenePhase
 
-    private let textSizeStorageKey: String
     @AppStorage private var textSizeStep: Int
 
     private let commandCenter: SerialBrewCommandCenter
@@ -60,7 +59,7 @@ struct BrewApp: App {
         let launchOutcome = SelfUpgradeLaunchNotice(defaultsKeyPrefix: selfUpgradeKeyPrefix).consume()
         let catalogue = Self.makeCatalogueCache(fixtures: fixtures)
         let discoverAnalytics = Self.makeDiscoverAnalyticsCache(fixtures: fixtures)
-        (textSizeStorageKey, _textSizeStep) = Self.makeTextSizeStorage(fixtures: fixtures)
+        _textSizeStep = Self.makeTextSizeStorage(fixtures: fixtures)
         // One context for every brew invocation: command center, installed inventory and `brew config`.
         let executionContext = Self.executionContext(uiTesting: uiTesting, fixtures: fixtures)
         let installedPackages = BrewInstalledPackagesRepository(executionContext: executionContext, cache: inventoryCache)
@@ -113,9 +112,8 @@ struct BrewApp: App {
     /// Under `-uiTesting` the step lives under the run's prefixed key, isolated from the host user's setting.
     private static func makeTextSizeStorage(
         fixtures: BrewUITestingFixtureInstaller.Installation?,
-    ) -> (key: String, step: AppStorage<Int>) {
-        let key = defaultsKeyPrefix(base: BrewTextSize.storageKey, fixtures: fixtures)
-        return (key, AppStorage(wrappedValue: BrewTextSize.defaultStep, key))
+    ) -> AppStorage<Int> {
+        AppStorage(wrappedValue: BrewTextSize.defaultStep, defaultsKeyPrefix(base: BrewTextSize.storageKey, fixtures: fixtures))
     }
 
     var body: some Scene {
@@ -182,7 +180,7 @@ struct BrewApp: App {
             SearchCommands()
             SidebarCommands()
             RefreshCommands()
-            TextSizeCommands(storageKey: textSizeStorageKey)
+            TextSizeCommands(step: $textSizeStep)
             ConsoleCommands()
             BrewfileCommands()
             ToolsCommands()

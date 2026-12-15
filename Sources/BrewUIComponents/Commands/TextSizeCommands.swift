@@ -7,14 +7,13 @@ import SwiftUI
 
 /// View menu commands for scaling app text (`⌘+`, `⌘-`, `⌘0`).
 ///
-/// The preference is app-wide (matching `ConsoleCommands`'s `autoExpandConsole`), so it reads and
-/// writes the persisted step directly via `@AppStorage`. Pass the UI-testing prefixed key under
-/// `-uiTesting` so test runs stay isolated from the host user's setting.
+/// The app owns the persisted step and passes it in, so the menu and the scaled content share one
+/// source of truth.
 public struct TextSizeCommands: Commands {
-    @AppStorage private var textSizeStep: Int
+    @Binding private var textSizeStep: Int
 
-    public init(storageKey: String = BrewTextSize.storageKey) {
-        _textSizeStep = AppStorage(wrappedValue: BrewTextSize.defaultStep, storageKey)
+    public init(step: Binding<Int>) {
+        _textSizeStep = step
     }
 
     private var textSize: BrewTextSize {
