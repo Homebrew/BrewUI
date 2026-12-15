@@ -37,4 +37,26 @@ struct BrewUIMenuItem {
         )
         element.click()
     }
+
+    /// Opens the menu, waits for the item to reach `enabled`, then closes the menu without choosing it.
+    func assertEnabled(
+        _ enabled: Bool,
+        timeout: TimeInterval = BrewUITestTimeout.default,
+        file: StaticString = #filePath,
+        line: UInt = #line,
+    ) {
+        app.menuBarItems[menu].click()
+        let state = NSPredicate(format: "exists == true AND isEnabled == %@", NSNumber(value: enabled))
+        let expectation = XCTNSPredicateExpectation(predicate: state, object: element)
+        let result = XCTWaiter().wait(for: [expectation], timeout: timeout)
+        app.typeKey(.escape, modifierFlags: [])
+        XCTAssertEqual(
+            result,
+            .completed,
+            "Expected \(menu) › \(item) to be \(enabled ? "enabled" : "disabled") within \(timeout)s\n"
+                + BrewUITestDiagnostics.report(for: app),
+            file: file,
+            line: line,
+        )
+    }
 }
