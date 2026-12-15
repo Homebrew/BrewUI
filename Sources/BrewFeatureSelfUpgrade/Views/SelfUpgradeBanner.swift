@@ -63,6 +63,8 @@ struct SelfUpgradeBannerContent: View {
 
     private var icon: some View {
         Image(systemName: "sparkles")
+            // Fixed so the glyph stays inside its 40pt badge at any text zoom.
+            // swiftlint:disable:next raw_font
             .font(.system(size: 20, weight: .semibold))
             .foregroundStyle(Color.brewTextOnBrand)
             .frame(width: 40, height: 40)

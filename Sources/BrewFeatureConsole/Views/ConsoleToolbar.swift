@@ -24,6 +24,8 @@ struct ConsoleToolbar: View {
                 expanded = false
             } label: {
                 Image(systemName: "chevron.down")
+                    // Fixed so the glyph stays inside its 18pt frame at any text zoom.
+                    // swiftlint:disable:next raw_font
                     .font(.system(size: 12, weight: .medium))
                     .foregroundStyle(Color.brewTextSecondary)
                     .frame(width: 18, height: 18)
@@ -125,6 +127,8 @@ private struct JobPill: View {
             if isHovered {
                 Button(action: onDismiss) {
                     Image(systemName: "xmark")
+                        // Fixed so the glyph stays inside its 14pt frame at any text zoom.
+                        // swiftlint:disable:next raw_font
                         .font(.system(size: 9, weight: .semibold))
                         .foregroundStyle(Color.brewTextSecondary)
                         .frame(width: 14, height: 14)

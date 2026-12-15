@@ -33,6 +33,8 @@ struct ConsoleStatusBar: View {
                 expanded.toggle()
             } label: {
                 Image(systemName: expanded ? "chevron.down" : "chevron.up")
+                    // Fixed so the glyph fits the status bar's fixed height at any text zoom.
+                    // swiftlint:disable:next raw_font
                     .font(.system(size: 11, weight: .medium))
                     .foregroundStyle(Color.brewTextSecondary)
             }

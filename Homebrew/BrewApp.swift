@@ -122,6 +122,8 @@ struct BrewApp: App {
         WindowGroup {
             MainWindowView()
                 .environment(\.brewTextScale, textScale)
+                // The scaled default for text that sets no token. `.brewFont` here would sit outside the scale it reads.
+                // swiftlint:disable:next raw_font
                 .font(BrewFontStyle.body.font(scale: textScale))
                 .background {
                     // US and similar keyboards place `+` on `⇧=`, so also handle unshifted `⌘=`.
