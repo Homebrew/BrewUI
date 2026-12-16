@@ -1372,6 +1372,9 @@
         }
       }
     },
+    "Include pinned (%lld)" : {
+      "comment" : "Upgrades tab checkbox showing pinned packages, which are never upgraded; %lld is how many"
+    },
     "Install reason" : {
       "comment" : "Package detail row: on request or as a dependency",
       "localizations" : {
@@ -2240,7 +2243,7 @@
       }
     },
     "Pinned" : {
-      "comment" : "Package detail row: brew pin",
+      "comment" : "Installed pinned status badge accessibility label\nPackage detail row: brew pin",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -2525,6 +2528,9 @@
           }
         }
       }
+    },
+    "Show pinned packages. Homebrew does not upgrade them until they are unpinned." : {
+      "comment" : "Upgrades tab: tooltip on the Include pinned checkbox"
     },
     "Showing %lld of %lld upgrades" : {
       "comment" : "Upgrades tab subtitle while filtering with at least one match",

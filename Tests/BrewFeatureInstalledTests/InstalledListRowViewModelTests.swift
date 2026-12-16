@@ -52,6 +52,14 @@ struct InstalledListRowViewModelTests {
         #expect(viewModel.name == "Visual Studio Code")
     }
 
+    @Test func `pinned package says so to VoiceOver`() {
+        let viewModel = InstalledListRowViewModel(
+            package: .fixture(name: "cmake", latestVersion: "2.0.0", outdated: true, pinned: true),
+            brewCommandCenter: NoopBrewCommandCenter.forTesting(),
+        )
+        #expect(viewModel.accessibilitySummary.contains("Pinned"))
+    }
+
     @Test func `deprecated package is not described as up to date`() {
         var package = InstalledBrewPackage.fixture(name: "youtube-dl")
         package.deprecated = true

@@ -23,8 +23,15 @@ struct UpgradesPackagesView: View {
 
             UpgradesHeaderView(viewModel: viewModel)
 
-            if viewModel.totalOutdatedCount > 0 {
-                scopePicker
+            if viewModel.totalOutdatedCount > 0 || viewModel.pinnedOutdatedCount > 0 {
+                HStack(spacing: BrewSpacing.md) {
+                    scopePicker
+                    if viewModel.pinnedOutdatedCount > 0 {
+                        includePinnedToggle
+                    }
+                }
+                .padding(.horizontal, BrewSpacing.lg)
+                .padding(.vertical, BrewSpacing.md)
                 Divider()
             }
 
@@ -63,8 +70,24 @@ struct UpgradesPackagesView: View {
         }
         .pickerStyle(.segmented)
         .labelsHidden()
-        .padding(.horizontal, BrewSpacing.lg)
-        .padding(.vertical, BrewSpacing.md)
+    }
+
+    /// Pinned packages are shown but never upgraded: `brew upgrade` skips them.
+    private var includePinnedToggle: some View {
+        Toggle(isOn: $viewModel.includePinned) {
+            Text(
+                "Include pinned (\(viewModel.pinnedOutdatedCount))",
+                bundle: #bundle,
+                comment: "Upgrades tab checkbox showing pinned packages, which are never upgraded; %lld is how many",
+            )
+        }
+        .toggleStyle(.checkbox)
+        .fixedSize()
+        .help(String(
+            localized: "Show pinned packages. Homebrew does not upgrade them until they are unpinned.",
+            bundle: #bundle,
+            comment: "Upgrades tab: tooltip on the Include pinned checkbox",
+        ))
     }
 
     private func upgradesList(_ content: InstalledPackagesContent) -> some View {
