@@ -26,29 +26,39 @@ struct DoctorView: View {
     }
 
     private var header: some View {
-        HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
-            VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-                Text("Doctor", bundle: #bundle, comment: "Doctor tab heading")
-                    .font(.brewTitle2)
-                    .foregroundStyle(Color.brewTextPrimary)
-                Text(viewModel.subtitle)
-                    .font(.brewSubheadline)
-                    .foregroundStyle(Color.brewTextSecondary)
-                if let lastCheckedAt = viewModel.lastCheckedAt {
-                    LastUpdatedLabel(lead: LocalizedStringResource(
-                        "Last checked",
-                        bundle: #bundle,
-                        comment: "Doctor header: lead-in before a relative time, e.g. “Last checked 5 minutes ago”",
-                    ), date: lastCheckedAt)
-                }
+        ViewThatFits(in: .horizontal) {
+            HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
+                headerSummary
+                headerControls
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            headerControls
+            VStack(alignment: .leading, spacing: BrewSpacing.sm) {
+                headerSummary
+                headerControls
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(BrewSpacing.lg)
         .accessibilityElement(children: .contain)
         .accessibilityHeading(.h1)
+    }
+
+    private var headerSummary: some View {
+        VStack(alignment: .leading, spacing: BrewSpacing.xs) {
+            Text("Doctor", bundle: #bundle, comment: "Doctor tab heading")
+                .font(.brewTitle2)
+                .foregroundStyle(Color.brewTextPrimary)
+            Text(viewModel.subtitle)
+                .font(.brewSubheadline)
+                .foregroundStyle(Color.brewTextSecondary)
+            if let lastCheckedAt = viewModel.lastCheckedAt {
+                LastUpdatedLabel(lead: LocalizedStringResource(
+                    "Last checked",
+                    bundle: #bundle,
+                    comment: "Doctor header: lead-in before a relative time, e.g. “Last checked 5 minutes ago”",
+                ), date: lastCheckedAt)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     @ViewBuilder
