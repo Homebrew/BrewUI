@@ -32,8 +32,9 @@ struct ConfigView: View {
     }
 
     private var header: some View {
-        HStack(spacing: BrewSpacing.sm) {
+        PaneHeader {
             Spacer(minLength: 0)
+        } actions: {
             Button(String(localized: "Copy report", bundle: #bundle, comment: "Configuration header: copy the diagnostic report"), systemImage: "doc.on.doc") {
                 copyReport()
             }

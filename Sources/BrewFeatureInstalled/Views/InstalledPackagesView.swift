@@ -21,21 +21,17 @@ struct InstalledPackagesView: View {
         VStack(alignment: .leading, spacing: 0) {
             packageListBanner()
 
-            VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-                Text("Your packages", bundle: #bundle, comment: "Installed tab heading")
-                    .font(.brewTitle2)
-                    .foregroundStyle(Color.brewTextPrimary)
+            PaneHeader(wrapsSummary: false) {
                 Text(viewModel.packageCountSubtitle)
-                    .font(.brewSubheadline)
-                    .foregroundStyle(Color.brewTextSecondary)
+                    .accessibilityLabel(Text("Your packages", bundle: #bundle, comment: "Installed tab heading"))
+                    .accessibilityValue(Text(viewModel.packageCountSubtitle))
+                    .accessibilityHeading(.h1)
+            } actions: {
+                hideDependenciesToggle
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(BrewSpacing.lg)
-            .accessibilityElement(children: .combine)
-            .accessibilityHeading(.h1)
 
             scopePicker
-            hideDependenciesToggle
             Divider()
 
             AsyncContentView(
@@ -73,8 +69,6 @@ struct InstalledPackagesView: View {
             .controlSize(.mini)
             .font(.brewSubheadline)
             .foregroundStyle(Color.brewTextSecondary)
-            .padding(.horizontal, BrewSpacing.lg)
-            .padding(.bottom, BrewSpacing.md)
             .axid(.installedHideDependenciesSwitch)
     }
 
