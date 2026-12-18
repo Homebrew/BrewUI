@@ -80,7 +80,7 @@ struct BrewfileImportModifier: ViewModifier {
 
     private func importBrewfile(_ result: Result<URL, any Error>) {
         switch result {
-        case .success(let url):
+        case let .success(url):
             let command = commandFactory.bundleInstallCommand(fileURL: url)
             let id = BrewOperationID(maintenanceToken: "bundleInstall", displayCommand: command.displayCommand)
             Task {
@@ -94,7 +94,7 @@ struct BrewfileImportModifier: ViewModifier {
                 // The console shows progress and the outcome, including partial failures.
                 try? await commandCenter.perform(command, id: id)
             }
-        case .failure(let error):
+        case let .failure(error):
             importErrorMessage = error.localizedDescription
             showsImportError = true
         }
