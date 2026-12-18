@@ -8,23 +8,24 @@ import BrewCore
 import BrewUIComponents
 import SwiftUI
 
-/// Top of the Upgrades tab: title, subtitle, the bulk `brew upgrade` command, and the action row.
 struct UpgradesHeaderView: View {
     let viewModel: UpgradesViewModel
 
     var body: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.md) {
-            VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-                Text("Available upgrades", bundle: #bundle, comment: "Upgrades tab heading")
-                    .font(.brewTitle2)
-                    .foregroundStyle(Color.brewTextPrimary)
+            PaneHeader {
                 Text(viewModel.outdatedSubtitle)
-                    .font(.brewSubheadline)
-                    .foregroundStyle(Color.brewTextSecondary)
+                    .accessibilityLabel(Text("Available upgrades", bundle: #bundle, comment: "Upgrades tab heading"))
+                    .accessibilityValue(Text(viewModel.outdatedSubtitle))
+                    .accessibilityHeading(.h1)
+            } actions: {
+                if viewModel.state.isLoaded {
+                    if viewModel.outdatedCount > 0 {
+                        upgradeAllButton
+                    }
+                    refreshButton
+                }
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .accessibilityElement(children: .combine)
-            .accessibilityHeading(.h1)
 
             if viewModel.state.isLoaded {
                 CommandBlockView(
@@ -32,23 +33,12 @@ struct UpgradesHeaderView: View {
                     summaryText: viewModel.bulkUpgradeSummary,
                 )
 
-                actionRow
+                if viewModel.outdatedCount == 0 {
+                    nothingToUpgradeIndicator
+                }
             }
         }
         .padding(BrewSpacing.lg)
-    }
-
-    private var actionRow: some View {
-        HStack(spacing: BrewSpacing.sm) {
-            if viewModel.outdatedCount > 0 {
-                upgradeAllButton
-            } else {
-                nothingToUpgradeIndicator
-            }
-            Spacer(minLength: 0)
-            refreshButton
-        }
-        .frame(height: BrewLayout.headerActionHeight)
     }
 
     private var upgradeAllButton: some View {

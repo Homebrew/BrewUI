@@ -81,22 +81,16 @@ struct ServicesView: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.md) {
-            VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-                Text("Services", bundle: #bundle, comment: "Services list heading")
-                    .font(.brewTitle2)
-                    .foregroundStyle(Color.brewTextPrimary)
-                if let subtitle = viewModel.runningServiceSubtitle {
-                    Text(subtitle).font(.brewSubheadline).foregroundStyle(Color.brewTextSecondary)
+            PaneHeader {
+                Group {
+                    if let subtitle = viewModel.runningServiceSubtitle {
+                        Text(subtitle)
+                    } else {
+                        Text("Services", bundle: #bundle, comment: "Services list heading")
+                    }
                 }
-            }
-            .accessibilityElement(children: .combine)
-            .accessibilityHeading(.h1)
-            CommandBlockView(
-                command: "brew services info --all --json",
-                summaryText: LocalizedStringResource("Shows services for the current user", bundle: #bundle, comment: "Services command: reads the current user inventory"),
-            )
-            HStack(spacing: BrewSpacing.sm) {
-                Spacer(minLength: 0)
+                .accessibilityHeading(.h1)
+            } actions: {
                 Button {
                     Task { await viewModel.refresh() }
                 } label: {
@@ -110,7 +104,10 @@ struct ServicesView: View {
                 .disabled(viewModel.isRefreshing)
                 .axid(.servicesRefreshButton)
             }
-            .frame(height: BrewLayout.headerActionHeight)
+            CommandBlockView(
+                command: "brew services info --all --json",
+                summaryText: LocalizedStringResource("Shows services for the current user", bundle: #bundle, comment: "Services command: reads the current user inventory"),
+            )
             if let message = viewModel.refreshFailure {
                 Text(message).foregroundStyle(Color.brewStatusError).textSelection(.enabled)
             }

@@ -126,25 +126,35 @@ struct DiscoverPackagesView: View {
     }
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-            Text(viewModel.paneHeading)
-                .font(.brewTitle2)
-                .foregroundStyle(Color.brewTextPrimary)
-            HStack(spacing: BrewSpacing.xs) {
-                if viewModel.showsSubtitleTrendIcon {
-                    Image(systemName: "chart.line.uptrend.xyaxis")
-                        .font(.brewSubheadline)
-                        .foregroundStyle(Color.brewTextBrand)
+        PaneHeader(wrapsSummary: false) {
+            VStack(alignment: .leading, spacing: BrewSpacing.xs) {
+                Text(viewModel.paneHeading)
+                if !viewModel.showsSubtitleTrendIcon {
+                    headerSubtitle
                 }
-                Text(viewModel.subtitleText)
-                    .font(.brewSubheadline)
-                    .foregroundStyle(
-                        viewModel.isSubtitleError ? Color.brewStatusError : Color.brewTextSecondary,
-                    )
+            }
+        } actions: {
+            if viewModel.showsSubtitleTrendIcon {
+                headerSubtitle
             }
         }
         .padding(BrewSpacing.lg)
         .accessibilityElement(children: .combine)
+    }
+
+    private var headerSubtitle: some View {
+        HStack(spacing: BrewSpacing.xs) {
+            if viewModel.showsSubtitleTrendIcon {
+                Image(systemName: "chart.line.uptrend.xyaxis")
+                    .font(.brewSubheadline)
+                    .foregroundStyle(Color.brewTextBrand)
+            }
+            Text(viewModel.subtitleText)
+                .font(.brewSubheadline)
+                .foregroundStyle(
+                    viewModel.isSubtitleError ? Color.brewStatusError : Color.brewTextSecondary,
+                )
+        }
     }
 
     /// Persistent kind filter, always visible (trending and results). Filters client-side; never refetches.

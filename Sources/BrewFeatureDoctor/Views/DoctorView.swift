@@ -26,14 +26,21 @@ struct DoctorView: View {
     }
 
     private var header: some View {
-        HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
-            VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-                Text("Doctor", bundle: #bundle, comment: "Doctor tab heading")
-                    .font(.brewTitle2)
-                    .foregroundStyle(Color.brewTextPrimary)
+        VStack(alignment: .leading, spacing: BrewSpacing.xs) {
+            PaneHeader {
                 Text(viewModel.subtitle)
-                    .font(.brewSubheadline)
-                    .foregroundStyle(Color.brewTextSecondary)
+                    .accessibilityLabel(Text("Doctor", bundle: #bundle, comment: "Doctor tab heading"))
+                    .accessibilityValue(Text(viewModel.subtitle))
+                    .accessibilityHeading(.h1)
+            } actions: {
+                headerControls
+            }
+            HStack(spacing: BrewSpacing.sm) {
+                if viewModel.isRefreshing {
+                    ProgressView()
+                        .controlSize(.small)
+                        .accessibilityLabel(String(localized: "Re-checking", bundle: #bundle, comment: "VoiceOver: Doctor re-check spinner"))
+                }
                 if let lastCheckedAt = viewModel.lastCheckedAt {
                     LastUpdatedLabel(lead: LocalizedStringResource(
                         "Last checked",
@@ -42,38 +49,24 @@ struct DoctorView: View {
                     ), date: lastCheckedAt)
                 }
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            headerControls
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
         .padding(BrewSpacing.lg)
         .accessibilityElement(children: .contain)
-        .accessibilityHeading(.h1)
     }
 
     @ViewBuilder
     private var headerControls: some View {
         if viewModel.showsHeaderControls {
-            HStack(spacing: BrewSpacing.sm) {
-                if viewModel.isRefreshing {
-                    ProgressView()
-                        .controlSize(.small)
-                        .accessibilityLabel(String(localized: "Re-checking", bundle: #bundle, comment: "VoiceOver: Doctor re-check spinner"))
+            if viewModel.rawDoctorOutput != nil {
+                Button(String(localized: "Copy output", bundle: #bundle, comment: "Doctor header: copy raw brew doctor output")) {
+                    viewModel.copyDoctorOutput()
                 }
-                if viewModel.rawDoctorOutput != nil {
-                    Button(String(localized: "Copy output", bundle: #bundle, comment: "Doctor header: copy raw brew doctor output")) {
-                        viewModel.copyDoctorOutput()
-                    }
-                    .controlSize(.small)
-                    .accessibilityLabel(String(localized: "Copy brew doctor output", bundle: #bundle, comment: "VoiceOver: Doctor copy-output button"))
-                }
-                Button(String(localized: "Run Again", bundle: #bundle, comment: "Doctor header: re-run brew doctor")) {
-                    Task { await viewModel.load(forceRefresh: true) }
-                }
-                .controlSize(.small)
-                .disabled(viewModel.isRefreshing)
+                .accessibilityLabel(String(localized: "Copy brew doctor output", bundle: #bundle, comment: "VoiceOver: Doctor copy-output button"))
             }
-            .fixedSize(horizontal: true, vertical: false)
+            Button(String(localized: "Run Again", bundle: #bundle, comment: "Doctor header: re-run brew doctor")) {
+                Task { await viewModel.load(forceRefresh: true) }
+            }
+            .disabled(viewModel.isRefreshing)
         }
     }
 
