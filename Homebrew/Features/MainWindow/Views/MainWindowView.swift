@@ -57,10 +57,7 @@ struct MainWindowView: View {
             \.saveBrewfile,
             SaveBrewfileAction(commandCenter: brewCommandCenter, commandFactory: mutatingCommandFactory),
         )
-        .focusedSceneValue(
-            \.installFromBrewfile,
-            InstallFromBrewfileAction(commandCenter: brewCommandCenter, commandFactory: mutatingCommandFactory),
-        )
+        .modifier(BrewfileImportModifier())
         .focusedSceneValue(\.showCleanup, ShowCleanupAction(isPresented: $showsCleanup))
         .sheet(isPresented: $showsCleanup) {
             CleanupSheetRoot()
