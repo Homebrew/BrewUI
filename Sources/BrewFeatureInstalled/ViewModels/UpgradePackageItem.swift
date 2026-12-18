@@ -16,7 +16,7 @@ struct UpgradePackageItem {
     }
 
     var showsUpgradeChrome: Bool {
-        package.outdated
+        package.isUpgradable
     }
 
     /// Copyable Terminal command for upgrading this package (`ARCHITECTURE.md` — transparency).

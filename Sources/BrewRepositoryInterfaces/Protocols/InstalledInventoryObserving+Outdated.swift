@@ -14,13 +14,14 @@ public extension InstalledInventoryObserving {
         (state.value ?? []).filter { !$0.isTheAppsOwnCask }
     }
 
+    /// Includes pinned packages, which `brew upgrade` skips.
     var outdatedPackages: [InstalledBrewPackage] {
         userManagedPackages.filter(\.outdated)
     }
 
-    /// Count for the sidebar badge / Upgrades subtitle.
+    /// Count for the sidebar badge / Upgrades subtitle: only what `brew upgrade` will act on.
     var outdatedCount: Int {
-        outdatedPackages.count
+        outdatedPackages.count(where: \.isUpgradable)
     }
 
     var isTheAppsOwnCaskOutdated: Bool {

@@ -127,4 +127,17 @@ struct BrewInfoJSONMappingTests {
         #expect(packages.first { $0.name == "docker" }?.deprecated == true)
         #expect(packages.first { $0.name == "alfred" }?.deprecated == false)
     }
+
+    @Test func `pinned casks keep the flag from brew info json`() throws {
+        let json = """
+        {
+          "formulae": [],
+          "casks": [{ "token": "cmake-app", "pinned": true }]
+        }
+        """
+
+        let payload = try JSONDecoder().decode(BrewInfoJSON.self, from: Data(json.utf8))
+
+        #expect(payload.installedPackages().first?.pinned == true)
+    }
 }

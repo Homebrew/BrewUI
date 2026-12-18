@@ -43,6 +43,7 @@ public extension InstalledBrewPackage {
         rubySourcePath: String? = nil,
         installedOnRequest: Bool = true,
         linkedKeg: String? = nil,
+        pinned: Bool = false,
     ) -> InstalledBrewPackage {
         InstalledBrewPackage(
             package: .fixture(
@@ -60,6 +61,7 @@ public extension InstalledBrewPackage {
             rubySourcePath: rubySourcePath,
             installedOnRequest: installedOnRequest,
             linkedKeg: linkedKeg,
+            pinned: pinned,
         )
     }
 }

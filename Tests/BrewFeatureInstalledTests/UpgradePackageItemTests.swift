@@ -32,6 +32,14 @@ struct UpgradePackageItemTests {
         #expect(!current.showsUpgradeChrome)
     }
 
+    /// `brew upgrade <pinned>` fails, so a pinned package offers no upgrade button.
+    @Test func `pinned outdated package shows no upgrade chrome`() {
+        let item = UpgradePackageItem(
+            package: InstalledBrewPackage.fixture(name: "cmake", latestVersion: "2.0.0", outdated: true, pinned: true),
+        )
+        #expect(!item.showsUpgradeChrome)
+    }
+
     @Test func `primary button title includes normalized version label`() {
         let item = UpgradePackageItem(
             package: InstalledBrewPackage.fixture(name: "wget", latestVersion: "2.0.0", outdated: true),

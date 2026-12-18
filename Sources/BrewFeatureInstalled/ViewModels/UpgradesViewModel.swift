@@ -37,6 +37,10 @@ final class UpgradesViewModel {
         }
     }
 
+    /// Shows pinned packages, which `brew upgrade` skips. They stay out of Upgrade All either way. Hiding a
+    /// selected pinned row needs no handling: `activeSelectedPackageID` falls back to the first visible row.
+    var includePinned = false
+
     private var selectedPackageID: InstalledBrewPackage.ID?
 
     private var runningIDs: Set<BrewOperationID> = []
@@ -53,7 +57,7 @@ final class UpgradesViewModel {
         case .loaded:
             .loaded(
                 Self.filteredContent(
-                    InstalledPackagesContent(packages: repository.outdatedPackages),
+                    InstalledPackagesContent(packages: repository.outdatedPackages.filter { includePinned || !$0.pinned }),
                     scope: scope,
                     query: searchQuery,
                 ),
@@ -69,17 +73,13 @@ final class UpgradesViewModel {
         return firstVisibleRowID()
     }
 
-    var outdatedCount: Int {
-        allRows.count
-    }
-
     /// Total installed package count from the underlying inventory, used by the
     /// "All N packages are at their latest versions." empty-state copy.
     var totalInstalledCount: Int {
         repository.userManagedPackages.count
     }
 
-    /// Outdated count from the underlying inventory, ignoring the active search.
+    /// Upgradable count from the underlying inventory, ignoring the active search and pinned packages.
     /// Lets the empty state distinguish "truly nothing to upgrade" from
     /// "nothing matched the search, but upgrades exist".
     var totalOutdatedCount: Int {
@@ -335,6 +335,20 @@ final class UpgradesViewModel {
 // MARK: - Upgrade action
 
 extension UpgradesViewModel {
+    /// Visible rows Upgrade All will act on; shown pinned rows are not among them.
+    var outdatedCount: Int {
+        upgradableRows.count
+    }
+
+    /// Drives the Include pinned toggle, which only appears when there is something to show.
+    var pinnedOutdatedCount: Int {
+        repository.outdatedPackages.count(where: \.pinned)
+    }
+
+    private var upgradableRows: [InstalledBrewPackage] {
+        allRows.filter(\.isUpgradable)
+    }
+
     /// Derived from the ``BrewUpgradeSelection`` ``upgradeAll()`` submits, so the shown command is what runs.
     var bulkUpgradeDisplayCommand: String {
         upgradeSelection.displayCommand
@@ -421,8 +435,8 @@ extension UpgradesViewModel {
     /// - A search narrows the batch to the visible rows by name (`brew upgrade git slack`).
     /// - Otherwise the scope picker maps to everything / `--formula` / `--cask`.
     var upgradeSelection: BrewUpgradeSelection {
-        if isSearchActive, !allRows.isEmpty {
-            return .explicit(allRows.map(\.upgradeName))
+        if isSearchActive, !upgradableRows.isEmpty {
+            return .explicit(upgradableRows.map(\.upgradeName))
         }
         let scoped: BrewUpgradeSelection = switch scope {
         case .all: .all
@@ -432,7 +446,7 @@ extension UpgradesViewModel {
         guard wouldSweepInTheAppsOwnCask(scoped) else {
             return scoped
         }
-        return .explicit(allRows.map(\.upgradeName))
+        return .explicit(upgradableRows.map(\.upgradeName))
     }
 
     /// `brew upgrade` and `brew upgrade --cask` name no packages, so they take the app's own cask with
@@ -447,7 +461,7 @@ extension UpgradesViewModel {
     /// selection is a no-op. The repository's completion observer reconciles inventory on running→idle,
     /// so finished rows drop from the list when the run completes.
     func upgradeAll() {
-        guard !allRows.isEmpty else {
+        guard !upgradableRows.isEmpty else {
             return
         }
         let selection = upgradeSelection
