@@ -12,7 +12,7 @@ struct ServiceActionsView: View {
         VStack(alignment: .leading, spacing: BrewSpacing.md) {
             if let restriction = item.restriction {
                 Text(restriction)
-                    .font(.brewCallout).foregroundStyle(Color.brewTextSecondary)
+                    .brewFont(.callout).foregroundStyle(Color.brewTextSecondary)
                     .axid(.serviceActionRestriction)
             } else {
                 CommandBlockView(commands: item.runtimeCommands, summaryText: item.runtimeSummary)

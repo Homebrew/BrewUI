@@ -46,10 +46,10 @@ public struct NoteCallout: View {
     public var body: some View {
         HStack(alignment: .top, spacing: BrewSpacing.sm) {
             Image(systemName: "info.circle.fill")
-                .font(.brewSubheadline)
+                .brewFont(.subheadline)
                 .foregroundStyle(tone.iconColor)
             text
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextPrimary)
                 .fixedSize(horizontal: false, vertical: true)
                 .textSelection(.enabled)

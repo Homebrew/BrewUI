@@ -41,7 +41,7 @@ struct SelfUpgradeBannerContent: View {
                     .padding(.top, BrewSpacing.sm)
                 if let failureMessage = coordinator.failureMessage {
                     Text(failureMessage)
-                        .font(.brewCaption)
+                        .brewFont(.caption)
                         .foregroundStyle(Color.brewStatusError)
                         .accessibilityLabel(String(localized: "Upgrade failed: \(failureMessage)", bundle: #bundle, comment: "VoiceOver: self-upgrade error; %@ is the error text"))
                 }
@@ -77,13 +77,13 @@ struct SelfUpgradeBannerContent: View {
         VStack(alignment: .leading, spacing: BrewSpacing.xxs) {
             // Not brand amber: it is 2.4:1 on this tint and barely legible at caption size.
             Text(presentation.eyebrow.uppercased())
-                .font(.brewCaption2.weight(.bold))
+                .brewFont(.caption2, weight: .bold)
                 .foregroundStyle(Color.brewTextPrimary)
             Text(presentation.bannerTitle)
-                .font(.brewSubheadline.weight(.semibold))
+                .brewFont(.subheadline, weight: .semibold)
                 .foregroundStyle(Color.brewTextPrimary)
             Text(presentation.versionSummary)
-                .font(.brewCaption)
+                .brewFont(.caption)
                 .foregroundStyle(Color.brewTextSecondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)

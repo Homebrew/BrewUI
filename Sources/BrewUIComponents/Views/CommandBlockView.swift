@@ -69,13 +69,13 @@ public struct CommandBlockView: View {
                     }
                 } label: {
                     Label(title ?? headerTitle, systemImage: isExpanded ? "chevron.down" : "chevron.right")
-                        .font(.brewCaption)
+                        .brewFont(.caption)
                         .foregroundStyle(Color.brewTextSecondary)
                 }
                 .buttonStyle(.plain)
             } else {
                 Label(title ?? headerTitle, systemImage: "terminal")
-                    .font(.brewCaption)
+                    .brewFont(.caption)
                     .foregroundStyle(Color.brewTextSecondary)
             }
             Spacer()
@@ -111,7 +111,7 @@ public struct CommandBlockView: View {
     private var commandsBlock: some View {
         if commands.count <= 1, let command = commands.first {
             Text(command)
-                .font(.brewCode)
+                .brewFont(.code)
                 .foregroundStyle(Color.brewTextPrimary)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(BrewSpacing.md)
@@ -122,10 +122,10 @@ public struct CommandBlockView: View {
                 ForEach(Array(commands.enumerated()), id: \.offset) { index, command in
                     HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
                         Text(verbatim: "\(index + 1).")
-                            .font(.brewCode)
+                            .brewFont(.code)
                             .foregroundStyle(Color.brewTextSecondary)
                         Text(command)
-                            .font(.brewCode)
+                            .brewFont(.code)
                             .foregroundStyle(Color.brewTextPrimary)
                             .textSelection(.enabled)
                     }
@@ -139,7 +139,7 @@ public struct CommandBlockView: View {
 
     private func footer(_ text: LocalizedStringResource) -> some View {
         Text(text)
-            .font(.brewCaption)
+            .brewFont(.caption)
             .foregroundStyle(Color.brewTextSecondary)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, BrewSpacing.md)

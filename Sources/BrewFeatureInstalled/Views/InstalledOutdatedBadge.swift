@@ -19,7 +19,7 @@ struct InstalledOutdatedBadge: View {
                 comment: "Installed outdated status badge label",
             ),
         )
-        .font(.brewCaption2)
+        .brewFont(.caption2)
         .foregroundStyle(Color.brewTextSecondary)
         .padding(.horizontal, BrewSpacing.sm)
         .padding(.vertical, BrewSpacing.xs)

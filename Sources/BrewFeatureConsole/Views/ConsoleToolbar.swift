@@ -48,7 +48,7 @@ struct ConsoleToolbar: View {
         let orderedJobs = viewModel.orderedJobs
         if orderedJobs.isEmpty {
             Text("No activity", bundle: #bundle, comment: "Console toolbar title when nothing has run")
-                .font(.system(.caption, design: .monospaced))
+                .brewFont(.codeSmall)
                 .foregroundStyle(Color.brewTextSecondary)
                 .padding(.leading, BrewSpacing.xs)
         } else {
@@ -112,7 +112,7 @@ private struct JobPill: View {
                 HStack(spacing: BrewSpacing.xs) {
                     ConsoleStatusDot(state: job.dotState)
                     Text(job.command)
-                        .font(.system(.caption, design: .monospaced))
+                        .brewFont(.codeSmall)
                         .foregroundStyle(isSelected ? Color.brewTextPrimary : Color.brewTextSecondary)
                         .lineLimit(1)
                         .truncationMode(.middle)
