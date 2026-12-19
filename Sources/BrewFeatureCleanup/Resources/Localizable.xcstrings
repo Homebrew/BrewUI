@@ -262,7 +262,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Les formules à l’origine de l’installation de ces dépendances n’en ont plus besoin."
+            "value" : "Ces formules ont été installées uniquement comme dépendances d’autres formules qui n’en ont plus besoin."
           }
         },
         "ja" : {

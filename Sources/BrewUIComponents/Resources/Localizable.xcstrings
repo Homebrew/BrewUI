@@ -842,7 +842,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Commande à exécuter dans Terminal"
+            "value" : "Commande Terminal"
           }
         },
         "es" : {
@@ -889,7 +889,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Commandes à exécuter dans Terminal"
+            "value" : "Commandes Terminal"
           }
         },
         "es" : {
