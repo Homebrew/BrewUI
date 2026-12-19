@@ -64,6 +64,14 @@ struct BrewCommandsTests {
         #expect(command.operationKind == .bundleDump)
     }
 
+    @Test func `bundleInstall preserves a file path with spaces and does not request upgrades or cleanup`() {
+        let command = BrewCommands.bundleInstall(fileURL: URL(fileURLWithPath: "/tmp/My Brewfile"))
+        #expect(command.arguments == ["bundle", "install", "--no-upgrade", "--file=/tmp/My Brewfile"])
+        #expect(command.operationKind == .bundleInstall)
+        #expect(command.operationKind.isMutating)
+        #expect(command.displayCommand == "brew bundle install --no-upgrade '--file=/tmp/My Brewfile'")
+    }
+
     @Test func `cleanup runs brew cleanup under cleanup`() {
         let command = BrewCommands.cleanup(pruneAll: false)
         #expect(command.arguments == ["cleanup"])

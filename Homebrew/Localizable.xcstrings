@@ -293,6 +293,9 @@
         }
       }
     },
+    "Could not select the Brewfile": {
+      "comment": "Title when the Brewfile picker cannot open the selected file"
+    },
     "Discover": {
       "comment": "Sidebar: browse and search the catalog",
       "localizations": {
@@ -475,6 +478,9 @@
         }
       }
     },
+    "Homebrew can run code from the selected file. Choose a Brewfile you trust.": {
+      "comment": "Warning shown inside the Brewfile picker before installing"
+    },
     "Homebrew environment & diagnostics": {
       "comment": "Window subtitle, Configuration",
       "localizations": {
@@ -550,6 +556,12 @@
           }
         }
       }
+    },
+    "Install": {
+      "comment": "Confirmation button in the Brewfile picker"
+    },
+    "Install from Brewfile…": {
+      "comment": "File menu: choose a Brewfile to install from"
     },
     "Installed": {
       "comment": "Sidebar: installed packages",

@@ -181,6 +181,10 @@ struct UnimplementedMutatingCommandFactory: BrewMutatingCommandFactory {
         unimplemented()
     }
 
+    func bundleInstallCommand(fileURL _: URL) -> BrewCommand {
+        unimplemented()
+    }
+
     func cleanupCommand(pruneAll _: Bool) -> BrewCommand {
         unimplemented()
     }
