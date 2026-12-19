@@ -4,6 +4,12 @@
     "%lld old versions, downloads and logs" : {
       "comment" : "Cleanup section title; %lld is the path count",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld anciennes versions, téléchargements et journaux"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15,6 +21,12 @@
     "%lld unneeded dependencies" : {
       "comment" : "Cleanup section title; %lld is the formula count",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld dépendances inutiles"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26,6 +38,12 @@
     "1 old version, download or log" : {
       "comment" : "Cleanup section title, one path",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "1 ancienne version, téléchargement ou journal"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -37,6 +55,12 @@
     "1 unneeded dependency" : {
       "comment" : "Cleanup section title, one formula",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "1 dépendance inutile"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48,6 +72,12 @@
     "About %@ can be freed" : {
       "comment" : "Cleanup summary; %@ is Homebrew's disk-space total, e.g. 67.5MB",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Espace récupérable : environ %@"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -59,6 +89,12 @@
     "Adds --prune=all. Without it, Homebrew keeps recent downloads so reinstalling is quicker." : {
       "comment" : "Cleanup option caption explaining --prune=all",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajoute l’option --prune=all. Sans cette option, Homebrew conserve les téléchargements récents pour accélérer la réinstallation."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -70,6 +106,12 @@
     "Broken link" : {
       "comment" : "Cleanup row: the path is a symlink whose target is gone",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lien rompu"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -81,6 +123,12 @@
     "Cancel" : {
       "comment" : "Clean Up sheet: close without removing anything",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Annuler"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -92,6 +140,12 @@
     "Checking again" : {
       "comment" : "VoiceOver: Clean Up re-check spinner",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nouvelle vérification en cours"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -103,6 +157,12 @@
     "Clean Up" : {
       "comment" : "Cleanup: run brew cleanup",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nettoyer"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -114,6 +174,12 @@
     "Clean Up Homebrew" : {
       "comment" : "Clean Up sheet title",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nettoyer Homebrew"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -125,6 +191,12 @@
     "Couldn't check what Homebrew can clean up." : {
       "comment" : "Clean Up sheet, generic dry-run failure",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Impossible de déterminer ce que Homebrew peut supprimer."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -136,6 +208,12 @@
     "Done" : {
       "comment" : "Clean Up sheet: close when there is nothing to remove",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Terminé"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -147,6 +225,12 @@
     "Empty folder" : {
       "comment" : "Cleanup row: the path is an empty directory",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dossier vide"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -158,6 +242,12 @@
     "Homebrew also printed lines this list doesn't show, so it may be incomplete:" : {
       "comment" : "Clean Up sheet partial error above dry-run lines the app could not read",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cette liste peut être incomplète, car elle ne contient pas les lignes suivantes affichées par Homebrew :"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -169,6 +259,12 @@
     "Installed only as dependencies of formulae that no longer need them." : {
       "comment" : "Cleanup section caption for brew autoremove",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ces formules ont été installées uniquement comme dépendances d’autres formules qui n’en ont plus besoin."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -180,6 +276,12 @@
     "Nothing to clean up" : {
       "comment" : "Cleanup empty state title",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rien à nettoyer"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -191,6 +293,12 @@
     "Old versions and cached downloads are deleted and cannot be restored." : {
       "comment" : "Clean Up sheet warning above the list of what will be removed",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Les anciennes versions et les téléchargements en cache seront supprimés sans possibilité de restauration."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -202,6 +310,12 @@
     "Ready to clean up" : {
       "comment" : "Cleanup summary when Homebrew printed no disk-space total",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tout est prêt pour le nettoyage"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -213,6 +327,12 @@
     "Remove all cached downloads" : {
       "comment" : "Cleanup option: add --prune=all",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Supprimer tous les téléchargements en cache"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -224,6 +344,12 @@
     "Removes everything listed above, plus unreferenced cached downloads" : {
       "comment" : "Command block summary below the Clean Up list; the dry run does not list unreferenced downloads",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Supprime tous les éléments ci-dessus ainsi que les téléchargements en cache qui ne sont plus référencés."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -235,6 +361,12 @@
     "Retry" : {
       "comment" : "Clean Up: re-run the preview after a re-check failed",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Réessayer"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -246,6 +378,12 @@
     "This also uninstalls %@." : {
       "comment" : "Cleanup confirmation message; %@ is a comma-separated list of formula names",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Le nettoyage désinstallera également %@."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -257,6 +395,12 @@
     "Wait for the current operation to finish." : {
       "comment" : "Clean Up sheet footer, beside the disabled Clean Up button, while another brew command runs or is queued",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Attendez la fin de l’opération en cours."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -268,6 +412,12 @@
     "brew cleanup found no old versions, stale downloads or unneeded dependencies." : {
       "comment" : "Cleanup empty state body",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La commande brew cleanup n’a trouvé ni ancienne version, ni téléchargement obsolète, ni dépendance inutile."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",

@@ -4,6 +4,12 @@
     "A new version of the Homebrew app is available" : {
       "comment" : "Self-upgrade banner title",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Une nouvelle version de l’app Homebrew est disponible"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -45,6 +51,12 @@
     "Later" : {
       "comment" : "Self-upgrade banner: dismiss for now",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Plus tard"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -86,6 +98,12 @@
     "The Homebrew app has been upgraded to the latest version." : {
       "comment" : "Alert body on the launch after a successful self-upgrade",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La dernière version de l’app Homebrew a été installée."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -127,6 +145,12 @@
     "The Homebrew app is up to date" : {
       "comment" : "Alert title on the launch after a successful self-upgrade",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’app Homebrew est à jour"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -168,6 +192,12 @@
     "The Homebrew app wasn’t upgraded" : {
       "comment" : "Alert title on the launch after a self-upgrade that failed",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’app Homebrew n’a pas été mise à jour"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -209,6 +239,12 @@
     "The upgrade didn’t finish, so this is still the previous version. You can try again from the banner above your packages." : {
       "comment" : "Alert body on the launch after a self-upgrade that failed",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La mise à jour n’a pas abouti. Vous utilisez donc toujours la version précédente. Vous pouvez réessayer depuis la bannière au-dessus de la liste de vos paquets."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -250,6 +286,12 @@
     "Upgrade Homebrew app" : {
       "comment" : "Self-upgrade banner eyebrow",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mise à jour de l’app Homebrew"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -291,6 +333,12 @@
     "Upgrade failed: %@" : {
       "comment" : "VoiceOver: self-upgrade error; %@ is the error text",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Échec de la mise à jour : %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -332,6 +380,12 @@
     "Upgrade the Homebrew app" : {
       "comment" : "Self-upgrade banner button when brew reports no version for the upgrade",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mettre à jour l’app Homebrew"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -373,6 +427,12 @@
     "Upgrade to %@" : {
       "comment" : "Self-upgrade banner button, e.g. \"Upgrade to v1.5.0\"",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Passer à %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",

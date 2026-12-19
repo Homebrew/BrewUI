@@ -4,6 +4,12 @@
     "Build settings": {
       "comment": "Configuration card title: HOMEBREW_* build options",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Réglages de compilation"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -51,6 +57,12 @@
     "Copy report": {
       "comment": "Configuration header: copy the diagnostic report",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Copier le rapport"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -98,6 +110,12 @@
     "Couldn't locate the brew executable. Install Homebrew, then refresh.": {
       "comment": "Configuration tab, brew-not-found message",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Impossible de trouver l’exécutable brew. Installez Homebrew, puis actualisez la configuration."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -145,6 +163,12 @@
     "Couldn't read the Homebrew configuration.": {
       "comment": "Configuration tab, generic load failure",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Impossible de lire la configuration de Homebrew."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -192,6 +216,12 @@
     "Homebrew": {
       "comment": "Configuration card title: brew version, prefix, taps",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Homebrew"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -239,6 +269,12 @@
     "Homebrew not found": {
       "comment": "Configuration tab, brew-not-found title",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Homebrew introuvable"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -286,6 +322,12 @@
     "Homebrew settings are read from brew.env files. Shell profiles and exported variables are ignored. Put user settings in ~/.homebrew/brew.env, then relaunch BrewUI.": {
       "comment": "Configuration tab: where Homebrew reads its settings from",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Homebrew lit ses réglages dans les fichiers brew.env. Les profils de shell et les variables exportées sont ignorés. Ajoutez vos réglages à ~/.homebrew/brew.env, puis relancez BrewUI."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -333,6 +375,12 @@
     "Refresh": {
       "comment": "Configuration header: re-run brew config",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Actualiser"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -380,6 +428,12 @@
     "System": {
       "comment": "Configuration card title: macOS, CPU, Xcode",
       "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Système"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
