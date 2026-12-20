@@ -41,7 +41,7 @@ struct BrewUIMenuItem {
     /// Opens the menu, waits for the item to reach `enabled`, then closes the menu without choosing it.
     func assertEnabled(
         _ enabled: Bool,
-        timeout: TimeInterval = BrewUITestTimeout.default,
+        timeout: TimeInterval = BrewUITestTimeout.menu,
         file: StaticString = #filePath,
         line: UInt = #line,
     ) {

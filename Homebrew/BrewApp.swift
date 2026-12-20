@@ -117,8 +117,7 @@ struct BrewApp: App {
     }
 
     var body: some Scene {
-        let textSize = BrewTextSize(step: textSizeStep)
-        let textScale = textSize.scale
+        let textScale = BrewTextSize(step: textSizeStep).scale
         WindowGroup {
             MainWindowView()
                 .environment(\.brewTextScale, textScale)
@@ -126,14 +125,15 @@ struct BrewApp: App {
                 // swiftlint:disable:next raw_font
                 .font(BrewFontStyle.body.font(scale: textScale))
                 .background {
-                    // US and similar keyboards place `+` on `⇧=`, so also handle unshifted `⌘=`.
+                    // US and similar keyboards place `+` on `⇧=`, so also handle unshifted `⌘=`. SwiftUI can keep
+                    // a stale copy of this hidden button's action, so it reads the step when it runs and relies on
+                    // `bigger()` clamping rather than a `disabled` state.
                     Button {
-                        textSizeStep = textSize.bigger().step
+                        textSizeStep = BrewTextSize(step: textSizeStep).bigger().step
                     } label: {
                         EmptyView()
                     }
                     .keyboardShortcut("=", modifiers: .command)
-                    .disabled(!textSize.canGrow)
                     .accessibilityHidden(true)
                     .frame(width: 0, height: 0)
                     .opacity(0)
