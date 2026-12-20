@@ -23,6 +23,7 @@ public enum BrewOperationKind: String, Hashable, Sendable {
     case doctorFix
     case doctorRead
     case bundleDump
+    case bundleInstall
     case serviceControl
     /// `brew cleanup`, which also autoremoves unneeded dependencies unless `HOMEBREW_NO_AUTOREMOVE` is set.
     case cleanup

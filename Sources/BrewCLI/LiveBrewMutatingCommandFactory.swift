@@ -34,6 +34,10 @@ public struct LiveBrewMutatingCommandFactory: BrewMutatingCommandFactory {
         BrewCommands.bundleDump(fileURL: fileURL)
     }
 
+    public func bundleInstallCommand(fileURL: URL) -> BrewCommand {
+        BrewCommands.bundleInstall(fileURL: fileURL)
+    }
+
     public func cleanupCommand(pruneAll: Bool) -> BrewCommand {
         BrewCommands.cleanup(pruneAll: pruneAll)
     }

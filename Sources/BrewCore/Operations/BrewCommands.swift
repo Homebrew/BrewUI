@@ -61,6 +61,14 @@ public enum BrewCommands {
         )
     }
 
+    /// Restore the selected Brewfile without requesting upgrades or cleanup.
+    public static func bundleInstall(fileURL: URL) -> BrewCommand {
+        BrewCommand(
+            operationKind: .bundleInstall,
+            arguments: ["bundle", "install", "--no-upgrade", "--file=\(fileURL.path)"],
+        )
+    }
+
     /// Uses native restart only for loaded, running jobs with no schedule, a positive PID and login
     /// registration enabled. Other restarts stop separately so callers can verify the stop before using
     /// `run` or `start` to preserve the original login registration.
