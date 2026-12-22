@@ -20,7 +20,8 @@ final class TextSizeUITests: BrewUITestCase {
         viewMenuItem(app, "Make Text Smaller").assertEnabled(true)
     }
 
-    /// Steps from the current size after leaving the largest, rather than from the size ⌘= was last enabled at.
+    /// Each ⌘= after leaving the largest size steps up exactly one size, rather than jumping to the largest
+    /// or doing nothing.
     @MainActor
     func testCommandEqualsStepsUpOneSizeAfterLeavingTheLargest() {
         let app = launch(.empty).app
@@ -34,6 +35,8 @@ final class TextSizeUITests: BrewUITestCase {
         app.typeKey("=", modifierFlags: .command)
 
         viewMenuItem(app, "Make Text Bigger").assertEnabled(true)
+        app.typeKey("=", modifierFlags: .command)
+        viewMenuItem(app, "Make Text Bigger").assertEnabled(false)
     }
 
     @MainActor
