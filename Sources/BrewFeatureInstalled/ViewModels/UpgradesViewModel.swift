@@ -416,8 +416,24 @@ extension UpgradesViewModel {
         UpgradesUpToDateCopy.headline
     }
 
+    /// Names the pinned upgrades it hides, since "all packages are up to date" would be false.
     var upToDateDetail: String {
-        UpgradesUpToDateCopy.installedDetail(count: totalInstalledCount)
+        switch pinnedOutdatedCount {
+        case 0:
+            UpgradesUpToDateCopy.installedDetail(count: totalInstalledCount)
+        case 1:
+            String(
+                localized: "1 pinned package has an upgrade Homebrew will skip.",
+                bundle: #bundle,
+                comment: "Upgrades empty state when the only upgrade is for a pinned package",
+            )
+        default:
+            String(
+                localized: "\(pinnedOutdatedCount) pinned packages have upgrades Homebrew will skip.",
+                bundle: #bundle,
+                comment: "Upgrades empty state when every upgrade is for a pinned package; %lld is how many",
+            )
+        }
     }
 
     var upgradeCheckFailureDetail: String {

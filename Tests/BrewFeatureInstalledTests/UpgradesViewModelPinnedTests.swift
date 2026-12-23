@@ -65,6 +65,13 @@ struct UpgradesViewModelPinnedTests {
         #expect(vm.outdatedCount == 0)
     }
 
+    /// "All N installed packages are up to date" would be false while a pinned package is outdated.
+    @Test func `up to date detail mentions hidden pinned upgrades`() {
+        let vm = Self.makeViewModel(packages: [.fixture(name: "cmake", outdated: true, pinned: true)])
+
+        #expect(vm.upToDateDetail == "1 pinned package has an upgrade Homebrew will skip.")
+    }
+
     @Test func `sidebar outdated count leaves out pinned packages`() {
         let repository = StubInstalledPackagesRepository(packages: Self.packages)
 

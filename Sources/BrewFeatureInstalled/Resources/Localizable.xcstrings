@@ -347,6 +347,9 @@
         }
       }
     },
+    "%lld pinned packages have upgrades Homebrew will skip." : {
+      "comment" : "Upgrades empty state when every upgrade is for a pinned package; %lld is how many"
+    },
     "%lld upgrades available" : {
       "comment" : "VoiceOver: sidebar badge; %lld is the outdated count",
       "localizations" : {
@@ -551,6 +554,9 @@
           }
         }
       }
+    },
+    "1 pinned package has an upgrade Homebrew will skip." : {
+      "comment" : "Upgrades empty state when the only upgrade is for a pinned package"
     },
     "All" : {
       "comment" : "Scope picker: every package kind",
@@ -1373,7 +1379,7 @@
       }
     },
     "Include pinned (%lld)" : {
-      "comment" : "Upgrades tab checkbox showing pinned packages, which are never upgraded; %lld is how many"
+      "comment" : "Upgrades tab switch showing pinned packages, which are never upgraded; %lld is how many"
     },
     "Install reason" : {
       "comment" : "Package detail row: on request or as a dependency",
@@ -2530,7 +2536,7 @@
       }
     },
     "Show pinned packages. Homebrew does not upgrade them until they are unpinned." : {
-      "comment" : "Upgrades tab: tooltip on the Include pinned checkbox"
+      "comment" : "Upgrades tab: tooltip on the Include pinned switch"
     },
     "Showing %lld of %lld upgrades" : {
       "comment" : "Upgrades tab subtitle while filtering with at least one match",
