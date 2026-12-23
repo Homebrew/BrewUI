@@ -72,6 +72,8 @@ struct ConsoleTextView: NSViewRepresentable {
         }
         let coordinator = context.coordinator
         // A different job, or a restyle of every line, is a re-render rather than an edit.
+        let keepsSelection = coordinator.jobID == jobID && coordinator.colorScheme == colorScheme
+        let selectionBeforeClear = textView.selectedRanges.map(\.rangeValue)
         if coordinator.jobID != jobID || coordinator.colorScheme != colorScheme || coordinator.textScale != textScale {
             coordinator.jobID = jobID
             coordinator.colorScheme = colorScheme
@@ -83,7 +85,7 @@ struct ConsoleTextView: NSViewRepresentable {
         guard let edit = coordinator.transcript.update(to: lines) else {
             return
         }
-        let selection = textView.selectedRanges.map(\.rangeValue)
+        let selection = keepsSelection ? selectionBeforeClear : textView.selectedRanges.map(\.rangeValue)
         storage.replaceCharacters(
             in: NSRange(location: edit.location, length: edit.length),
             with: ANSIConsoleText.attributed(
