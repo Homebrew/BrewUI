@@ -14,6 +14,7 @@ import SwiftUI
 struct DoctorView: View {
     @Bindable var viewModel: DoctorViewModel
     @FocusState private var isFocused: Bool
+    @State private var listTop: CGFloat = 0
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
@@ -134,6 +135,7 @@ struct DoctorView: View {
                         }
                     } header: {
                         DoctorSeveritySectionHeader(severity: group.severity)
+                            .brewSectionHeaderSeparator(listTop: listTop)
                     }
                 }
             }
@@ -142,6 +144,7 @@ struct DoctorView: View {
             }
             .focused($isFocused)
             .listStyle(.inset)
+            .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { listTop = $0 }
             .accessibilityLabel(String(localized: "Doctor issues", bundle: #bundle, comment: "VoiceOver: the Doctor issues list"))
             .onKeyPress(.upArrow) {
                 viewModel.selectPrevious()
