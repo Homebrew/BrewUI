@@ -372,6 +372,9 @@
         }
       }
     },
+    "Actual Size" : {
+      "comment" : "View menu: reset text size to default (⌘0)"
+    },
     "Copied" : {
       "comment" : "Command block: shown briefly after copying",
       "localizations" : {
@@ -741,6 +744,12 @@
           }
         }
       }
+    },
+    "Make Text Bigger" : {
+      "comment" : "View menu: increase text size (⌘+)"
+    },
+    "Make Text Smaller" : {
+      "comment" : "View menu: decrease text size (⌘-)"
     },
     "Refresh" : {
       "comment" : "View menu: refresh every surface (⌘R)",

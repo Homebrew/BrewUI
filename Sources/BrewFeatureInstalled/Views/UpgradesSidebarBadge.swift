@@ -19,7 +19,7 @@ public struct UpgradesSidebarBadge: View {
         let count = repository.outdatedCount
         if count > 0 {
             Text(count, format: .number)
-                .font(.brewCaption2.weight(.semibold))
+                .brewFont(.caption2, weight: .semibold)
                 .foregroundStyle(Color.brewTextOnWarning)
                 .padding(.horizontal, BrewSpacing.xs)
                 .padding(.vertical, BrewSpacing.xxs)

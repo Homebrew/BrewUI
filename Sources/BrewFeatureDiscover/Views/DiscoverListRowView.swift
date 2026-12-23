@@ -49,7 +49,7 @@ struct DiscoverListRowView: View {
             titleRow
             if viewModel.hasDescription {
                 Text(viewModel.descriptionText)
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewTextSecondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -70,7 +70,7 @@ struct DiscoverListRowView: View {
     private var titleRow: some View {
         HStack(spacing: BrewSpacing.sm) {
             Text(viewModel.name)
-                .font(.brewBodyEmphasized)
+                .brewFont(.bodyEmphasized)
                 .foregroundStyle(Color.brewTextPrimary)
                 .lineLimit(1)
 
@@ -92,7 +92,7 @@ struct DiscoverListRowView: View {
 
     private var packageKindBadge: some View {
         Text(viewModel.packageKindChrome.badgeLabel)
-            .font(.brewCaption2)
+            .brewFont(.caption2)
             .foregroundStyle(accentColor(viewModel.packageKindChrome.accent))
             .padding(.horizontal, BrewSpacing.sm)
             .padding(.vertical, BrewSpacing.xs)
@@ -110,14 +110,14 @@ struct DiscoverListRowView: View {
     private var metadataRow: some View {
         HStack(spacing: BrewSpacing.sm) {
             Text(verbatim: "v\(viewModel.stableVersionLabel)")
-                .font(.brewCaption)
+                .brewFont(.caption)
                 .foregroundStyle(Color.brewTextTertiary)
             if viewModel.showsInstallMetrics {
                 Text(verbatim: "•")
-                    .font(.brewCaption)
+                    .brewFont(.caption)
                     .foregroundStyle(Color.brewTextTertiary)
                 Text("\(viewModel.installs30DayLabel) installs (30d)", bundle: #bundle, comment: "Discover row: 30-day install count; %@ is a formatted number")
-                    .font(.brewCaption)
+                    .brewFont(.caption)
                     .foregroundStyle(Color.brewTextTertiary)
             }
             Spacer(minLength: 0)

@@ -61,10 +61,10 @@ struct ErrorStateView: View {
     var body: some View {
         VStack(spacing: BrewSpacing.md) {
             Image(systemName: "exclamationmark.triangle")
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewStatusError)
             Text(message)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewStatusError)
                 .multilineTextAlignment(.center)
             if let onRetry {
@@ -94,10 +94,10 @@ struct ErrorStateView: View {
     private func asyncContentPreviewRows(_ item: AsyncContentPreviewItem) -> some View {
         VStack(alignment: .leading, spacing: BrewSpacing.xs) {
             Text(item.title)
-                .font(.brewBody)
+                .brewFont(.body)
                 .foregroundStyle(Color.brewTextPrimary)
             Text(item.subtitle)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)

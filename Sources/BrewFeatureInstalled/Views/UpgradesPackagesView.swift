@@ -152,7 +152,7 @@ struct UpgradesPackagesView: View {
             accessibilityLabel: UpgradesViewModel.upgradeCheckFailedTitle,
             icon: {
                 Image(systemName: "exclamationmark.triangle.fill")
-                    .font(.brewTitle2)
+                    .brewFont(.title2)
                     .brewWarningGlyphStyle()
             },
             action: { Task { await viewModel.refresh() } },
@@ -189,10 +189,10 @@ struct UpgradesPackagesView: View {
             icon()
                 .accessibilityHidden(true)
             Text(title)
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
             Text(subtitle)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .multilineTextAlignment(.center)
             if let actionTitle, let action {

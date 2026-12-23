@@ -15,7 +15,7 @@ public struct PackageDetailSectionHeading: View {
 
     public var body: some View {
         Text(title)
-            .font(.brewSubheadline.weight(.semibold))
+            .brewFont(.subheadline, weight: .semibold)
             .foregroundStyle(Color.brewTextPrimary)
     }
 }

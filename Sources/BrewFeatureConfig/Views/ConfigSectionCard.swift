@@ -32,12 +32,12 @@ struct ConfigSectionCard: View {
     private func detailRow(label: String, value: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.md) {
             Text(label)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: 240, alignment: .leading)
                 .fixedSize(horizontal: false, vertical: true)
             Text(value.isEmpty ? "—" : value)
-                .font(.brewCode)
+                .brewFont(.code)
                 .foregroundStyle(Color.brewTextPrimary)
                 .textSelection(.enabled)
                 .frame(maxWidth: .infinity, alignment: .leading)

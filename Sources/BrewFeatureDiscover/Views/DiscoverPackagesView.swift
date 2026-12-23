@@ -128,16 +128,16 @@ struct DiscoverPackagesView: View {
     private var header: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.xs) {
             Text(viewModel.paneHeading)
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
             HStack(spacing: BrewSpacing.xs) {
                 if viewModel.showsSubtitleTrendIcon {
                     Image(systemName: "chart.line.uptrend.xyaxis")
-                        .font(.brewSubheadline)
+                        .brewFont(.subheadline)
                         .foregroundStyle(Color.brewTextBrand)
                 }
                 Text(viewModel.subtitleText)
-                    .font(.brewSubheadline)
+                    .brewFont(.subheadline)
                     .foregroundStyle(
                         viewModel.isSubtitleError ? Color.brewStatusError : Color.brewTextSecondary,
                     )
@@ -255,7 +255,7 @@ private struct DiscoverPackageSections: View {
 
     private func emptyState(for kind: HomebrewPackageKind) -> some View {
         Text(emptyStateMessage(for: kind))
-            .font(.brewCallout)
+            .brewFont(.callout)
             .foregroundStyle(Color.brewTextTertiary)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.vertical, BrewSpacing.sm)

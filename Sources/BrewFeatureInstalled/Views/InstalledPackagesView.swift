@@ -23,10 +23,10 @@ struct InstalledPackagesView: View {
 
             VStack(alignment: .leading, spacing: BrewSpacing.xs) {
                 Text("Your packages", bundle: #bundle, comment: "Installed tab heading")
-                    .font(.brewTitle2)
+                    .brewFont(.title2)
                     .foregroundStyle(Color.brewTextPrimary)
                 Text(viewModel.packageCountSubtitle)
-                    .font(.brewSubheadline)
+                    .brewFont(.subheadline)
                     .foregroundStyle(Color.brewTextSecondary)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -71,7 +71,7 @@ struct InstalledPackagesView: View {
         Toggle(String(localized: "Hide dependencies", bundle: #bundle, comment: "Installed tab: hide dependency-only packages"), isOn: $viewModel.hideDependencies)
             .toggleStyle(.switch)
             .controlSize(.mini)
-            .font(.brewSubheadline)
+            .brewFont(.subheadline)
             .foregroundStyle(Color.brewTextSecondary)
             .padding(.horizontal, BrewSpacing.lg)
             .padding(.bottom, BrewSpacing.md)

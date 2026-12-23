@@ -33,6 +33,8 @@ struct ConsoleStatusBar: View {
                 expanded.toggle()
             } label: {
                 Image(systemName: expanded ? "chevron.down" : "chevron.up")
+                    // Fixed so the glyph fits the status bar's fixed height at any text zoom.
+                    // swiftlint:disable:next raw_font
                     .font(.system(size: 11, weight: .medium))
                     .foregroundStyle(Color.brewTextSecondary)
             }
@@ -62,31 +64,31 @@ struct ConsoleStatusBar: View {
         case let .running(command, shortLabel):
             commandText(command)
             Text("— \(shortLabel)", bundle: #bundle, comment: "Console status bar suffix while a command runs; %@ is the phase label")
-                .font(.system(.caption, design: .monospaced))
+                .brewFont(.codeSmall)
                 .foregroundStyle(Color.brewTextSecondary)
 
         case let .completed(command, succeeded, exitCode):
             commandText(command)
             if succeeded {
                 Text("— done", bundle: #bundle, comment: "Console status bar suffix after a command succeeded")
-                    .font(.system(.caption, design: .monospaced))
+                    .brewFont(.codeSmall)
                     .foregroundStyle(Color.brewTextSecondary)
             } else {
                 Text("— failed · exit \(exitCode)", bundle: #bundle, comment: "Console status bar suffix after a command failed; %d is the exit code")
-                    .font(.system(.caption, design: .monospaced))
+                    .brewFont(.codeSmall)
                     .foregroundStyle(Color.brewStatusError)
             }
 
         case .idle:
             Text("Ready", bundle: #bundle, comment: "Console status bar when nothing has run")
-                .font(.system(.caption, design: .monospaced))
+                .brewFont(.codeSmall)
                 .foregroundStyle(Color.brewTextSecondary)
         }
     }
 
     private func commandText(_ command: String) -> some View {
         Text(command)
-            .font(.system(.caption, design: .monospaced))
+            .brewFont(.codeSmall)
             .foregroundStyle(Color.brewTextPrimary)
             .lineLimit(1)
             .truncationMode(.middle)

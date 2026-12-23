@@ -16,10 +16,10 @@ struct UpgradesHeaderView: View {
         VStack(alignment: .leading, spacing: BrewSpacing.md) {
             VStack(alignment: .leading, spacing: BrewSpacing.xs) {
                 Text("Available upgrades", bundle: #bundle, comment: "Upgrades tab heading")
-                    .font(.brewTitle2)
+                    .brewFont(.title2)
                     .foregroundStyle(Color.brewTextPrimary)
                 Text(viewModel.outdatedSubtitle)
-                    .font(.brewSubheadline)
+                    .brewFont(.subheadline)
                     .foregroundStyle(Color.brewTextSecondary)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -97,7 +97,7 @@ struct UpgradesHeaderView: View {
             Text(viewModel.emptyUpgradeActionTitle)
                 .foregroundStyle(Color.brewTextSecondary)
         }
-        .font(.brewBody)
+        .brewFont(.body)
     }
 
     @ViewBuilder

@@ -76,6 +76,7 @@ struct DiscoverPackageDetailView: View {
 
 private struct DiscoverPackageDetailHeroSection: View {
     let viewModel: DiscoverPackageDetailViewModel
+    @Environment(\.brewTextScale) private var textScale
 
     var body: some View {
         let chrome = viewModel.packageKindChrome
@@ -83,9 +84,9 @@ private struct DiscoverPackageDetailHeroSection: View {
             ZStack {
                 RoundedRectangle(cornerRadius: BrewRadius.lg)
                     .strokeBorder(accentColor(chrome.accent), lineWidth: 1)
-                    .frame(width: 44, height: 44)
+                    .frame(width: 44 * textScale, height: 44 * textScale)
                 Image(systemName: "cube.box.fill")
-                    .font(.title2)
+                    .brewFont(.title2, weight: .regular)
                     .foregroundStyle(accentColor(chrome.accent))
             }
             .accessibilityHidden(true)
@@ -93,11 +94,11 @@ private struct DiscoverPackageDetailHeroSection: View {
             VStack(alignment: .leading, spacing: BrewSpacing.xs) {
                 HStack(spacing: BrewSpacing.sm) {
                     Text(viewModel.name)
-                        .font(.brewTitle1)
+                        .brewFont(.title1)
                         .foregroundStyle(Color.brewTextPrimary)
 
                     Text(chrome.badgeLabel)
-                        .font(.brewCaption2)
+                        .brewFont(.caption2)
                         .foregroundStyle(accentColor(chrome.accent))
                         .padding(.horizontal, BrewSpacing.sm)
                         .padding(.vertical, BrewSpacing.xs)
@@ -117,7 +118,7 @@ private struct DiscoverPackageDetailHeroSection: View {
 
                 if let description = viewModel.packageDescription {
                     Text(description)
-                        .font(.brewSubheadline)
+                        .brewFont(.subheadline)
                         .foregroundStyle(Color.brewTextSecondary)
                 }
             }
@@ -177,11 +178,11 @@ private struct DiscoverPackageDetailMetadataSection: View {
     private func detailRow(label: String, value: String, valueColor: Color = .brewTextPrimary, valueFontWeight: Font.Weight = .medium) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             Text(label)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: labelWidth, alignment: .leading)
             Text(value)
-                .font(.brewCallout.weight(valueFontWeight))
+                .brewFont(.callout, weight: valueFontWeight)
                 .foregroundStyle(valueColor)
                 .textSelection(.enabled)
             Spacer(minLength: 0)
@@ -191,21 +192,21 @@ private struct DiscoverPackageDetailMetadataSection: View {
     private func sourceRow(tap: String, url: URL?) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             Text("Source", bundle: #bundle, comment: "Package detail row: source tap")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: labelWidth, alignment: .leading)
             if let url {
                 Link(destination: url) {
                     HStack(spacing: BrewSpacing.xxs) {
                         Text(tap)
-                            .font(.brewCallout.weight(.medium))
+                            .brewFont(.callout, weight: .medium)
                         Image(systemName: "arrow.up.right")
-                            .font(.brewCaption2)
+                            .brewFont(.caption2)
                     }
                 }
             } else {
                 Text(tap)
-                    .font(.brewCallout.weight(.medium))
+                    .brewFont(.callout, weight: .medium)
                     .foregroundStyle(Color.brewTextPrimary)
                     .textSelection(.enabled)
             }
@@ -216,15 +217,15 @@ private struct DiscoverPackageDetailMetadataSection: View {
     private func homepageRow(url: URL) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             Text("Homepage", bundle: #bundle, comment: "Package detail row: homepage link")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: labelWidth, alignment: .leading)
             Link(destination: url) {
                 HStack(spacing: BrewSpacing.xxs) {
                     Text(url.host ?? url.absoluteString)
-                        .font(.brewCallout.weight(.medium))
+                        .brewFont(.callout, weight: .medium)
                     Image(systemName: "arrow.up.right")
-                        .font(.brewCaption2)
+                        .brewFont(.caption2)
                 }
             }
             Spacer(minLength: 0)
@@ -241,7 +242,7 @@ private struct DiscoverPackageDetailDependenciesSection: View {
             let deps = viewModel.dependencyNames
             if deps.isEmpty {
                 Text("No dependencies.", bundle: #bundle, comment: "Package detail: empty dependency list")
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewTextSecondary)
             } else {
                 ForEach(deps, id: \.self) { name in
@@ -250,7 +251,7 @@ private struct DiscoverPackageDetailDependenciesSection: View {
                             .fill(Color.brewTextTertiary)
                             .frame(width: 6, height: 6)
                         Text(name)
-                            .font(.brewCode)
+                            .brewFont(.code)
                             .foregroundStyle(Color.brewTextPrimary)
                             .frame(maxWidth: .infinity, alignment: .leading)
                     }
@@ -291,7 +292,7 @@ private struct DiscoverPackageInstallSection: View {
 
                 if let installErrorMessage = viewModel.installErrorMessage {
                     Text(installErrorMessage)
-                        .font(.brewCallout)
+                        .brewFont(.callout)
                         .foregroundStyle(Color.brewStatusError)
                         .textSelection(.enabled)
                 }
@@ -304,10 +305,10 @@ struct DiscoverPackageDetailPlaceholder: View {
     var body: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             Text("No selection", bundle: #bundle, comment: "Package detail placeholder title when nothing is selected")
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
             Text("Choose a package from Discover to see details.", bundle: #bundle, comment: "Package detail placeholder body when nothing is selected")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
             Spacer()
         }
