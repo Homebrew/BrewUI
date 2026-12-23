@@ -6,7 +6,8 @@
 import XCTest
 
 /// View menu text zoom shortcuts. `BrewTextSizeTests` covers stepping and clamping; these check that the
-/// shortcuts reach it and share one step.
+/// shortcuts reach it and share one step. Each launch clears `UITesting.`-prefixed defaults, so every test
+/// starts at Actual Size (step 1 of 0...6).
 final class TextSizeUITests: BrewUITestCase {
     /// ⌘= is handled by the window and ⌘- by the View menu, so both must act on the same step.
     @MainActor
@@ -18,6 +19,9 @@ final class TextSizeUITests: BrewUITestCase {
         app.typeKey("-", modifierFlags: .command)
 
         viewMenuItem(app, "Make Text Smaller").assertEnabled(true)
+        app.typeKey("-", modifierFlags: .command)
+        app.typeKey("-", modifierFlags: .command)
+        viewMenuItem(app, "Make Text Smaller").assertEnabled(false)
     }
 
     /// Each ⌘= after leaving the largest size steps up exactly one size, rather than jumping to the largest
