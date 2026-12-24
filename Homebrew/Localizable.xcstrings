@@ -279,6 +279,12 @@
             "state": "translated",
             "value": "クリーンアップ…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очищення…"
+          }
         }
       }
     },
@@ -1013,6 +1019,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ツール"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інструменти"
           }
         }
       }

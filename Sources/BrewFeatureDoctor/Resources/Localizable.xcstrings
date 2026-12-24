@@ -1,1181 +1,1331 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%@, Fix available" : {
-      "comment" : "VoiceOver label for a Doctor issue with a runnable fix; %@ is the issue title",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "%@, correctif disponible"
+  "sourceLanguage": "en",
+  "strings": {
+    "%@, Fix available": {
+      "comment": "VoiceOver label for a Doctor issue with a runnable fix; %@ is the issue title",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%@, correctif disponible"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@, solución disponible"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, solución disponible"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@，有可用的修复方法"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@，有可用的修复方法"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@，可修復"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@，可修復"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@, åtgärd finns"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, åtgärd finns"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@, 수정 가능"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, 수정 가능"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@、修正可能"
-          }
-        }
-      }
-    },
-    "Copy brew doctor output" : {
-      "comment" : "VoiceOver: Doctor copy-output button",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Copier la sortie de brew doctor"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@、修正可能"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copiar salida de brew doctor"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "复制 brew doctor 输出"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "拷貝 brew doctor 輸出"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kopiera utdata från brew doctor"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor 출력 복사"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor の出力をコピー"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, доступне виправлення "
           }
         }
       }
     },
-    "Copy output" : {
-      "comment" : "Doctor header: copy raw brew doctor output",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Copier la sortie"
+    "Copy brew doctor output": {
+      "comment": "VoiceOver: Doctor copy-output button",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Copier la sortie de brew doctor"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copiar salida"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar salida de brew doctor"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "复制输出"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制 brew doctor 输出"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "拷貝輸出"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷貝 brew doctor 輸出"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kopiera utdata"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiera utdata från brew doctor"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "출력 복사"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor 출력 복사"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "出力をコピー"
-          }
-        }
-      }
-    },
-    "Danger" : {
-      "comment" : "Doctor severity name",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Danger"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor の出力をコピー"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Peligro"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "危险"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "危險"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fara"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "위험"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "危険"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопіювати вивід brew doctor"
           }
         }
       }
     },
-    "Doctor" : {
-      "comment" : "Doctor tab heading",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Diagnostic"
+    "Copy output": {
+      "comment": "Doctor header: copy raw brew doctor output",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Copier la sortie"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Doctor"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar salida"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "诊断"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制输出"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "診斷"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷貝輸出"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diagnostik"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiera utdata"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "진단"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출력 복사"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "診断"
-          }
-        }
-      }
-    },
-    "Doctor issues" : {
-      "comment" : "VoiceOver: the Doctor issues list",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Problèmes détectés par le diagnostic"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力をコピー"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Problemas de Doctor"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "诊断问题"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "診斷問題"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diagnostikproblem"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "진단 문제"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "診断で見つかった問題"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопіювати вивід"
           }
         }
       }
     },
-    "Fix available" : {
-      "comment" : "Doctor issue row badge",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Correctif disponible"
+    "Danger": {
+      "comment": "Doctor severity name",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Danger"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Solución disponible"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peligro"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "有可用的修复方法"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "危险"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可修復"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "危險"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Åtgärd finns"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fara"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "수정 가능"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "위험"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "修正可能"
-          }
-        }
-      }
-    },
-    "Last checked" : {
-      "comment" : "Doctor header: lead-in before a relative time, e.g. “Last checked 5 minutes ago”",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Dernière vérification"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "危険"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Última revisión"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上次检查"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上次檢查"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Senast kontrollerad"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "마지막 확인"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最終確認"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Небезпека "
           }
         }
       }
     },
-    "Needs admin · runs in Terminal" : {
-      "comment" : "Doctor fix note: the command needs sudo so it opens in Terminal",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Droits d’administration requis · exécution dans Terminal"
+    "Doctor": {
+      "comment": "Doctor tab heading",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Diagnostic"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Requiere permisos de administrador · se ejecuta en Terminal"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doctor"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要管理员权限 · 在终端中运行"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "诊断"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要管理者權限 · 在「終端機」中執行"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診斷"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kräver administratörsbehörighet · körs i Terminal"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostik"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "관리자 권한 필요 · 터미널에서 실행"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진단"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "管理者権限が必要 · ターミナルで実行"
-          }
-        }
-      }
-    },
-    "No problems found" : {
-      "comment" : "Doctor subtitle, healthy",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Aucun problème détecté"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診断"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se encontraron problemas"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未发现问题"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未發現問題"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inga problem hittades"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "문제 없음"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "問題は見つかりませんでした"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Діагностика "
           }
         }
       }
     },
-    "No selection" : {
-      "comment" : "Doctor detail placeholder title when nothing is selected",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Aucune sélection"
+    "Doctor issues": {
+      "comment": "VoiceOver: the Doctor issues list",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Problèmes détectés par le diagnostic"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sin selección"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problemas de Doctor"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚未选择"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "诊断问题"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚未選取"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診斷問題"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inget valt"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikproblem"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택 항목 없음"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진단 문제"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選択されていません"
-          }
-        }
-      }
-    },
-    "Raw output" : {
-      "comment" : "Doctor detail: collapsible header for the raw brew doctor text",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Sortie brute"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診断で見つかった問題"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Salida sin formato"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "原始输出"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "原始輸出"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rå utdata"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "원본 출력"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "生の出力"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проблеми діагностики "
           }
         }
       }
     },
-    "Re-checking" : {
-      "comment" : "VoiceOver: Doctor re-check spinner",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Nouvelle vérification en cours"
+    "Fix available": {
+      "comment": "Doctor issue row badge",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Correctif disponible"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Revisando de nuevo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solución disponible"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在重新检查"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有可用的修复方法"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在重新檢查"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可修復"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontrollerar igen"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åtgärd finns"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "다시 확인 중"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "수정 가능"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再確認中"
-          }
-        }
-      }
-    },
-    "Re-checking…" : {
-      "comment" : "Doctor subtitle while a re-check runs",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Nouvelle vérification en cours…"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正可能"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Revisando de nuevo…"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在重新检查…"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在重新檢查…"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontrollerar igen…"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "다시 확인 중…"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再確認中…"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступне виправлення "
           }
         }
       }
     },
-    "Run Again" : {
-      "comment" : "Doctor header: re-run brew doctor",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Relancer"
+    "Last checked": {
+      "comment": "Doctor header: lead-in before a relative time, e.g. “Last checked 5 minutes ago”",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Dernière vérification"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ejecutar de nuevo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última revisión"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新运行"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次检查"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再次執行"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次檢查"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kör igen"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senast kontrollerad"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "다시 실행"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 확인"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再実行"
-          }
-        }
-      }
-    },
-    "Run Fix" : {
-      "comment" : "Doctor detail: run the suggested fix button\nVoiceOver: run-fix button",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Appliquer le correctif"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終確認"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aplicar solución"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "执行修复"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "執行修復"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kör åtgärd"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "수정 실행"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "修正を実行"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Остання перевірка "
           }
         }
       }
     },
-    "Run diagnostics, then choose an issue to see details and fixes." : {
-      "comment" : "Doctor detail placeholder body when nothing is selected",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Lancez le diagnostic, puis sélectionnez un problème pour afficher les détails et les correctifs."
+    "Needs admin · runs in Terminal": {
+      "comment": "Doctor fix note: the command needs sudo so it opens in Terminal",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Droits d’administration requis · exécution dans Terminal"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ejecuta el diagnóstico y luego elige un problema para ver los detalles y las soluciones."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere permisos de administrador · se ejecuta en Terminal"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "运行诊断后，选择一个问题以查看详情和修复方法。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要管理员权限 · 在终端中运行"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "執行診斷後，選擇問題以查看詳細資訊與修復方式。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要管理者權限 · 在「終端機」中執行"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kör diagnostik och välj sedan ett problem för att se information och åtgärder."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kräver administratörsbehörighet · körs i Terminal"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "진단을 실행한 후 문제를 선택하면 세부사항과 수정 방법이 표시됩니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "관리자 권한 필요 · 터미널에서 실행"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "診断を実行してから問題を選択すると、詳細と修正方法が表示されます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "管理者権限が必要 · ターミナルで実行"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потрібні права адміністратора - запускається в Терміналі"
           }
         }
       }
     },
-    "Running brew doctor…" : {
-      "comment" : "Doctor subtitle during the first check",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Exécution de brew doctor…"
+    "No problems found": {
+      "comment": "Doctor subtitle, healthy",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucun problème détecté"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ejecutando brew doctor…"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron problemas"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在运行 brew doctor…"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未发现问题"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在執行 brew doctor…"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未發現問題"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kör brew doctor…"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga problem hittades"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor 실행 중…"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "문제 없음"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor を実行中…"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題は見つかりませんでした"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проблем не виявлено"
           }
         }
       }
     },
-    "Severity: %@" : {
-      "comment" : "VoiceOver: Doctor severity badge; %@ is the severity name",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Gravité : %@"
+    "No selection": {
+      "comment": "Doctor detail placeholder title when nothing is selected",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucune sélection"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gravedad: %@"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin selección"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "严重程度：%@"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未选择"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "嚴重程度：%@"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未選取"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allvarlighetsgrad: %@"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inget valt"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "심각도: %@"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택 항목 없음"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重要度: %@"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択されていません"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нічого не вибрано"
           }
         }
       }
     },
-    "The check could not be completed" : {
-      "comment" : "Doctor subtitle when brew doctor failed to run",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Impossible de terminer la vérification"
+    "Raw output": {
+      "comment": "Doctor detail: collapsible header for the raw brew doctor text",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Sortie brute"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se pudo completar la revisión"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salida sin formato"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未能完成检查"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始输出"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法完成檢查"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始輸出"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontrollen kunde inte slutföras"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rå utdata"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "확인을 완료할 수 없음"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원본 출력"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "確認を完了できませんでした"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生の出力"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Необроблений вивід"
           }
         }
       }
     },
-    "Unsupported" : {
-      "comment" : "Doctor severity name: unsupported configuration",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Configuration non prise en charge"
+    "Re-checking": {
+      "comment": "VoiceOver: Doctor re-check spinner",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nouvelle vérification en cours"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No compatible"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisando de nuevo"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "不受支持"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新检查"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "不支援"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新檢查"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stöds inte"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrollerar igen"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "지원되지 않음"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 확인 중"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "非対応"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再確認中"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторна перевірка"
           }
         }
       }
     },
-    "Warning" : {
-      "comment" : "Doctor severity name",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Avertissement"
+    "Re-checking…": {
+      "comment": "Doctor subtitle while a re-check runs",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nouvelle vérification en cours…"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Advertencia"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisando de nuevo…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "警告"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新检查…"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "警告"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新檢查…"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Varning"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrollerar igen…"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "경고"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 확인 중…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "警告"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再確認中…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторна перевірка…"
           }
         }
       }
     },
-    "Warnings found" : {
-      "comment" : "Doctor subtitle, issues listed",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Avertissements détectés"
+    "Run Again": {
+      "comment": "Doctor header: re-run brew doctor",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Relancer"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se encontraron advertencias"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecutar de nuevo"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "发现警告"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新运行"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "發現警告"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再次執行"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Varningar hittades"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kör igen"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "경고 발견"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 실행"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "警告が見つかりました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再実行"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запустити знову"
           }
         }
       }
     },
-    "Your system is ready to brew" : {
-      "comment" : "Doctor healthy state title",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Votre système est prêt pour Homebrew."
+    "Run Fix": {
+      "comment": "Doctor detail: run the suggested fix button\nVoiceOver: run-fix button",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Appliquer le correctif"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tu sistema está listo para usar Homebrew"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar solución"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系统已就绪，可以使用 Homebrew"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "执行修复"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系統已準備好使用 Homebrew"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行修復"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ditt system är redo för Homebrew"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kör åtgärd"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "시스템에서 Homebrew를 사용할 준비가 되었습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "수정 실행"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "システムは Homebrew を使用する準備ができています"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正を実行"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виконати виправлення "
           }
         }
       }
     },
-    "brew doctor found no problems." : {
-      "comment" : "Doctor healthy state body",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "La commande brew doctor n’a détecté aucun problème."
+    "Run diagnostics, then choose an issue to see details and fixes.": {
+      "comment": "Doctor detail placeholder body when nothing is selected",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Lancez le diagnostic, puis sélectionnez un problème pour afficher les détails et les correctifs."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor no encontró problemas."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecuta el diagnóstico y luego elige un problema para ver los detalles y las soluciones."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor 未发现问题。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行诊断后，选择一个问题以查看详情和修复方法。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor 未發現問題。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行診斷後，選擇問題以查看詳細資訊與修復方式。"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor hittade inga problem."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kör diagnostik och välj sedan ett problem för att se information och åtgärder."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor에서 문제를 찾지 못했습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진단을 실행한 후 문제를 선택하면 세부사항과 수정 방법이 표시됩니다."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew doctor は問題を検出しませんでした。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診断を実行してから問題を選択すると、詳細と修正方法が表示されます。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запустіть діагностику, а потім виберіть проблему, щоб переглянути деталі та виправлення."
+          }
+        }
+      }
+    },
+    "Running brew doctor…": {
+      "comment": "Doctor subtitle during the first check",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Exécution de brew doctor…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecutando brew doctor…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在运行 brew doctor…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在執行 brew doctor…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kör brew doctor…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor 실행 중…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor を実行中…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виконується brew doctor…"
+          }
+        }
+      }
+    },
+    "Severity: %@": {
+      "comment": "VoiceOver: Doctor severity badge; %@ is the severity name",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Gravité : %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gravedad: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "严重程度：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "嚴重程度：%@"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allvarlighetsgrad: %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "심각도: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重要度: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Важливість: %@"
+          }
+        }
+      }
+    },
+    "The check could not be completed": {
+      "comment": "Doctor subtitle when brew doctor failed to run",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Impossible de terminer la vérification"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo completar la revisión"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能完成检查"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法完成檢查"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrollen kunde inte slutföras"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "확인을 완료할 수 없음"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確認を完了できませんでした"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завершити перевірку"
+          }
+        }
+      }
+    },
+    "Unsupported": {
+      "comment": "Doctor severity name: unsupported configuration",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Configuration non prise en charge"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No compatible"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不受支持"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不支援"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stöds inte"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지원되지 않음"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非対応"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не підтримується "
+          }
+        }
+      }
+    },
+    "Warning": {
+      "comment": "Doctor severity name",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Avertissement"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Advertencia"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varning"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경고"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Попередження "
+          }
+        }
+      }
+    },
+    "Warnings found": {
+      "comment": "Doctor subtitle, issues listed",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Avertissements détectés"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se encontraron advertencias"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发现警告"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "發現警告"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varningar hittades"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경고 발견"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告が見つかりました"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Знайдено попередження "
+          }
+        }
+      }
+    },
+    "Your system is ready to brew": {
+      "comment": "Doctor healthy state title",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Votre système est prêt pour Homebrew."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu sistema está listo para usar Homebrew"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统已就绪，可以使用 Homebrew"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統已準備好使用 Homebrew"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditt system är redo för Homebrew"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템에서 Homebrew를 사용할 준비가 되었습니다"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムは Homebrew を使用する準備ができています"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваша система готова до роботи з Homebrew"
+          }
+        }
+      }
+    },
+    "brew doctor found no problems.": {
+      "comment": "Doctor healthy state body",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "La commande brew doctor n’a détecté aucun problème."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor no encontró problemas."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor 未发现问题。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor 未發現問題。"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor hittade inga problem."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor에서 문제를 찾지 못했습니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor は問題を検出しませんでした。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor не виявив проблем."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
