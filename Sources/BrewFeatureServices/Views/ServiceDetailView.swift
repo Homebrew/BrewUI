@@ -8,6 +8,7 @@ struct ServiceDetailView: View {
     let service: BrewService
     let viewModel: ServicesViewModel
     private let labelWidth: CGFloat = 100
+    @Environment(\.brewTextScale) private var textScale
 
     var body: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.xl) {
@@ -24,7 +25,7 @@ struct ServiceDetailView: View {
                          service.exitCode.map(String.init) ?? "—", field: .exitCode)
                 if ServiceStatusTone(service) == .failed {
                     Text(errorGuidance)
-                        .font(.brewCallout).foregroundStyle(Color.brewStatusError)
+                        .brewFont(.callout).foregroundStyle(Color.brewStatusError)
                         .axid(.serviceDetailValue(.errorGuidance))
                 }
                 metadata(LocalizedStringResource("Starts at login", bundle: #bundle, comment: "Service details: whether Homebrew registered this service for login"),
@@ -52,9 +53,9 @@ struct ServiceDetailView: View {
             ZStack {
                 RoundedRectangle(cornerRadius: BrewRadius.lg)
                     .strokeBorder(Color.brewTextBrand, lineWidth: 1)
-                    .frame(width: 44, height: 44)
+                    .frame(width: 44 * textScale, height: 44 * textScale)
                 Image(systemName: "server.rack")
-                    .font(.title2)
+                    .brewFont(.title2, weight: .regular)
                     .foregroundStyle(Color.brewTextBrand)
             }
             .accessibilityHidden(true)
@@ -74,7 +75,7 @@ struct ServiceDetailView: View {
 
     private func name(singleLine: Bool) -> some View {
         Text(verbatim: service.name)
-            .font(.brewTitle1)
+            .brewFont(.title1)
             .foregroundStyle(Color.brewTextPrimary)
             .lineLimit(singleLine ? 1 : nil)
             .fixedSize(horizontal: singleLine, vertical: false)
@@ -98,11 +99,11 @@ struct ServiceDetailView: View {
     private func metadata(_ title: LocalizedStringResource, _ value: String, field: AXID.ServiceDetailField) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             Text(title)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: labelWidth, alignment: .leading)
             Text(verbatim: value)
-                .font(.brewCallout.weight(.medium))
+                .brewFont(.callout, weight: .medium)
                 .foregroundStyle(Color.brewTextPrimary)
                 .textSelection(.enabled)
                 .axid(.serviceDetailValue(field))
@@ -114,9 +115,9 @@ struct ServiceDetailView: View {
 
     private func path(_ title: LocalizedStringResource, _ value: String?, field: AXID.ServiceDetailField) -> some View {
         VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-            Text(title).font(.brewCallout).foregroundStyle(Color.brewTextSecondary)
+            Text(title).brewFont(.callout).foregroundStyle(Color.brewTextSecondary)
             HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
-                Text(verbatim: value.flatMap { $0.isEmpty ? nil : $0 } ?? "—").font(.brewCode).textSelection(.enabled)
+                Text(verbatim: value.flatMap { $0.isEmpty ? nil : $0 } ?? "—").brewFont(.code).textSelection(.enabled)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .axid(.serviceDetailValue(field))
                 if let value, !value.isEmpty {
@@ -143,10 +144,10 @@ struct ServiceDetailPlaceholder: View {
     var body: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             Text("No selection", bundle: #bundle, comment: "Service detail placeholder title when nothing is selected")
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
             Text("Choose a service from the list to see details.", bundle: #bundle, comment: "Service detail placeholder body when nothing is selected")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
             Spacer()
         }

@@ -139,7 +139,7 @@ private struct PackageRelationshipSection: View {
             PackageDetailSectionHeading(title: title)
             if relationships.isEmpty {
                 Text(emptyText)
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewTextSecondary)
             } else {
                 InstalledPackageDetailRelationshipList(
@@ -160,7 +160,7 @@ private struct InstalledPackageDetailUninstallChrome: View {
         let uninstall = viewModel.uninstallItem
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             Text("Uninstall", bundle: #bundle, comment: "Package detail section heading")
-                .font(.brewSubheadline.weight(.semibold))
+                .brewFont(.subheadline, weight: .semibold)
                 .foregroundStyle(Color.brewTextPrimary)
 
             VStack(alignment: .leading, spacing: BrewSpacing.md) {
@@ -211,7 +211,7 @@ private struct InstalledPackageDetailUninstallChrome: View {
 
                 if let uninstallError = viewModel.uninstallErrorMessage {
                     Text(uninstallError)
-                        .font(.brewCallout)
+                        .brewFont(.callout)
                         .foregroundStyle(Color.brewStatusError)
                         .textSelection(.enabled)
                 }
@@ -228,7 +228,7 @@ private struct InstalledPackageDetailUpgradeChrome: View {
         let upgrade = viewModel.upgradeItem
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             Text("Upgrade", bundle: #bundle, comment: "Package detail section heading")
-                .font(.brewSubheadline.weight(.semibold))
+                .brewFont(.subheadline, weight: .semibold)
                 .foregroundStyle(Color.brewTextPrimary)
 
             VStack(alignment: .leading, spacing: BrewSpacing.md) {
@@ -262,7 +262,7 @@ private struct InstalledPackageDetailUpgradeChrome: View {
                 }
                 if let upgradeError = viewModel.upgradeErrorMessage {
                     Text(upgradeError)
-                        .font(.brewCallout)
+                        .brewFont(.callout)
                         .foregroundStyle(Color.brewStatusError)
                         .textSelection(.enabled)
                 }
@@ -276,10 +276,10 @@ struct InstalledPackageDetailPlaceholder: View {
     var body: some View {
         VStack(alignment: .leading, spacing: BrewSpacing.sm) {
             Text("No selection", bundle: #bundle, comment: "Package detail placeholder title when nothing is selected")
-                .font(.brewTitle2)
+                .brewFont(.title2)
                 .foregroundStyle(Color.brewTextPrimary)
             Text("Choose a package from the list to see details.", bundle: #bundle, comment: "Package detail placeholder body when nothing is selected")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
             Spacer()
         }

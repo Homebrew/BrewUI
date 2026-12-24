@@ -4,46 +4,46 @@
     "A new version of the Homebrew app is available" : {
       "comment" : "Self-upgrade banner title",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Une nouvelle version de l’app Homebrew est disponible"
+          }
+        },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hay una nueva versión de la app de Homebrew"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew アプリの新しいバージョンがあります"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "새로운 버전의 Homebrew 앱을 사용할 수 있습니다"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "En ny version av Homebrew-appen finns tillgänglig"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
             "state" : "translated",
-            "value" : "Доступна нова версія програми Homebrew"
+            "value" : "Hay una nueva versión de la app de Homebrew"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew 应用有新版本可用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew App 有新版本可用"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En ny version av Homebrew-appen finns tillgänglig"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새로운 버전의 Homebrew 앱을 사용할 수 있습니다"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew アプリの新しいバージョンがあります"
           }
         }
       }
@@ -51,46 +51,46 @@
     "Later" : {
       "comment" : "Self-upgrade banner: dismiss for now",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Plus tard"
+          }
+        },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Más tarde"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "後で"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "나중에"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Senare"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
             "state" : "translated",
-            "value" : "Пізніше "
+            "value" : "Más tarde"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "稍后"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "稍後"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senare"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "나중에"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "後で"
           }
         }
       }
@@ -98,46 +98,46 @@
     "The Homebrew app has been upgraded to the latest version." : {
       "comment" : "Alert body on the launch after a successful self-upgrade",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La dernière version de l’app Homebrew a été installée."
+          }
+        },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "La app de Homebrew se actualizó a la última versión."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew アプリは最新バージョンにアップデートされました。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew 앱이 최신 버전으로 업그레이드되었습니다."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew-appen har uppgraderats till den senaste versionen."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
             "state" : "translated",
-            "value" : "Програму Homebrew оновлено до останньої версії."
+            "value" : "La app de Homebrew se actualizó a la última versión."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew 应用已升级至最新版本。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew App 已升級至最新版本。"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-appen har uppgraderats till den senaste versionen."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 앱이 최신 버전으로 업그레이드되었습니다."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew アプリは最新バージョンにアップデートされました。"
           }
         }
       }
@@ -145,46 +145,46 @@
     "The Homebrew app is up to date" : {
       "comment" : "Alert title on the launch after a successful self-upgrade",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’app Homebrew est à jour"
+          }
+        },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "La app de Homebrew está actualizada"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew アプリは最新です"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew 앱이 최신 버전입니다"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew-appen är uppdaterad"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
             "state" : "translated",
-            "value" : "Програма Homebrew актуальна"
+            "value" : "La app de Homebrew está actualizada"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew 应用已是最新版本"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew App 已是最新版本"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-appen är uppdaterad"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 앱이 최신 버전입니다"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew アプリは最新です"
           }
         }
       }
@@ -192,46 +192,46 @@
     "The Homebrew app wasn’t upgraded" : {
       "comment" : "Alert title on the launch after a self-upgrade that failed",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’app Homebrew n’a pas été mise à jour"
+          }
+        },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "La app de Homebrew no se actualizó"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew アプリはアップデートされませんでした"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew 앱이 업그레이드되지 않았습니다"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew-appen uppgraderades inte"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
             "state" : "translated",
-            "value" : "Програму Homebrew не вдалося оновити"
+            "value" : "La app de Homebrew no se actualizó"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew 应用未能升级"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Homebrew App 未完成升級"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-appen uppgraderades inte"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 앱이 업그레이드되지 않았습니다"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew アプリはアップデートされませんでした"
           }
         }
       }
@@ -239,93 +239,46 @@
     "The upgrade didn’t finish, so this is still the previous version. You can try again from the banner above your packages." : {
       "comment" : "Alert body on the launch after a self-upgrade that failed",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La mise à jour n’a pas abouti. Vous utilisez donc toujours la version précédente. Vous pouvez réessayer depuis la bannière au-dessus de la liste de vos paquets."
+          }
+        },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "La actualización no terminó, así que sigues en la versión anterior. Puedes volver a intentarlo desde el banner que está arriba de tus paquetes."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "アップデートが完了しなかったため、以前のバージョンのままです。パッケージ一覧の上のバナーから再試行できます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "업그레이드가 완료되지 않아 아직 이전 버전입니다. 패키지 목록 위의 배너에서 다시 시도할 수 있습니다."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Uppgraderingen slutfördes inte, så det här är fortfarande den tidigare versionen. Du kan försöka igen via banderollen ovanför dina paket."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
             "state" : "translated",
-            "value" : "Оновлення не завершилось, тому залишається попередня версія.\nВи можете спробувати ще раз через банер над вашими пакетами."
+            "value" : "La actualización no terminó, así que sigues en la versión anterior. Puedes volver a intentarlo desde el banner que está arriba de tus paquetes."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "升级未完成，当前仍为旧版本。你可以通过软件包列表上方的横幅重试。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "升級未完成，目前仍是先前的版本。你可以從套件列表上方的橫幅再次嘗試。"
-          }
-        }
-      }
-    },
-    "Upgrade failed: %@" : {
-      "comment" : "VoiceOver: self-upgrade error; %@ is the error text",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "La actualización falló: %(variableName)@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "アップデートに失敗しました: %(variableName)@"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "업그레이드 실패: %(variableName)@"
           }
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Uppgraderingen misslyckades: %(variableName)@"
+            "state" : "translated",
+            "value" : "Uppgraderingen slutfördes inte, så det här är fortfarande den tidigare versionen. Du kan försöka igen via banderollen ovanför dina paket."
           }
         },
-        "uk" : {
+        "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Помилка оновлення: %@"
+            "value" : "업그레이드가 완료되지 않아 아직 이전 버전입니다. 패키지 목록 위의 배너에서 다시 시도할 수 있습니다."
           }
         },
-        "zh-Hans" : {
+        "ja" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "升级失败：%(variableName)@"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "升級失敗：%(variableName)@"
+            "state" : "translated",
+            "value" : "アップデートが完了しなかったため、以前のバージョンのままです。パッケージ一覧の上のバナーから再試行できます。"
           }
         }
       }
@@ -333,46 +286,93 @@
     "Upgrade Homebrew app" : {
       "comment" : "Self-upgrade banner eyebrow",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mise à jour de l’app Homebrew"
+          }
+        },
         "es" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Actualizar app de Homebrew"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew アプリをアップデート"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Homebrew 앱 업그레이드"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Uppgradera Homebrew-appen"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
             "state" : "translated",
-            "value" : "Оновити програму Homebrew"
+            "value" : "Actualizar app de Homebrew"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "升级 Homebrew 应用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "升級 Homebrew App"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgradera Homebrew-appen"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 앱 업그레이드"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew アプリをアップデート"
+          }
+        }
+      }
+    },
+    "Upgrade failed: %@" : {
+      "comment" : "VoiceOver: self-upgrade error; %@ is the error text",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Échec de la mise à jour : %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La actualización falló: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "升级失败：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "升級失敗：%@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgraderingen misslyckades: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업그레이드 실패: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートに失敗しました: %@"
           }
         }
       }
@@ -380,34 +380,16 @@
     "Upgrade the Homebrew app" : {
       "comment" : "Self-upgrade banner button when brew reports no version for the upgrade",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mettre à jour l’app Homebrew"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Actualizar la app de Homebrew"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew アプリをアップデート"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew 앱 업그레이드"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uppgradera Homebrew-appen"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Оновити програму Homebrew"
           }
         },
         "zh-Hans" : {
@@ -421,40 +403,40 @@
             "state" : "translated",
             "value" : "升級 Homebrew App"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgradera Homebrew-appen"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 앱 업그레이드"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew アプリをアップデート"
+          }
         }
       }
     },
     "Upgrade to %@" : {
       "comment" : "Self-upgrade banner button, e.g. \"Upgrade to v1.5.0\"",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Passer à %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Actualizar a %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ にアップデート"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@(으)로 업그레이드"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uppgradera till %@"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Оновити да %@"
           }
         },
         "zh-Hans" : {
@@ -467,6 +449,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "升級至 %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgradera till %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@(으)로 업그레이드"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ にアップデート"
           }
         }
       }

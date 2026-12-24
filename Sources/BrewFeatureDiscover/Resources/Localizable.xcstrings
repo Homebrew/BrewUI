@@ -1,2186 +1,2390 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%@ (linked)" : {
-      "comment" : "Installed version label; %@ is the version, annotated when that keg is the linked one",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ (enlazado)"
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ (linked)": {
+      "comment": "Installed version label; %@ is the version, annotated when that keg is the linked one",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%@ (liée)"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@(リンク済み)"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (enlazado)"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ (링크됨)"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（已链接）"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ (länkad)"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（已連結）"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ (повʼязано)"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (länkad)"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@（已链接）"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (링크됨)"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@（已連結）"
-          }
-        }
-      }
-    },
-    "%@ installs (30d)" : {
-      "comment" : "Discover row: 30-day install count; %@ is a formatted number",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ descargas (30 d)"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@(リンク済み)"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 回インストール(30日間)"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@회 설치 (30일)"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ installationer (30 dagar)"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ встановлень (30дн.)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 次安装（30 天）"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 次安裝（30 天）"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (повʼязано)"
           }
         }
       }
     },
-    "%@ installs in 30 days" : {
-      "comment" : "VoiceOver: install count over the last 30 days; %@ is the formatted count",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ descargas en 30 días"
+    "%@ installs (30d)": {
+      "comment": "Discover row: 30-day install count; %@ is a formatted number",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installations (30 j) : %@"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30日間で %@ 回インストール"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ descargas (30 d)"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30일간 %@회 설치"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 次安装（30 天）"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ installationer de senaste 30 dagarna"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 次安裝（30 天）"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ встановлено за 30 днів"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ installationer (30 dagar)"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30 天内安装 %@ 次"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@회 설치 (30일)"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30 天內安裝 %@ 次"
-          }
-        }
-      }
-    },
-    "%lld packages match “%@”" : {
-      "comment" : "Discover subhead, search result count",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld packages match “%2$@”"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 回インストール(30日間)"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld paquetes coinciden con “%2$@”"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%2$@” に一致するパッケージ %1$lld 件"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%2$@” 검색 결과 패키지 %1$lld개"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld paket matchar ”%@”"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld пакетів відповідають “%2$@”"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "有 %lld 个软件包与“%@”匹配"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 個套件符合「%@」"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ встановлень (30дн.)"
           }
         }
       }
     },
-    "1 package matches “%@”" : {
-      "comment" : "Discover subhead, single search result",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1 paquete coincide con “%@”"
+    "%@ installs in 30 days": {
+      "comment": "VoiceOver: install count over the last 30 days; %@ is the formatted count",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installations en 30 jours : %@"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” に一致するパッケージ 1 件"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ descargas en 30 días"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” 검색 결과 패키지 1개"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 天内安装 %@ 次"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1 paket matchar ”%@”"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 天內安裝 %@ 次"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " 1 пакет відповідає “%@”"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ installationer de senaste 30 dagarna"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "有 1 个软件包与“%@”匹配"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30일간 %@회 설치"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1 個套件符合「%@」"
-          }
-        }
-      }
-    },
-    "30-day installs" : {
-      "comment" : "Package detail row: Homebrew analytics install count",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Descargas en 30 días"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30日間で %@ 回インストール"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30日間のインストール数"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30일간 설치 수"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installationer de senaste 30 dagarna"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Встановлено за 30 днів"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30 天安装次数"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30 天內安裝次數"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ встановлено за 30 днів"
           }
         }
       }
     },
-    "All" : {
-      "comment" : "Scope picker: every package kind",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos"
+    "%lld packages match “%@”": {
+      "comment": "Discover subhead, search result count",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%1$lld paquets trouvés pour « %2$@ »"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "すべて"
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld packages match “%2$@”"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "전체"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld paquetes coinciden con “%2$@”"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alla"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有 %lld 个软件包与“%@”匹配"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Усе"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個套件符合「%@」"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全部"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld paket matchar ”%@”"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全部"
-          }
-        }
-      }
-    },
-    "As dependency" : {
-      "comment" : "Install reason row: installed only because another package needed it",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Como dependencia"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%2$@” 검색 결과 패키지 %1$lld개"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "依存関係として"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%2$@” に一致するパッケージ %1$lld 件"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "의존성으로 설치"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Som beroende"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Як залежність"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "作为依赖安装"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "作為相依套件安裝"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld пакетів відповідають “%2$@”"
           }
         }
       }
     },
-    "Casks" : {
-      "comment" : "Discover casks section header while searching\nScope picker: casks only",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Casks"
+    "1 package matches “%@”": {
+      "comment": "Discover subhead, single search result",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "1 paquet trouvé pour « %@ »"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cask"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 paquete coincide con “%@”"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cask"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有 1 个软件包与“%@”匹配"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Caskar"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 個套件符合「%@」"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Casks"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 paket matchar ”%@”"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cask"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” 검색 결과 패키지 1개"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cask"
-          }
-        }
-      }
-    },
-    "Choose a package from Discover to see details." : {
-      "comment" : "Package detail placeholder body when nothing is selected",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecciona un paquete de Descubrir para ver los detalles."
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” に一致するパッケージ 1 件"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "「発見」からパッケージを選択すると詳細が表示されます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "둘러보기에서 패키지를 선택하면 세부사항이 표시됩니다."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Välj ett paket i Upptäck för att se information."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Виберіть пакет у розділі «Огляд» щоб переглянути деталі."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从“发现”中选择一个软件包以查看详情。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從「探索」選擇套件以查看詳細資訊。"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " 1 пакет відповідає “%@”"
           }
         }
       }
     },
-    "Could not load packages" : {
-      "comment" : "Discover subtitle on error",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se pudieron cargar los paquetes"
+    "30-day installs": {
+      "comment": "Package detail row: Homebrew analytics install count",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installations sur 30 jours"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "パッケージを読み込めませんでした"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargas en 30 días"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "패키지를 불러올 수 없음"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 天安装次数"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kunde inte läsa in paket"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 天內安裝次數"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не вдалось завантажити пакети"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installationer de senaste 30 dagarna"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法加载软件包"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30일간 설치 수"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法載入套件"
-          }
-        }
-      }
-    },
-    "Could not search packages" : {
-      "comment" : "Discover subtitle on search error",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se pudo completar la búsqueda"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30日間のインストール数"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "パッケージを検索できませんでした"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "패키지를 검색할 수 없음"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kunde inte söka efter paket"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не вдалось виконати пошук пакетів"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法搜索软件包"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法搜尋套件"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановлено за 30 днів"
           }
         }
       }
     },
-    "Dependencies" : {
-      "comment" : "Package detail section heading",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dependencias"
+    "All": {
+      "comment": "Scope picker: every package kind",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tous"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "依存関係"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "의존성"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beroenden"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Залежності"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alla"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "依赖项"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "相依套件"
-          }
-        }
-      }
-    },
-    "Details" : {
-      "comment" : "Package detail section heading",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Detalles"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべて"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "詳細"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "세부사항"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Information"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Деталі"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "详情"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "詳細資訊"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усе"
           }
         }
       }
     },
-    "Discover packages" : {
-      "comment" : "VoiceOver: the Discover results list",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paquetes de Descubrir"
+    "As dependency": {
+      "comment": "Install reason row: installed only because another package needed it",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "En tant que dépendance"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "パッケージを発見"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como dependencia"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "패키지 둘러보기"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作为依赖安装"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Upptäck paket"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作為相依套件安裝"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Огляд пакетів"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Som beroende"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "发现软件包"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "의존성으로 설치"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "探索套件"
-          }
-        }
-      }
-    },
-    "Formulae" : {
-      "comment" : "Discover formulae section header while searching\nScope picker: formulae only",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fórmulas"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依存関係として"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Formula"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Formula"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Formler"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Formulae"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Formula"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Formula"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Як залежність"
           }
         }
       }
     },
-    "Homepage" : {
-      "comment" : "Package detail row: homepage link",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sitio web"
+    "Casks": {
+      "comment": "Discover casks section header while searching\nScope picker: casks only",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Casks"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ホームページ"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casks"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "홈페이지"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hemsida"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Домашня сторінка"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caskar"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "主页"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "首頁"
-          }
-        }
-      }
-    },
-    "Install" : {
-      "comment" : "Discover detail: install button\nPackage detail section heading\nVoiceOver: install button",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalar"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インストール"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installera"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Встановити"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安装"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安裝"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casks"
           }
         }
       }
     },
-    "Install reason" : {
-      "comment" : "Package detail row: on request or as a dependency",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Motivo de instalación"
+    "Choose a package from Discover to see details.": {
+      "comment": "Package detail placeholder body when nothing is selected",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Choisissez un paquet dans Découvrir pour en afficher les détails."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インストール理由"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un paquete de Descubrir para ver los detalles."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치 이유"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从“发现”中选择一个软件包以查看详情。"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installationsorsak"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從「探索」選擇套件以查看詳細資訊。"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Причина встановлення"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välj ett paket i Upptäck för att se information."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安装原因"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "둘러보기에서 패키지를 선택하면 세부사항이 표시됩니다."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安裝原因"
-          }
-        }
-      }
-    },
-    "Installed" : {
-      "comment" : "Discover installed status badge accessibility label\nDiscover list row installed status\nDiscover package installed status\nPackage detail row: installed version(s)",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalado"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「発見」からパッケージを選択すると詳細が表示されます。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インストール済み"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치됨"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installerad"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Встановлено"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已安装"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已安裝"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виберіть пакет у розділі «Огляд» щоб переглянути деталі."
           }
         }
       }
     },
-    "INSTALLED" : {
-      "comment" : "Discover installed status badge label",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INSTALADO"
+    "Could not load packages": {
+      "comment": "Discover subtitle on error",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Impossible de charger les paquets"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インストール済み"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron cargar los paquetes"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치됨"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法加载软件包"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INSTALLERAD"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法載入套件"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ВСТАНОВЛЕНО"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunde inte läsa in paket"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已安装"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지를 불러올 수 없음"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已安裝"
-          }
-        }
-      }
-    },
-    "Installed on" : {
-      "comment" : "Package detail row: install date",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fecha de instalación"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージを読み込めませんでした"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インストール日"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치 날짜"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installerad den"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Дата встановлення "
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安装日期"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安裝日期"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалось завантажити пакети"
           }
         }
       }
     },
-    "Installing" : {
-      "comment" : "VoiceOver: package installing",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalando"
+    "Could not search packages": {
+      "comment": "Discover subtitle on search error",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Impossible de rechercher des paquets"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インストール中"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo completar la búsqueda"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설치 중"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法搜索软件包"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installerar"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法搜尋套件"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Встановлюється "
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunde inte söka efter paket"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在安装"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지를 검색할 수 없음"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在安裝"
-          }
-        }
-      }
-    },
-    "Installs this package on your Mac" : {
-      "comment" : "Command block summary above brew install",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instala este paquete en tu Mac"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージを検索できませんでした"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "このパッケージを Mac にインストールします"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 Mac에 패키지를 설치합니다"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installerar paketet på din Mac"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Встановлює цей пакет на ваш Мак"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在此 Mac 上安装该软件包"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在這部 Mac 上安裝此套件"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалось виконати пошук пакетів"
           }
         }
       }
     },
-    "Latest version" : {
-      "comment" : "Package detail row",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Última versión"
+    "Dependencies": {
+      "comment": "Package detail section heading",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Dépendances"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最新バージョン"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dependencias"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "최신 버전"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依赖项"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Senaste versionen"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相依套件"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Остання версія "
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beroenden"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最新版本"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "의존성"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最新版本"
-          }
-        }
-      }
-    },
-    "License" : {
-      "comment" : "Package detail row",
-      "localizations" : {
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Licence"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依存関係"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Licencia"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ライセンス"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "라이선스"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Licens"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ліцензія "
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "许可证"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "授權條款"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Залежності"
           }
         }
       }
     },
-    "Loading packages…" : {
-      "comment" : "Discover subtitle while loading",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cargando paquetes…"
+    "Details": {
+      "comment": "Package detail section heading",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Détails"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "パッケージを読み込み中…"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detalles"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "패키지 불러오는 중…"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "详情"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Läser in paket…"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "詳細資訊"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Завантаження пакетів…"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Information"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在加载软件包…"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "세부사항"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在載入套件…"
-          }
-        }
-      }
-    },
-    "Most-installed packages in the last 30 days" : {
-      "comment" : "Discover subhead on the trending landing",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paquetes más descargados en los últimos 30 días"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "詳細"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "過去30日間で最もインストールされたパッケージ"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "최근 30일간 가장 많이 설치된 패키지"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mest installerade paket de senaste 30 dagarna"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Найпопулярніші пакети за останні 30 днів"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "过去 30 天安装次数最多的软件包"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "過去 30 天內安裝次數最多的套件"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Деталі"
           }
         }
       }
     },
-    "No casks match" : {
-      "comment" : "Discover empty casks section",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ningún cask coincide"
+    "Discover packages": {
+      "comment": "VoiceOver: the Discover results list",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Découvrir des paquets"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一致する Cask はありません"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paquetes de Descubrir"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "일치하는 Cask 없음"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发现软件包"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inga caskar matchar"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探索套件"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Немає відповідних casks"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upptäck paket"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "没有匹配的 Cask"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지 둘러보기"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有符合條件的 Cask"
-          }
-        }
-      }
-    },
-    "No dependencies." : {
-      "comment" : "Package detail: empty dependency list",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sin dependencias."
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージを発見"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "依存関係はありません。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "의존성이 없습니다."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inga beroenden."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Немає залежностей"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无依赖项。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有相依套件。"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Огляд пакетів"
           }
         }
       }
     },
-    "No formulae match" : {
-      "comment" : "Discover empty formulae section",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ninguna fórmula coincide"
+    "Formulae": {
+      "comment": "Discover formulae section header while searching\nScope picker: formulae only",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Formules"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一致する Formula はありません"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fórmulas"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "일치하는 Formula 없음"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inga formler matchar"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Немає відповідних formulae"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formler"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "没有匹配的 Formula"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有符合條件的 Formula"
-          }
-        }
-      }
-    },
-    "No matches" : {
-      "comment" : "Discover list heading, zero search results",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sin coincidencias"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一致する項目はありません"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "일치 항목 없음"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inga träffar"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Немає збігів"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无匹配结果"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有符合項目"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formulae"
           }
         }
       }
     },
-    "No selection" : {
-      "comment" : "Package detail placeholder title when nothing is selected",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sin selección"
+    "Homepage": {
+      "comment": "Package detail row: homepage link",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Page d’accueil"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選択されていません"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sitio web"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택 항목 없음"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主页"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inget valt"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "首頁"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нічого не вибрано"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hemsida"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚未选择"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "홈페이지"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚未選取"
-          }
-        }
-      }
-    },
-    "Nothing found for “%@”" : {
-      "comment" : "Discover subhead, no search results",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se encontró nada para “%@”"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホームページ"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” に一致する項目は見つかりませんでした"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” 검색 결과 없음"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inget hittades för ”%@”"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нічого не знайдено для “%@”"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未找到与“%@”匹配的软件包"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "找不到符合「%@」的項目"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Домашня сторінка"
           }
         }
       }
     },
-    "Popular Casks" : {
-      "comment" : "Discover trending casks section header",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Casks populares"
+    "INSTALLED": {
+      "comment": "Discover installed status badge label",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "INSTALLÉ"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "人気の Cask"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INSTALADO"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "인기 Cask"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安装"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Populära caskar"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安裝"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Популярні Casks"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INSTALLERAD"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "热门 Cask"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치됨"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "熱門 Cask"
-          }
-        }
-      }
-    },
-    "Popular Formulae" : {
-      "comment" : "Discover trending formulae section header",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fórmulas populares"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール済み"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "人気の Formula"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "인기 Formula"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Populära formler"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Популярні Formulae"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "热门 Formula"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "熱門 Formula"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ВСТАНОВЛЕНО"
           }
         }
       }
     },
-    "Poured from bottle — %@" : {
-      "comment" : "Install date row; %@ is the formatted date",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalado desde binario precompilado — %@"
+    "Install": {
+      "comment": "Discover detail: install button\nPackage detail section heading\nVoiceOver: install button",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installer"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bottle からインストール — %@"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalar"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bottle에서 설치 — %@"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installerades från binärpaket: %@"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安裝"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Зібрано з bottle – %@"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installera"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从预编译包安装 — %@"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "以 bottle 安裝 — %@"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановити"
           }
         }
       }
     },
-    "Results" : {
-      "comment" : "Discover list heading, search results",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resultados"
+    "Install reason": {
+      "comment": "Package detail row: on request or as a dependency",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Motif de l’installation"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "結果"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motivo de instalación"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "결과"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装原因"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resultat"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安裝原因"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Результати"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installationsorsak"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "结果"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치 이유"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "結果"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール理由"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Причина встановлення"
           }
         }
       }
     },
-    "Scope" : {
-      "comment" : "Discover tab: formula/cask scope picker label",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tipo"
+    "Installed": {
+      "comment": "Discover installed status badge accessibility label\nDiscover list row installed status\nDiscover package installed status\nPackage detail row: installed version(s)",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installé"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "範囲"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalado"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "범위"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安装"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Omfattning"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安裝"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Область"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installerad"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "范围"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치됨"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "範圍"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール済み"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановлено"
           }
         }
       }
     },
-    "Search Homebrew’s Packages" : {
-      "comment" : "Search field placeholder, Discover tab",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buscar paquetes de Homebrew"
+    "Installed on": {
+      "comment": "Package detail row: install date",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installation"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew のパッケージを検索"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de instalación"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrew 패키지 검색"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装日期"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sök bland paketen i Homebrew"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安裝日期"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пошук пакетів Homebrew"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installerad den"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜索 Homebrew 软件包"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치 날짜"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋 Homebrew 套件"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール日"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дата встановлення "
           }
         }
       }
     },
-    "Searching…" : {
-      "comment" : "Discover subtitle while searching",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buscando…"
+    "Installing": {
+      "comment": "VoiceOver: package installing",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installation en cours"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "検索中…"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalando"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "검색 중…"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在安装"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Söker…"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在安裝"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пошук"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installerar"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在搜索…"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치 중"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在搜尋…"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール中"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановлюється "
           }
         }
       }
     },
-    "Something went wrong loading Discover packages." : {
-      "comment" : "Discover tab generic load failure",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Algo salió mal al cargar los paquetes de Descubrir."
+    "Installs this package on your Mac": {
+      "comment": "Command block summary above brew install",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installe ce paquet sur votre Mac."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "「発見」のパッケージを読み込み中に問題が発生しました。"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instala este paquete en tu Mac"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "둘러보기 패키지를 불러오는 중 문제가 발생했습니다."
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此 Mac 上安装该软件包"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Något gick fel när paket lästes in i Upptäck."
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在這部 Mac 上安裝此套件"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Щось пішло не так під час завантаження пакетів «Огляду»."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installerar paketet på din Mac"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "加载“发现”中的软件包时出错。"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 Mac에 패키지를 설치합니다"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "載入探索套件時發生錯誤。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このパッケージを Mac にインストールします"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановлює цей пакет на ваш Мак"
           }
         }
       }
     },
-    "Something went wrong searching the catalog." : {
-      "comment" : "Discover tab generic search failure",
-      "localizations" : {
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Something went wrong searching the catalogue."
+    "Latest version": {
+      "comment": "Package detail row",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Dernière version"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Algo salió mal al buscar en el catálogo."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última versión"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "カタログの検索中に問題が発生しました。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新版本"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "카탈로그를 검색하는 중 문제가 발생했습니다."
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新版本"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Något gick fel när katalogen söktes igenom."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senaste versionen"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Щось пішло не так під час пошуку в каталозі."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최신 버전"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜索软件包目录时出错。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新バージョン"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋套件目錄時發生錯誤。"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Остання версія "
           }
         }
       }
     },
-    "Something went wrong while installing this package." : {
-      "comment" : "Discover detail generic install error",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Algo salió mal al instalar este paquete."
+    "License": {
+      "comment": "Package detail row",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Licence"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "このパッケージのインストール中に問題が発生しました。"
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 패키지를 설치하는 중 문제가 발생했습니다."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencia"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Något gick fel när paketet installerades."
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "许可证"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Щось пішло не так під час встановлення цього пакета."
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "授權條款"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安装此软件包时出错。"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licens"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "安裝此套件時發生錯誤。"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "라이선스"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライセンス"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ліцензія "
           }
         }
       }
     },
-    "Source" : {
-      "comment" : "Package detail row: source tap",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Origen"
+    "Loading packages…": {
+      "comment": "Discover subtitle while loading",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Chargement des paquets…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ソース"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando paquetes…"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "출처"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在加载软件包…"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Källa"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入套件…"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Джерело"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läser in paket…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "来源"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지 불러오는 중…"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "來源"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージを読み込み中…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантаження пакетів…"
           }
         }
       }
     },
-    "Trending" : {
-      "comment" : "Discover list heading, trending landing",
-      "localizations" : {
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendencias"
+    "Most-installed packages in the last 30 days": {
+      "comment": "Discover subhead on the trending landing",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Paquets les plus installés ces 30 derniers jours"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トレンド"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paquetes más descargados en los últimos 30 días"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "인기"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "过去 30 天安装次数最多的软件包"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Populärt"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "過去 30 天內安裝次數最多的套件"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Популярне"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mest installerade paket de senaste 30 dagarna"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "热门"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 30일간 가장 많이 설치된 패키지"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "熱門趨勢"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "過去30日間で最もインストールされたパッケージ"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найпопулярніші пакети за останні 30 днів"
+          }
+        }
+      }
+    },
+    "No casks match": {
+      "comment": "Discover empty casks section",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucun cask correspondant"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún cask coincide"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有匹配的 Cask"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有符合條件的 Cask"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga caskar matchar"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일치하는 Cask 없음"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一致する Cask はありません"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає відповідних casks"
+          }
+        }
+      }
+    },
+    "No dependencies.": {
+      "comment": "Package detail: empty dependency list",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucune dépendance."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin dependencias."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无依赖项。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有相依套件。"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga beroenden."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "의존성이 없습니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依存関係はありません。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає залежностей"
+          }
+        }
+      }
+    },
+    "No formulae match": {
+      "comment": "Discover empty formulae section",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucune formule correspondante"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguna fórmula coincide"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有匹配的 Formula"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有符合條件的 Formula"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga formler matchar"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일치하는 Formula 없음"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一致する Formula はありません"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає відповідних formulae"
+          }
+        }
+      }
+    },
+    "No matches": {
+      "comment": "Discover list heading, zero search results",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucun résultat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin coincidencias"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无匹配结果"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有符合項目"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga träffar"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일치 항목 없음"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一致する項目はありません"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає збігів"
+          }
+        }
+      }
+    },
+    "No selection": {
+      "comment": "Package detail placeholder title when nothing is selected",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucune sélection"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin selección"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未选择"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未選取"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inget valt"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택 항목 없음"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択されていません"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нічого не вибрано"
+          }
+        }
+      }
+    },
+    "Nothing found for “%@”": {
+      "comment": "Discover subhead, no search results",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Aucun résultat pour « %@ »"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró nada para “%@”"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到与“%@”匹配的软件包"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到符合「%@」的項目"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inget hittades för ”%@”"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” 검색 결과 없음"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” に一致する項目は見つかりませんでした"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нічого не знайдено для “%@”"
+          }
+        }
+      }
+    },
+    "Popular Casks": {
+      "comment": "Discover trending casks section header",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Casks populaires"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casks populares"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门 Cask"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "熱門 Cask"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Populära caskar"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인기 Cask"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人気の Cask"
+          }
+        }
+      }
+    },
+    "Popular Formulae": {
+      "comment": "Discover trending formulae section header",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Formules populaires"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fórmulas populares"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门 Formula"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "熱門 Formula"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Populära formler"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인기 Formula"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人気の Formula"
+          }
+        }
+      }
+    },
+    "Poured from bottle — %@": {
+      "comment": "Install date row; %@ is the formatted date",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Installé à partir d’un binaire précompilé le %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalado desde binario precompilado — %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从预编译包安装 — %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以 bottle 安裝 — %@"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installerades från binärpaket: %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bottle에서 설치 — %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bottle からインストール — %@"
+          }
+        }
+      }
+    },
+    "Results": {
+      "comment": "Discover list heading, search results",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Résultats"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultados"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultat"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "결과"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果"
+          }
+        }
+      }
+    },
+    "Scope": {
+      "comment": "Discover tab: formula/cask scope picker label",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Type de paquet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "范围"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "範圍"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omfattning"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "범위"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "範囲"
+          }
+        }
+      }
+    },
+    "Search Homebrew’s Packages": {
+      "comment": "Search field placeholder, Discover tab",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Rechercher des paquets Homebrew"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar paquetes de Homebrew"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索 Homebrew 软件包"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋 Homebrew 套件"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sök bland paketen i Homebrew"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew 패키지 검색"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew のパッケージを検索"
+          }
+        }
+      }
+    },
+    "Searching…": {
+      "comment": "Discover subtitle while searching",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Recherche en cours…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在搜索…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在搜尋…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Söker…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검색 중…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索中…"
+          }
+        }
+      }
+    },
+    "Something went wrong loading Discover packages.": {
+      "comment": "Discover tab generic load failure",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Une erreur est survenue lors du chargement des paquets dans Découvrir."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo salió mal al cargar los paquetes de Descubrir."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加载“发现”中的软件包时出错。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "載入探索套件時發生錯誤。"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Något gick fel när paket lästes in i Upptäck."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "둘러보기 패키지를 불러오는 중 문제가 발생했습니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「発見」のパッケージを読み込み中に問題が発生しました。"
+          }
+        }
+      }
+    },
+    "Something went wrong searching the catalog.": {
+      "comment": "Discover tab generic search failure",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Une erreur est survenue lors de la recherche dans le catalogue."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong searching the catalogue."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo salió mal al buscar en el catálogo."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索软件包目录时出错。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋套件目錄時發生錯誤。"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Något gick fel när katalogen söktes igenom."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카탈로그를 검색하는 중 문제가 발생했습니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カタログの検索中に問題が発生しました。"
+          }
+        }
+      }
+    },
+    "Something went wrong while installing this package.": {
+      "comment": "Discover detail generic install error",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Une erreur est survenue lors de l’installation de ce paquet."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo salió mal al instalar este paquete."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装此软件包时出错。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安裝此套件時發生錯誤。"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Något gick fel när paketet installerades."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 패키지를 설치하는 중 문제가 발생했습니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このパッケージのインストール中に問題が発生しました。"
+          }
+        }
+      }
+    },
+    "Source": {
+      "comment": "Package detail row: source tap",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Source"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Origen"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来源"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來源"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Källa"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출처"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ソース"
+          }
+        }
+      }
+    },
+    "Trending": {
+      "comment": "Discover list heading, trending landing",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tendances"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencias"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热门"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "熱門趨勢"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Populärt"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인기"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トレンド"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

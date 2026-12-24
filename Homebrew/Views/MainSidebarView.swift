@@ -89,7 +89,7 @@ struct MainSidebarView: View {
                     .foregroundStyle(isSelected ? Color.brewTextBrand : Color.brewTextSecondary)
                     .frame(width: BrewLayout.sidebarIconWidth)
                 Text(title)
-                    .font(.brewBody)
+                    .brewFont(.body)
                     .foregroundStyle(isSelected ? Color.brewTextBrand : Color.brewTextPrimary)
                 Spacer(minLength: 0)
                 trailingAccessory()

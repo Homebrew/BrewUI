@@ -29,10 +29,10 @@ struct DoctorView: View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             VStack(alignment: .leading, spacing: BrewSpacing.xs) {
                 Text("Doctor", bundle: #bundle, comment: "Doctor tab heading")
-                    .font(.brewTitle2)
+                    .brewFont(.title2)
                     .foregroundStyle(Color.brewTextPrimary)
                 Text(viewModel.subtitle)
-                    .font(.brewSubheadline)
+                    .brewFont(.subheadline)
                     .foregroundStyle(Color.brewTextSecondary)
                 if let lastCheckedAt = viewModel.lastCheckedAt {
                     LastUpdatedLabel(lead: LocalizedStringResource(
@@ -94,13 +94,13 @@ struct DoctorView: View {
     private var healthyState: some View {
         VStack(spacing: BrewSpacing.md) {
             Image(systemName: "checkmark.seal.fill")
-                .font(.system(size: 44))
+                .brewScaledFont(size: 44)
                 .foregroundStyle(Color.brewStatusSuccess)
             Text("Your system is ready to brew", bundle: #bundle, comment: "Doctor healthy state title")
-                .font(.brewTitle3)
+                .brewFont(.title3)
                 .foregroundStyle(Color.brewTextPrimary)
             Text("brew doctor found no problems.", bundle: #bundle, comment: "Doctor healthy state body")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
@@ -160,7 +160,7 @@ private struct DoctorSeveritySectionHeader: View {
 
     var body: some View {
         Text(DoctorSeverityStyle.displayName(severity))
-            .font(.brewSubheadline.weight(.semibold))
+            .brewFont(.subheadline, weight: .semibold)
             .foregroundStyle(DoctorSeverityStyle.foreground(severity))
     }
 }

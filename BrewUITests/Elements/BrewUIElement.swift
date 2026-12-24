@@ -92,4 +92,6 @@ enum BrewUITestTimeout {
     static let launch: TimeInterval = 60
     /// A mutating run: spawn, stream, exit, then the repository's forced reconcile.
     static let command: TimeInterval = 30
+    /// Menu items are snapshotted when their menu opens, which takes several seconds on a loaded machine.
+    static let menu: TimeInterval = 30
 }

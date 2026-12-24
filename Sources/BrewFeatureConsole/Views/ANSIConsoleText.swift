@@ -18,10 +18,19 @@ enum ANSIConsoleText {
 
     private static let lineSpacing = BrewSpacing.xxs
 
+    static func font(scale: CGFloat) -> NSFont {
+        scale == 1.0 ? font : NSFont.monospacedSystemFont(ofSize: NSFont.systemFontSize * scale, weight: .regular)
+    }
+
+    static func boldFont(scale: CGFloat) -> NSFont {
+        scale == 1.0 ? boldFont : NSFont.monospacedSystemFont(ofSize: NSFont.systemFontSize * scale, weight: .bold)
+    }
+
     /// Newline-terminated to match ``ConsoleTranscript/text(of:)``, whose offsets address this text.
     static func attributed(
         for line: BrewCommandOutputLine,
         standardErrorIsNormalOutput: Bool = false,
+        scale: CGFloat = 1.0,
     ) -> NSAttributedString {
         let result = NSMutableAttributedString()
         let fallback = defaultColor(
@@ -34,20 +43,29 @@ enum ANSIConsoleText {
                 attributes: attributes(
                     color: span.style.foreground.map(color(for:)) ?? fallback,
                     bold: span.style.bold,
+                    scale: scale,
                 ),
             ))
         }
-        result.append(NSAttributedString(string: "\n", attributes: attributes(color: fallback, bold: false)))
+        result.append(NSAttributedString(
+            string: "\n",
+            attributes: attributes(color: fallback, bold: false, scale: scale),
+        ))
         return result
     }
 
     static func attributed(
         for lines: [BrewCommandOutputLine],
         standardErrorIsNormalOutput: Bool = false,
+        scale: CGFloat = 1.0,
     ) -> NSAttributedString {
         let result = NSMutableAttributedString()
         for line in lines {
-            result.append(attributed(for: line, standardErrorIsNormalOutput: standardErrorIsNormalOutput))
+            result.append(attributed(
+                for: line,
+                standardErrorIsNormalOutput: standardErrorIsNormalOutput,
+                scale: scale,
+            ))
         }
         return result
     }
@@ -88,15 +106,24 @@ enum ANSIConsoleText {
         }
     }
 
-    private static func attributes(color: Color, bold: Bool) -> [NSAttributedString.Key: Any] {
+    private static func attributes(color: Color, bold: Bool, scale: CGFloat) -> [NSAttributedString.Key: Any] {
         [
-            .font: bold ? boldFont : font,
+            .font: bold ? boldFont(scale: scale) : font(scale: scale),
             .foregroundColor: NSColor(color),
-            .paragraphStyle: paragraphStyle,
+            .paragraphStyle: paragraphStyle(scale: scale),
         ]
     }
 
-    private static let paragraphStyle: NSParagraphStyle = {
+    private static func paragraphStyle(scale: CGFloat) -> NSParagraphStyle {
+        guard scale != 1.0 else {
+            return defaultParagraphStyle
+        }
+        let style = NSMutableParagraphStyle()
+        style.lineSpacing = lineSpacing * scale
+        return style
+    }
+
+    private static let defaultParagraphStyle: NSParagraphStyle = {
         let style = NSMutableParagraphStyle()
         style.lineSpacing = lineSpacing
         return style

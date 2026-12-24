@@ -82,3 +82,11 @@ custom_rules:
     regex: '\.assumeIsolated\s*\{'
     message: "MainActor.assumeIsolated asserts isolation without compile-time verification. Justify with a comment explaining why the assumption holds at this call site."
     severity: error
+
+  raw_font:
+    name: "Raw Font"
+    regex: '\.font\s*\('
+    excluded_match_kinds: [comment, doccomment, string]
+    excluded: '(^|/)(Tests|BrewTests|BrewUITests)/|/BrewFonts\.swift$'
+    message: "Use .brewFont(_:) or .brewScaledFont(size:) so text follows View menu text zoom. For a size that must stay fixed, justify it with a comment, then add // swiftlint:disable:next raw_font"
+    severity: error

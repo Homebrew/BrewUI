@@ -10,6 +10,7 @@ import SwiftUI
 
 struct InstalledPackageDetailHeroSection: View {
     let viewModel: InstalledPackageDetailViewModel
+    @Environment(\.brewTextScale) private var textScale
 
     var body: some View {
         let chrome = viewModel.packageKind.chrome
@@ -17,9 +18,9 @@ struct InstalledPackageDetailHeroSection: View {
             ZStack {
                 RoundedRectangle(cornerRadius: BrewRadius.lg)
                     .strokeBorder(accentColor(chrome.accent), lineWidth: 1)
-                    .frame(width: 44, height: 44)
+                    .frame(width: 44 * textScale, height: 44 * textScale)
                 Image(systemName: "cube.box.fill")
-                    .font(.title2)
+                    .brewFont(.title2, weight: .regular)
                     .foregroundStyle(accentColor(chrome.accent))
             }
             .accessibilityHidden(true)
@@ -40,7 +41,7 @@ struct InstalledPackageDetailHeroSection: View {
 
                 if let subtitle = heroSubtitle {
                     Text(subtitle)
-                        .font(.brewSubheadline)
+                        .brewFont(.subheadline)
                         .foregroundStyle(Color.brewTextSecondary)
                 }
             }
@@ -49,7 +50,7 @@ struct InstalledPackageDetailHeroSection: View {
 
     private func packageName(singleLine: Bool) -> some View {
         Text(viewModel.packageName)
-            .font(.brewTitle1)
+            .brewFont(.title1)
             .foregroundStyle(Color.brewTextPrimary)
             .lineLimit(singleLine ? 1 : nil)
             .fixedSize(horizontal: singleLine, vertical: false)
@@ -58,7 +59,7 @@ struct InstalledPackageDetailHeroSection: View {
     private func packageBadges(chrome: PackageKindChrome) -> some View {
         Group {
             Text(chrome.badgeLabel)
-                .font(.brewCaption2)
+                .brewFont(.caption2)
                 .foregroundStyle(accentColor(chrome.accent))
                 .padding(.horizontal, BrewSpacing.sm)
                 .padding(.vertical, BrewSpacing.xs)
@@ -84,7 +85,7 @@ struct InstalledPackageDetailHeroSection: View {
             }
             if !viewModel.showsUpgradeAvailable, !viewModel.isDeprecated {
                 Image(systemName: "checkmark.circle.fill")
-                    .font(.brewTitle3)
+                    .brewFont(.title3)
                     .foregroundStyle(Color.brewStatusSuccess)
                     .accessibilityLabel(String(localized: "Installed", bundle: #bundle, comment: "VoiceOver: package is installed"))
             }
@@ -151,11 +152,11 @@ struct InstalledPackageDetailMetadataSection: View {
     private func detailRow(label: String, value: String, valueColor: Color = .brewTextPrimary, valueFontWeight: Font.Weight = .medium) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             Text(label)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: labelWidth, alignment: .leading)
             Text(value)
-                .font(.brewCallout.weight(valueFontWeight))
+                .brewFont(.callout, weight: valueFontWeight)
                 .foregroundStyle(valueColor)
                 .textSelection(.enabled)
             Spacer(minLength: 0)
@@ -165,21 +166,21 @@ struct InstalledPackageDetailMetadataSection: View {
     private func sourceRow(tap: String, url: URL?) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             Text("Source", bundle: #bundle, comment: "Package detail row: source tap")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: labelWidth, alignment: .leading)
             if let url {
                 Link(destination: url) {
                     HStack(spacing: BrewSpacing.xxs) {
                         Text(tap)
-                            .font(.brewCallout.weight(.medium))
+                            .brewFont(.callout, weight: .medium)
                         Image(systemName: "arrow.up.right")
-                            .font(.brewCaption2)
+                            .brewFont(.caption2)
                     }
                 }
             } else {
                 Text(tap)
-                    .font(.brewCallout.weight(.medium))
+                    .brewFont(.callout, weight: .medium)
                     .foregroundStyle(Color.brewTextPrimary)
                     .textSelection(.enabled)
             }
@@ -190,15 +191,15 @@ struct InstalledPackageDetailMetadataSection: View {
     private func homepageRow(url: URL, title: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: BrewSpacing.sm) {
             Text("Homepage", bundle: #bundle, comment: "Package detail row: homepage link")
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .frame(width: labelWidth, alignment: .leading)
             Link(destination: url) {
                 HStack(spacing: BrewSpacing.xxs) {
                     Text(title)
-                        .font(.brewCallout.weight(.medium))
+                        .brewFont(.callout, weight: .medium)
                     Image(systemName: "arrow.up.right")
-                        .font(.brewCaption2)
+                        .brewFont(.caption2)
                 }
             }
             Spacer(minLength: 0)
@@ -220,7 +221,7 @@ struct InstalledPackageDetailDependentsSection: View {
             dependentsHeading
             if viewModel.dependentRelationships.isEmpty {
                 Text("No dependents.", bundle: #bundle, comment: "Package detail: nothing depends on this package")
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewTextSecondary)
             } else {
                 InstalledPackageDetailRelationshipList(
@@ -237,7 +238,7 @@ struct InstalledPackageDetailDependentsSection: View {
             PackageDetailSectionHeading(title: LocalizedStringResource("Dependents", bundle: #bundle, comment: "Package detail section heading: packages that depend on this one"))
             if let badgeTitle = viewModel.uninstallItem.usedByBlockingBadgeTitle {
                 Text(badgeTitle)
-                    .font(.brewCaption2.weight(.semibold))
+                    .brewFont(.caption2, weight: .semibold)
                     .foregroundStyle(Color.brewTextOnBrand)
                     .padding(.horizontal, BrewSpacing.xs)
                     .padding(.vertical, BrewSpacing.xxs)
@@ -256,9 +257,9 @@ struct UninstallBlockedCallout: View {
         HStack(alignment: .top, spacing: BrewSpacing.sm) {
             Image(systemName: "exclamationmark.triangle.fill")
                 .brewWarningGlyphStyle()
-                .font(.brewSubheadline)
+                .brewFont(.subheadline)
             (Text(lead).fontWeight(.semibold) + Text(verbatim: " ") + Text(bodyText))
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextPrimary)
         }
         .padding(BrewSpacing.sm)
@@ -276,7 +277,7 @@ struct InstalledPackageDetailRelationshipList: View {
         VStack(alignment: .leading, spacing: BrewSpacing.xs) {
             if relationships.isEmpty {
                 Text("None.", bundle: #bundle, comment: "Package detail: empty relationship list")
-                    .font(.brewCallout)
+                    .brewFont(.callout)
                     .foregroundStyle(Color.brewTextSecondary)
             } else {
                 ForEach(relationships) { relationship in
@@ -298,12 +299,12 @@ struct InstalledPackageDetailRelationshipList: View {
                     .fill(dotStyle.color)
                     .frame(width: 6, height: 6)
                 Text(relationship.displayName)
-                    .font(.brewCode)
+                    .brewFont(.code)
                     .foregroundStyle(Color.brewTextPrimary)
                     .frame(maxWidth: .infinity, alignment: .leading)
                 if isInstalled {
                     Image(systemName: "chevron.right")
-                        .font(.brewCaption)
+                        .brewFont(.caption)
                         .foregroundStyle(Color.brewTextTertiary)
                 }
             }

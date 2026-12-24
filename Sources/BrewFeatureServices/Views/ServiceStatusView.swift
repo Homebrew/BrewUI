@@ -12,7 +12,7 @@ struct ServiceStatusView: View {
             Text(verbatim: service.status)
                 .foregroundStyle(tone == .failed ? Color.brewStatusError : .brewTextPrimary)
         }
-        .font(.brewCaption)
+        .brewFont(.caption)
     }
 }
 
@@ -28,7 +28,7 @@ struct ServiceStatusBadge: View {
                 .textCase(.uppercase)
                 .foregroundStyle(Color.brewTextPrimary)
         }
-        .font(.brewCaption2)
+        .brewFont(.caption2)
         .padding(.horizontal, BrewSpacing.sm)
         .padding(.vertical, BrewSpacing.xs)
         .background {

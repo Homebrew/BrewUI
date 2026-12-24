@@ -103,13 +103,13 @@ struct ConfigView: View {
     ) -> some View {
         VStack(spacing: BrewSpacing.md) {
             Image(systemName: systemImage)
-                .font(.brewTitle1)
+                .brewFont(.title1)
                 .foregroundStyle(tint)
             Text(title)
-                .font(.brewTitle3)
+                .brewFont(.title3)
                 .foregroundStyle(Color.brewTextPrimary)
             Text(message)
-                .font(.brewCallout)
+                .brewFont(.callout)
                 .foregroundStyle(Color.brewTextSecondary)
                 .multilineTextAlignment(.center)
             Button(String(localized: "Refresh", bundle: #bundle, comment: "Configuration header: re-run brew config"), systemImage: "arrow.clockwise") {

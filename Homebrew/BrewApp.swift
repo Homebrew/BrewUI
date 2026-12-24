@@ -25,6 +25,8 @@ struct BrewApp: App {
 
     @Environment(\.scenePhase) private var scenePhase
 
+    @AppStorage private var textSizeStep: Int
+
     private let commandCenter: SerialBrewCommandCenter
     private let commandFactory = LiveBrewMutatingCommandFactory()
     private let installedInventoryCache: InstalledInventoryCache
@@ -57,6 +59,7 @@ struct BrewApp: App {
         let launchOutcome = SelfUpgradeLaunchNotice(defaultsKeyPrefix: selfUpgradeKeyPrefix).consume()
         let catalogue = Self.makeCatalogueCache(fixtures: fixtures)
         let discoverAnalytics = Self.makeDiscoverAnalyticsCache(fixtures: fixtures)
+        _textSizeStep = Self.makeTextSizeStorage(fixtures: fixtures)
         // One context for every brew invocation: command center, installed inventory and `brew config`.
         let executionContext = Self.executionContext(uiTesting: uiTesting, fixtures: fixtures)
         let installedPackages = BrewInstalledPackagesRepository(executionContext: executionContext, cache: inventoryCache)
@@ -106,9 +109,35 @@ struct BrewApp: App {
         NSWindow.allowsAutomaticWindowTabbing = false
     }
 
+    /// Under `-uiTesting` the step lives under the run's prefixed key, isolated from the host user's setting.
+    private static func makeTextSizeStorage(
+        fixtures: BrewUITestingFixtureInstaller.Installation?,
+    ) -> AppStorage<Int> {
+        AppStorage(wrappedValue: BrewTextSize.defaultStep, defaultsKeyPrefix(base: BrewTextSize.storageKey, fixtures: fixtures))
+    }
+
     var body: some Scene {
+        let textScale = BrewTextSize(step: textSizeStep).scale
         WindowGroup {
             MainWindowView()
+                .environment(\.brewTextScale, textScale)
+                // The scaled default for text that sets no token. `.brewFont` here would sit outside the scale it reads.
+                // swiftlint:disable:next raw_font
+                .font(BrewFontStyle.body.font(scale: textScale))
+                .background {
+                    // US and similar keyboards place `+` on `⇧=`, so also handle unshifted `⌘=`. SwiftUI can keep
+                    // a stale copy of this hidden button's action, so it reads the step when it runs and relies on
+                    // `bigger()` clamping rather than a `disabled` state.
+                    Button {
+                        textSizeStep = BrewTextSize(step: textSizeStep).bigger().step
+                    } label: {
+                        EmptyView()
+                    }
+                    .keyboardShortcut("=", modifiers: .command)
+                    .accessibilityHidden(true)
+                    .frame(width: 0, height: 0)
+                    .opacity(0)
+                }
                 .environment(\.brewCommandCenter, commandCenter)
                 .environment(\.mutatingCommandFactory, commandFactory)
                 .environment(\.installedPackagesRepository, installedPackagesRepository)
@@ -153,6 +182,7 @@ struct BrewApp: App {
             SearchCommands()
             SidebarCommands()
             RefreshCommands()
+            TextSizeCommands(step: $textSizeStep)
             ConsoleCommands()
             BrewfileCommands()
             ToolsCommands()

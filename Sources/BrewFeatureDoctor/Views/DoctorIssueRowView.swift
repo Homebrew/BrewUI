@@ -17,12 +17,12 @@ struct DoctorIssueRowView: View {
                 .imageScale(.medium)
             VStack(alignment: .leading, spacing: BrewSpacing.xxs) {
                 Text(item.title)
-                    .font(.brewBody)
+                    .brewFont(.body)
                     .foregroundStyle(Color.brewTextPrimary)
                     .lineLimit(2)
                 if item.hasRunnableFix {
                     Label(String(localized: "Fix available", bundle: #bundle, comment: "Doctor issue row badge"), systemImage: "wrench.and.screwdriver")
-                        .font(.brewCaption)
+                        .brewFont(.caption)
                         .foregroundStyle(Color.brewTextBrand)
                 }
             }

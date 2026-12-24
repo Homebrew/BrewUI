@@ -83,10 +83,10 @@ struct ServicesView: View {
         VStack(alignment: .leading, spacing: BrewSpacing.md) {
             VStack(alignment: .leading, spacing: BrewSpacing.xs) {
                 Text("Services", bundle: #bundle, comment: "Services list heading")
-                    .font(.brewTitle2)
+                    .brewFont(.title2)
                     .foregroundStyle(Color.brewTextPrimary)
                 if let subtitle = viewModel.runningServiceSubtitle {
-                    Text(subtitle).font(.brewSubheadline).foregroundStyle(Color.brewTextSecondary)
+                    Text(subtitle).brewFont(.subheadline).foregroundStyle(Color.brewTextSecondary)
                 }
             }
             .accessibilityElement(children: .combine)
@@ -115,7 +115,7 @@ struct ServicesView: View {
                 Text(message).foregroundStyle(Color.brewStatusError).textSelection(.enabled)
             }
             if let message = viewModel.actionFailure {
-                Text(verbatim: message).font(.brewCallout).foregroundStyle(Color.brewStatusError)
+                Text(verbatim: message).brewFont(.callout).foregroundStyle(Color.brewStatusError)
                     .textSelection(.enabled)
                     .axid(.serviceActionError)
             }
@@ -148,9 +148,9 @@ struct ServicesView: View {
     private func emptyState(title: LocalizedStringResource, detail: LocalizedStringResource) -> some View {
         VStack(spacing: BrewSpacing.md) {
             Text(title)
-                .font(.brewTitle2).foregroundStyle(Color.brewTextPrimary)
+                .brewFont(.title2).foregroundStyle(Color.brewTextPrimary)
             Text(detail)
-                .font(.brewCallout).foregroundStyle(Color.brewTextSecondary)
+                .brewFont(.callout).foregroundStyle(Color.brewTextSecondary)
                 .multilineTextAlignment(.center)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -163,7 +163,7 @@ struct ServicesView: View {
         ScrollViewReader { proxy in
             List(services) { service in
                 VStack(alignment: .leading, spacing: BrewSpacing.xs) {
-                    Text(verbatim: service.name).font(.brewBodyEmphasized)
+                    Text(verbatim: service.name).brewFont(.bodyEmphasized)
                     ServiceStatusView(service: service)
                 }
                 .padding(.vertical, BrewSpacing.xs)

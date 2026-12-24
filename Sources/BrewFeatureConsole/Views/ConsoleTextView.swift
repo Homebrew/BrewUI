@@ -23,6 +23,7 @@ struct ConsoleTextView: NSViewRepresentable {
 
     /// Stored rather than read off `context.environment`, so a flip is guaranteed to re-invoke the update.
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.brewTextScale) private var textScale
 
     func makeCoordinator() -> Coordinator {
         Coordinator()
@@ -71,9 +72,12 @@ struct ConsoleTextView: NSViewRepresentable {
         }
         let coordinator = context.coordinator
         // A different job, or a restyle of every line, is a re-render rather than an edit.
-        if coordinator.jobID != jobID || coordinator.colorScheme != colorScheme {
+        let keepsSelection = coordinator.jobID == jobID && coordinator.colorScheme == colorScheme
+        let selectionBeforeClear = textView.selectedRanges.map(\.rangeValue)
+        if coordinator.jobID != jobID || coordinator.colorScheme != colorScheme || coordinator.textScale != textScale {
             coordinator.jobID = jobID
             coordinator.colorScheme = colorScheme
+            coordinator.textScale = textScale
             coordinator.transcript = ConsoleTranscript()
             storage.setAttributedString(NSAttributedString())
         }
@@ -81,12 +85,13 @@ struct ConsoleTextView: NSViewRepresentable {
         guard let edit = coordinator.transcript.update(to: lines) else {
             return
         }
-        let selection = textView.selectedRanges.map(\.rangeValue)
+        let selection = keepsSelection ? selectionBeforeClear : textView.selectedRanges.map(\.rangeValue)
         storage.replaceCharacters(
             in: NSRange(location: edit.location, length: edit.length),
             with: ANSIConsoleText.attributed(
                 for: edit.lines,
                 standardErrorIsNormalOutput: standardErrorIsNormalOutput,
+                scale: textScale,
             ),
         )
         textView.selectedRanges = ConsoleTextSelection
@@ -100,6 +105,7 @@ struct ConsoleTextView: NSViewRepresentable {
         var transcript = ConsoleTranscript()
         var jobID: CommandJobID?
         var colorScheme: ColorScheme?
+        var textScale: CGFloat?
     }
 }
 
