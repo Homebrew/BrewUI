@@ -415,7 +415,15 @@
       }
     },
     "Actual Size": {
-      "comment": "View menu: reset text size to default (⌘0)"
+      "comment": "View menu: reset text size to default (⌘0)",
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фактичний розмір"
+          }
+        }
+      }
     },
     "Copied": {
       "comment": "Command block: shown briefly after copying",
@@ -836,10 +844,26 @@
       }
     },
     "Make Text Bigger": {
-      "comment": "View menu: increase text size (⌘+)"
+      "comment": "View menu: increase text size (⌘+)",
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Збільшити текст"
+          }
+        }
+      }
     },
     "Make Text Smaller": {
-      "comment": "View menu: decrease text size (⌘-)"
+      "comment": "View menu: decrease text size (⌘-)",
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зменшити текст"
+          }
+        }
+      }
     },
     "Refresh": {
       "comment": "View menu: refresh every surface (⌘R)",
