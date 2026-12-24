@@ -94,9 +94,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld запущених сервісів"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld запущений сервіс"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld запущені сервіси"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld запущених сервісів"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld запущених сервісів"
+                }
+              }
+            }
           }
         }
       }

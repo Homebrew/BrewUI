@@ -259,9 +259,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Поточні фільтри приховують %lld застарілих пакетів."
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Поточний фільтр приховує %lld застарілий пакет."
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Поточні фільтри приховують %lld застарілі пакети."
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Поточні фільтри приховують %lld застарілих пакетів."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Поточні фільтри приховують %lld застарілих пакетів."
+                }
+              }
+            }
           }
         }
       }
@@ -342,9 +366,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld пакети"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакет"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакети"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакетів"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакетів"
+                }
+              }
+            }
           }
         }
       }
@@ -454,9 +502,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld пакетів можна оновити"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакет можна оновити"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакети можна оновити"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакетів можна оновити"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld пакетів можна оновити"
+                }
+              }
+            }
           }
         }
       }
@@ -525,9 +597,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld доступних оновленнь"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld доступне оновлення"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld доступні оновлення"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld доступних оновлень"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld доступних оновлень"
+                }
+              }
+            }
           }
         }
       }
@@ -843,9 +939,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Усі %lld встановлених пакетів оновлено."
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Усі %lld встановлені пакети оновлено."
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Усі %lld встановлені пакети оновлено."
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Усі %lld встановлених пакетів оновлено."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Усі %lld встановлених пакетів оновлено."
+                }
+              }
+            }
           }
         }
       }
@@ -2492,9 +2612,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Немає збігів серед %lld застарілих пакетів"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Немає збігів серед %lld застарілого пакета"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Немає збігів серед %lld застарілих пакетів"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Немає збігів серед %lld застарілих пакетів"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Немає збігів серед %lld застарілих пакетів"
+                }
+              }
+            }
           }
         }
       }
@@ -3982,9 +4126,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Оновити все (%lld)"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити все (%lld)"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити все (%lld)"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити все (%lld)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити все (%lld)"
+                }
+              }
+            }
           }
         }
       }
@@ -4053,9 +4221,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Оновити всі %lld пакетів"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити %lld пакет"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити всі %lld пакети"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити всі %lld пакетів"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновити всі %lld пакетів"
+                }
+              }
+            }
           }
         }
       }
@@ -4424,9 +4616,33 @@
           }
         },
         "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Оновлює %lld пакетів, що відповідають пошуку "
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновлює %lld пакет, що відповідає пошуку"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновлює %lld пакети, що відповідають пошуку"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновлює %lld пакетів, що відповідають пошуку"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Оновлює %lld пакетів, що відповідають пошуку"
+                }
+              }
+            }
           }
         }
       }
