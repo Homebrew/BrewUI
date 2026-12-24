@@ -9,6 +9,12 @@
             "state" : "translated",
             "value" : "古いバージョン、ダウンロード、ログ（%lld件）"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld старих версій, завантажень і журналів"
+          }
         }
       }
     },
@@ -19,6 +25,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不要な依存関係（%lld件）"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld непотрібних залежностей"
           }
         }
       }
@@ -31,6 +43,12 @@
             "state" : "translated",
             "value" : "古いバージョン、ダウンロード、ログ（1件）"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 стара версія, завантаження або журнал"
+          }
         }
       }
     },
@@ -41,6 +59,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "不要な依存関係（1件）"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 непотрібна залежність"
           }
         }
       }
@@ -53,6 +77,12 @@
             "state" : "translated",
             "value" : "約%@を解放できます"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Можна звільнити близько %@"
+          }
         }
       }
     },
@@ -63,6 +93,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "--prune=allを追加します。指定しない場合、Homebrewは再インストールを速くするために最近のダウンロードを残します。"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додає --prune=all. Без нього Homebrew зберігає недавні завантаження, щоб перевстановлення було швидшим."
+          }
+        }
+      }
+    },
+    "brew cleanup found no old versions, stale downloads or unneeded dependencies." : {
+      "comment" : "Cleanup empty state body",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "brew cleanupで古いバージョン、古いダウンロード、不要な依存関係は見つかりませんでした。"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "brew cleanup не знайшов старих версій, застарілих завантажень або непотрібних залежностей.  "
           }
         }
       }
@@ -75,6 +128,12 @@
             "state" : "translated",
             "value" : "リンク切れ"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бите посилання"
+          }
         }
       }
     },
@@ -85,6 +144,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キャンセル"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скасувати"
           }
         }
       }
@@ -97,6 +162,12 @@
             "state" : "translated",
             "value" : "再確認中"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторна перевірка "
+          }
         }
       }
     },
@@ -107,6 +178,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "クリーンアップ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити"
           }
         }
       }
@@ -119,6 +196,12 @@
             "state" : "translated",
             "value" : "Homebrewをクリーンアップ"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити Homebrew"
+          }
         }
       }
     },
@@ -129,6 +212,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrewでクリーンアップできる項目を確認できませんでした。"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося перевірити, що Homebrew може очистити."
           }
         }
       }
@@ -141,6 +230,12 @@
             "state" : "translated",
             "value" : "完了"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
         }
       }
     },
@@ -151,6 +246,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "空のフォルダ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порожня тека"
           }
         }
       }
@@ -163,6 +264,12 @@
             "state" : "translated",
             "value" : "Homebrewはこのリストに表示されていない行も出力したため、リストが不完全な可能性があります："
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew також вивів рядки, яких немає в цьому списку, тому він може бути неповним:"
+          }
         }
       }
     },
@@ -173,6 +280,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "依存関係としてのみインストールされ、現在はどのFormulaにも必要とされていません。"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Встановлено лише як залежності від formulae, яким вони більше не потрібні."
           }
         }
       }
@@ -185,6 +298,12 @@
             "state" : "translated",
             "value" : "クリーンアップする項目はありません"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає чого очищати"
+          }
         }
       }
     },
@@ -195,6 +314,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "古いバージョンとキャッシュされたダウンロードは削除され、復元できません。"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Старі версії та кешовані завантаження видаляються і їх не можна відновити."
           }
         }
       }
@@ -207,6 +332,12 @@
             "state" : "translated",
             "value" : "クリーンアップの準備ができました"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово до очищення"
+          }
         }
       }
     },
@@ -217,6 +348,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "キャッシュされたダウンロードをすべて削除"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видалити всі кешовані завантаження "
           }
         }
       }
@@ -229,6 +366,12 @@
             "state" : "translated",
             "value" : "上記のすべての項目と、参照されていないキャッシュ済みのダウンロードを削除します"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видаляє все перелічене вище, а також неповʼязані кешовані завантаження "
+          }
         }
       }
     },
@@ -239,6 +382,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再試行"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторити"
           }
         }
       }
@@ -251,6 +400,12 @@
             "state" : "translated",
             "value" : "%@もアンインストールされます。"
           }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Це також видалить %@."
+          }
         }
       }
     },
@@ -262,16 +417,11 @@
             "state" : "translated",
             "value" : "現在の操作が完了するまでお待ちください。"
           }
-        }
-      }
-    },
-    "brew cleanup found no old versions, stale downloads or unneeded dependencies." : {
-      "comment" : "Cleanup empty state body",
-      "localizations" : {
-        "ja" : {
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "brew cleanupで古いバージョン、古いダウンロード、不要な依存関係は見つかりませんでした。"
+            "value" : "Зачекайте поки завершиться поточна операція."
           }
         }
       }
