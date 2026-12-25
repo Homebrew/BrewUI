@@ -1,431 +1,629 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%lld old versions, downloads and logs" : {
-      "comment" : "Cleanup section title; %lld is the path count",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "%lld anciennes versions, téléchargements et journaux"
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld old versions, downloads and logs": {
+      "comment": "Cleanup section title; %lld is the path count",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%lld anciennes versions, téléchargements et journaux"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "古いバージョン、ダウンロード、ログ（%lld件）"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "古いバージョン、ダウンロード、ログ（%lld件）"
+          }
+        },
+        "uk": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld стара версія, завантаження і журнал"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld старих версій, завантажень і журналів"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld старих версій, завантажень і журналів"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld старих версій, завантажень і журналів"
+                }
+              }
+            }
           }
         }
       }
     },
-    "%lld unneeded dependencies" : {
-      "comment" : "Cleanup section title; %lld is the formula count",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "%lld dépendances inutiles"
+    "%lld unneeded dependencies": {
+      "comment": "Cleanup section title; %lld is the formula count",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "%lld dépendances inutiles"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "不要な依存関係（%lld件）"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不要な依存関係（%lld件）"
+          }
+        },
+        "uk": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld непотрібна залежність"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld непотрібні залежності"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld непотрібних залежностей"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld непотрібних залежностей"
+                }
+              }
+            }
           }
         }
       }
     },
-    "1 old version, download or log" : {
-      "comment" : "Cleanup section title, one path",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "1 ancienne version, téléchargement ou journal"
+    "1 old version, download or log": {
+      "comment": "Cleanup section title, one path",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "1 ancienne version, téléchargement ou journal"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "古いバージョン、ダウンロード、ログ（1件）"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "古いバージョン、ダウンロード、ログ（1件）"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 стара версія, завантаження або журнал"
           }
         }
       }
     },
-    "1 unneeded dependency" : {
-      "comment" : "Cleanup section title, one formula",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "1 dépendance inutile"
+    "1 unneeded dependency": {
+      "comment": "Cleanup section title, one formula",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "1 dépendance inutile"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "不要な依存関係（1件）"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不要な依存関係（1件）"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 непотрібна залежність"
           }
         }
       }
     },
-    "About %@ can be freed" : {
-      "comment" : "Cleanup summary; %@ is Homebrew's disk-space total, e.g. 67.5MB",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Espace récupérable : environ %@"
+    "About %@ can be freed": {
+      "comment": "Cleanup summary; %@ is Homebrew's disk-space total, e.g. 67.5MB",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Espace récupérable : environ %@"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "約%@を解放できます"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "約%@を解放できます"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Можна звільнити близько %@"
           }
         }
       }
     },
-    "Adds --prune=all. Without it, Homebrew keeps recent downloads so reinstalling is quicker." : {
-      "comment" : "Cleanup option caption explaining --prune=all",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Ajoute l’option --prune=all. Sans cette option, Homebrew conserve les téléchargements récents pour accélérer la réinstallation."
+    "Adds --prune=all. Without it, Homebrew keeps recent downloads so reinstalling is quicker.": {
+      "comment": "Cleanup option caption explaining --prune=all",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ajoute l’option --prune=all. Sans cette option, Homebrew conserve les téléchargements récents pour accélérer la réinstallation."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "--prune=allを追加します。指定しない場合、Homebrewは再インストールを速くするために最近のダウンロードを残します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "--prune=allを追加します。指定しない場合、Homebrewは再インストールを速くするために最近のダウンロードを残します。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додає --prune=all. Без нього Homebrew зберігає недавні завантаження, щоб перевстановлення було швидшим."
           }
         }
       }
     },
-    "Broken link" : {
-      "comment" : "Cleanup row: the path is a symlink whose target is gone",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Lien rompu"
+    "Broken link": {
+      "comment": "Cleanup row: the path is a symlink whose target is gone",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Lien rompu"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "リンク切れ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リンク切れ"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бите посилання"
           }
         }
       }
     },
-    "Cancel" : {
-      "comment" : "Clean Up sheet: close without removing anything",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Annuler"
+    "Cancel": {
+      "comment": "Clean Up sheet: close without removing anything",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Annuler"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャンセル"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скасувати"
           }
         }
       }
     },
-    "Checking again" : {
-      "comment" : "VoiceOver: Clean Up re-check spinner",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Nouvelle vérification en cours"
+    "Checking again": {
+      "comment": "VoiceOver: Clean Up re-check spinner",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nouvelle vérification en cours"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再確認中"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再確認中"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторна перевірка "
           }
         }
       }
     },
-    "Clean Up" : {
-      "comment" : "Cleanup: run brew cleanup",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Nettoyer"
+    "Clean Up": {
+      "comment": "Cleanup: run brew cleanup",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nettoyer"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリーンアップ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリーンアップ"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистити"
           }
         }
       }
     },
-    "Clean Up Homebrew" : {
-      "comment" : "Clean Up sheet title",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Nettoyer Homebrew"
+    "Clean Up Homebrew": {
+      "comment": "Clean Up sheet title",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Nettoyer Homebrew"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrewをクリーンアップ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrewをクリーンアップ"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистити Homebrew"
           }
         }
       }
     },
-    "Couldn't check what Homebrew can clean up." : {
-      "comment" : "Clean Up sheet, generic dry-run failure",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Impossible de déterminer ce que Homebrew peut supprimer."
+    "Couldn't check what Homebrew can clean up.": {
+      "comment": "Clean Up sheet, generic dry-run failure",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Impossible de déterminer ce que Homebrew peut supprimer."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrewでクリーンアップできる項目を確認できませんでした。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrewでクリーンアップできる項目を確認できませんでした。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося перевірити, що Homebrew може очистити."
           }
         }
       }
     },
-    "Done" : {
-      "comment" : "Clean Up sheet: close when there is nothing to remove",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Terminé"
+    "Done": {
+      "comment": "Clean Up sheet: close when there is nothing to remove",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Terminé"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完了"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完了"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
           }
         }
       }
     },
-    "Empty folder" : {
-      "comment" : "Cleanup row: the path is an empty directory",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Dossier vide"
+    "Empty folder": {
+      "comment": "Cleanup row: the path is an empty directory",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Dossier vide"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "空のフォルダ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空のフォルダ"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Порожня тека"
           }
         }
       }
     },
-    "Homebrew also printed lines this list doesn't show, so it may be incomplete:" : {
-      "comment" : "Clean Up sheet partial error above dry-run lines the app could not read",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Cette liste peut être incomplète, car elle ne contient pas les lignes suivantes affichées par Homebrew :"
+    "Homebrew also printed lines this list doesn't show, so it may be incomplete:": {
+      "comment": "Clean Up sheet partial error above dry-run lines the app could not read",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Cette liste peut être incomplète, car elle ne contient pas les lignes suivantes affichées par Homebrew :"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homebrewはこのリストに表示されていない行も出力したため、リストが不完全な可能性があります："
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrewはこのリストに表示されていない行も出力したため、リストが不完全な可能性があります："
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew також вивів рядки, яких немає в цьому списку, тому він може бути неповним:"
           }
         }
       }
     },
-    "Installed only as dependencies of formulae that no longer need them." : {
-      "comment" : "Cleanup section caption for brew autoremove",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Ces formules ont été installées uniquement comme dépendances d’autres formules qui n’en ont plus besoin."
+    "Installed only as dependencies of formulae that no longer need them.": {
+      "comment": "Cleanup section caption for brew autoremove",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Ces formules ont été installées uniquement comme dépendances d’autres formules qui n’en ont plus besoin."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "依存関係としてのみインストールされ、現在はどのFormulaにも必要とされていません。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依存関係としてのみインストールされ、現在はどのFormulaにも必要とされていません。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановлено лише як залежності формул, яким вони більше не потрібні."
           }
         }
       }
     },
-    "Nothing to clean up" : {
-      "comment" : "Cleanup empty state title",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Rien à nettoyer"
+    "Nothing to clean up": {
+      "comment": "Cleanup empty state title",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Rien à nettoyer"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリーンアップする項目はありません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリーンアップする項目はありません"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає чого очищати"
           }
         }
       }
     },
-    "Old versions and cached downloads are deleted and cannot be restored." : {
-      "comment" : "Clean Up sheet warning above the list of what will be removed",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Les anciennes versions et les téléchargements en cache seront supprimés sans possibilité de restauration."
+    "Old versions and cached downloads are deleted and cannot be restored.": {
+      "comment": "Clean Up sheet warning above the list of what will be removed",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Les anciennes versions et les téléchargements en cache seront supprimés sans possibilité de restauration."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "古いバージョンとキャッシュされたダウンロードは削除され、復元できません。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "古いバージョンとキャッシュされたダウンロードは削除され、復元できません。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Старі версії та кешовані завантаження видаляються і їх не можна відновити."
           }
         }
       }
     },
-    "Ready to clean up" : {
-      "comment" : "Cleanup summary when Homebrew printed no disk-space total",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Tout est prêt pour le nettoyage"
+    "Ready to clean up": {
+      "comment": "Cleanup summary when Homebrew printed no disk-space total",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Tout est prêt pour le nettoyage"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリーンアップの準備ができました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリーンアップの準備ができました"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово до очищення"
           }
         }
       }
     },
-    "Remove all cached downloads" : {
-      "comment" : "Cleanup option: add --prune=all",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Supprimer tous les téléchargements en cache"
+    "Remove all cached downloads": {
+      "comment": "Cleanup option: add --prune=all",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Supprimer tous les téléchargements en cache"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュされたダウンロードをすべて削除"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュされたダウンロードをすべて削除"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити всі кешовані завантаження "
           }
         }
       }
     },
-    "Removes everything listed above, plus unreferenced cached downloads" : {
-      "comment" : "Command block summary below the Clean Up list; the dry run does not list unreferenced downloads",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Supprime tous les éléments ci-dessus ainsi que les téléchargements en cache qui ne sont plus référencés."
+    "Removes everything listed above, plus unreferenced cached downloads": {
+      "comment": "Command block summary below the Clean Up list; the dry run does not list unreferenced downloads",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Supprime tous les éléments ci-dessus ainsi que les téléchargements en cache qui ne sont plus référencés."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上記のすべての項目と、参照されていないキャッシュ済みのダウンロードを削除します"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上記のすべての項目と、参照されていないキャッシュ済みのダウンロードを削除します"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видаляє все перелічене вище, а також неповʼязані кешовані завантаження "
           }
         }
       }
     },
-    "Retry" : {
-      "comment" : "Clean Up: re-run the preview after a re-check failed",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Réessayer"
+    "Retry": {
+      "comment": "Clean Up: re-run the preview after a re-check failed",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Réessayer"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再試行"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再試行"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторити"
           }
         }
       }
     },
-    "This also uninstalls %@." : {
-      "comment" : "Cleanup confirmation message; %@ is a comma-separated list of formula names",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Le nettoyage désinstallera également %@."
+    "This also uninstalls %@.": {
+      "comment": "Cleanup confirmation message; %@ is a comma-separated list of formula names",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Le nettoyage désinstallera également %@."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@もアンインストールされます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@もアンインストールされます。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Це також видалить %@."
           }
         }
       }
     },
-    "Wait for the current operation to finish." : {
-      "comment" : "Clean Up sheet footer, beside the disabled Clean Up button, while another brew command runs or is queued",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Attendez la fin de l’opération en cours."
+    "Wait for the current operation to finish.": {
+      "comment": "Clean Up sheet footer, beside the disabled Clean Up button, while another brew command runs or is queued",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "Attendez la fin de l’opération en cours."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在の操作が完了するまでお待ちください。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在の操作が完了するまでお待ちください。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зачекайте поки завершиться поточна операція."
           }
         }
       }
     },
-    "brew cleanup found no old versions, stale downloads or unneeded dependencies." : {
-      "comment" : "Cleanup empty state body",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "La commande brew cleanup n’a trouvé ni ancienne version, ni téléchargement obsolète, ni dépendance inutile."
+    "brew cleanup found no old versions, stale downloads or unneeded dependencies.": {
+      "comment": "Cleanup empty state body",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "machine_translated",
+            "value": "La commande brew cleanup n’a trouvé ni ancienne version, ni téléchargement obsolète, ni dépendance inutile."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "brew cleanupで古いバージョン、古いダウンロード、不要な依存関係は見つかりませんでした。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew cleanupで古いバージョン、古いダウンロード、不要な依存関係は見つかりませんでした。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew cleanup не знайшов старих версій, застарілих завантажень або непотрібних залежностей."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

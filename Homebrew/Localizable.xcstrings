@@ -279,6 +279,12 @@
             "state": "translated",
             "value": "クリーンアップ…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очищення…"
+          }
         }
       }
     },
@@ -342,7 +348,15 @@
       }
     },
     "Could not select the Brewfile": {
-      "comment": "Title when the Brewfile picker cannot open the selected file"
+      "comment": "Title when the Brewfile picker cannot open the selected file",
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося вибрати Brewfile"
+          }
+        }
+      }
     },
     "Discover": {
       "comment": "Sidebar: browse and search the catalog",
@@ -551,7 +565,15 @@
       }
     },
     "Homebrew can run code from the selected file. Choose a Brewfile you trust.": {
-      "comment": "Warning shown inside the Brewfile picker before installing"
+      "comment": "Warning shown inside the Brewfile picker before installing",
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew може виконати код із вибраного файлу. Виберіть Brewfile, якому довіряєте."
+          }
+        }
+      }
     },
     "Homebrew environment & diagnostics": {
       "comment": "Window subtitle, Configuration",
@@ -642,10 +664,26 @@
       }
     },
     "Install": {
-      "comment": "Confirmation button in the Brewfile picker"
+      "comment": "Confirmation button in the Brewfile picker",
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановити"
+          }
+        }
+      }
     },
     "Install from Brewfile…": {
-      "comment": "File menu: choose a Brewfile to install from"
+      "comment": "File menu: choose a Brewfile to install from",
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановити з Brewfile…"
+          }
+        }
+      }
     },
     "Installed": {
       "comment": "Sidebar: installed packages",
@@ -1013,6 +1051,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ツール"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інструменти"
           }
         }
       }

@@ -1859,6 +1859,12 @@
             "state": "translated",
             "value": "人気の Cask"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Популярні Casks"
+          }
         }
       }
     },
@@ -1905,6 +1911,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "人気の Formula"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Популярні Formulae"
           }
         }
       }
@@ -1953,6 +1965,12 @@
             "state": "translated",
             "value": "Bottle からインストール — %@"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встановлено з bottle – %@"
+          }
         }
       }
     },
@@ -1999,6 +2017,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "結果"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результати"
           }
         }
       }
@@ -2047,6 +2071,12 @@
             "state": "translated",
             "value": "範囲"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Область"
+          }
         }
       }
     },
@@ -2093,6 +2123,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Homebrew のパッケージを検索"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошук пакетів Homebrew"
           }
         }
       }
@@ -2141,6 +2177,12 @@
             "state": "translated",
             "value": "検索中…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошук"
+          }
         }
       }
     },
@@ -2187,6 +2229,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "「発見」のパッケージを読み込み中に問題が発生しました。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щось пішло не так під час завантаження пакетів «Огляду»."
           }
         }
       }
@@ -2241,6 +2289,12 @@
             "state": "translated",
             "value": "カタログの検索中に問題が発生しました。"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щось пішло не так під час пошуку в каталозі."
+          }
         }
       }
     },
@@ -2287,6 +2341,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "このパッケージのインストール中に問題が発生しました。"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щось пішло не так під час встановлення цього пакета."
           }
         }
       }
@@ -2335,6 +2395,12 @@
             "state": "translated",
             "value": "ソース"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Джерело"
+          }
         }
       }
     },
@@ -2381,6 +2447,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "トレンド"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Популярне"
           }
         }
       }
