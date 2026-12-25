@@ -128,7 +128,7 @@ jobs:
           xcrun swift test --package-path Tools/BrewUILint | tee swift-test-brewuilint.log
 
       - name: Cache Homebrew prefix
-        uses: Homebrew/actions/cache-homebrew-prefix@0b16b605ebbe8881267b416ec353d8c56db035f2 # 2026.12.16.1
+        uses: Homebrew/actions/cache-homebrew-prefix@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
         with:
           brewfile: true
           uninstall: true
