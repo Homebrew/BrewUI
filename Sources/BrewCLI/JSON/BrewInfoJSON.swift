@@ -126,6 +126,7 @@ struct BrewInfoCask: Decodable {
     var installedOnRequest: Bool
     var dependencies: [HomebrewPackageID]
     var outdated: Bool
+    var pinned: Bool
     var deprecated: Bool
 
     init(from decoder: Decoder) throws {
@@ -144,6 +145,7 @@ struct BrewInfoCask: Decodable {
             forKeys: [.dependencies, .dependsOn],
         )
         outdated = (try? container.decode(Bool.self, forKey: .outdated)) ?? false
+        pinned = (try? container.decode(Bool.self, forKey: .pinned)) ?? false
         deprecated = (try? container.decode(Bool.self, forKey: .deprecated)) ?? false
     }
 
@@ -160,6 +162,7 @@ struct BrewInfoCask: Decodable {
         case dependencies
         case dependsOn = "depends_on"
         case outdated
+        case pinned
         case deprecated
     }
 

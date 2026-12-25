@@ -36,6 +36,12 @@ public struct InstalledBrewPackage: Identifiable, Hashable, Sendable {
         package.name
     }
 
+    /// Outdated and not pinned: what `brew upgrade` will act on. It skips pinned packages and refuses to
+    /// upgrade one by name.
+    public var isUpgradable: Bool {
+        outdated && !pinned
+    }
+
     /// Upgrade argument that preserves third-party cask resolution when an official token collides.
     public var upgradeName: String {
         guard kind == .cask, let tap, !tap.isEmpty, tap != "homebrew/cask", !name.contains("/") else {

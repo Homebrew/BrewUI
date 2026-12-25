@@ -28,7 +28,7 @@ final class InstalledListRowViewModel {
     }
 
     var operationSubject: PackageOperationSubject {
-        PackageOperationSubject(packageID: package.id, isOutdated: package.outdated, upgradeName: package.upgradeName)
+        PackageOperationSubject(packageID: package.id, isOutdated: package.isUpgradable, upgradeName: package.upgradeName)
     }
 
     var name: String {
@@ -66,6 +66,10 @@ final class InstalledListRowViewModel {
         package.deprecated
     }
 
+    var isPinned: Bool {
+        package.pinned
+    }
+
     var versionPresentation: InstalledListRowVersionPresentation {
         if showsUpgradeAvailable, let latest = availableVersionLabel {
             return .upgrade(current: installedVersionLabel, latest: latest)
@@ -90,6 +94,13 @@ final class InstalledListRowViewModel {
                 localized: "Installed and up to date",
                 bundle: #bundle,
                 comment: "Installed list: tooltip on the up-to-date tick",
+            ))
+        }
+        if isPinned {
+            parts.append(String(
+                localized: "Pinned",
+                bundle: #bundle,
+                comment: "Installed pinned status badge accessibility label",
             ))
         }
         if isDeprecated {

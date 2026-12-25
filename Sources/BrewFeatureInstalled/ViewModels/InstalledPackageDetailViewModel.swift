@@ -39,7 +39,7 @@ final class InstalledPackageDetailViewModel {
     }
 
     var operationSubject: PackageOperationSubject {
-        PackageOperationSubject(packageID: package.id, isOutdated: package.outdated, upgradeName: package.upgradeName)
+        PackageOperationSubject(packageID: package.id, isOutdated: package.isUpgradable, upgradeName: package.upgradeName)
     }
 
     /// Drives the uninstall confirmation dialog.
@@ -69,9 +69,9 @@ final class InstalledPackageDetailViewModel {
         UpgradePackageItem(package: package)
     }
 
-    /// True when an upgrade is available — mirrors ``InstalledListRowViewModel/showsUpgradeAvailable``.
+    /// True when an upgrade is available, pinned or not — mirrors ``InstalledListRowViewModel/showsUpgradeAvailable``.
     var showsUpgradeAvailable: Bool {
-        upgradeItem.showsUpgradeChrome
+        package.outdated
     }
 
     /// Homebrew marked the formula or cask deprecated.

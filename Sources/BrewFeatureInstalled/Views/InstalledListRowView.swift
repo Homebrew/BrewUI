@@ -106,6 +106,12 @@ struct InstalledListRowView: View {
             if viewModel.showsUpgradeAvailable {
                 InstalledOutdatedBadge()
             }
+            if viewModel.isPinned {
+                Image(systemName: "pin.fill")
+                    .font(.body)
+                    .foregroundStyle(Color.brewTextSecondary)
+                    .help(String(localized: "Pinned", bundle: #bundle, comment: "Installed pinned status badge accessibility label"))
+            }
             if viewModel.isDeprecated {
                 InstalledDeprecatedBadge()
             }
