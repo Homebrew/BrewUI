@@ -150,7 +150,35 @@ verify() {
         done < <(find "$out" \( -name '*.strings' -o -name '*.stringsdict' \))
     done
 
+    verify_glossary || failed=1
+
     [[ $failed -eq 0 ]] && echo "String catalogs verified." || exit 1
+}
+
+# Commands, flags, variables, paths and names must read the same in every language, because people
+# type them into Terminal and search for them. The terms live in scripts/localize-glossary.txt.
+verify_glossary() {
+    local keep errors failed=0
+    keep="$(sed -n 's/^keep //p' scripts/localize-glossary.txt | jq -R . | jq -s .)"
+    for catalog in "${CATALOGS[@]}"; do
+        errors="$(jq -r --arg catalog "$catalog" --argjson keep "$keep" '
+            .sourceLanguage as $src
+            | .strings | to_entries[]
+            | .key as $key
+            | ([$keep[] as $re | $key | match($re; "g").string] | unique) as $terms
+            | select($terms | length > 0)
+            | (.value.localizations // {}) | to_entries[] | select(.key != $src)
+            | .key as $lang
+            | [.value | .. | objects | select(has("stringUnit")) | .stringUnit.value | strings][] as $value
+            | $terms[] | select(. as $term | $value | contains($term) | not)
+            | "error: \($catalog) — the \($lang) translation of \($key | tojson) drops \(tojson); keep it exactly as in English (see the glossary in TRANSLATING.md)"
+        ' "$catalog" | sort -u)"
+        if [[ -n "$errors" ]]; then
+            echo "$errors" >&2
+            failed=1
+        fi
+    done
+    return $failed
 }
 
 # A key counts as translated when it has a non-empty value, or any plural form.

@@ -15,6 +15,7 @@ on:
       - "scripts/bootstrap"
       - "scripts/pre-commit"
       - "scripts/localize"
+      - "scripts/localize-glossary.txt"
       - ".github/workflows/swift_quality.yml"
   pull_request:
     types: [opened, reopened, synchronize]
@@ -29,6 +30,7 @@ on:
       - "scripts/bootstrap"
       - "scripts/pre-commit"
       - "scripts/localize"
+      - "scripts/localize-glossary.txt"
       - ".github/workflows/swift_quality.yml"
 
 permissions:

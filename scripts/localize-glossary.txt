@@ -1,0 +1,10 @@
+# Glossary terms checked by `scripts/localize verify`. The glossary in TRANSLATING.md explains them.
+#
+# keep <regex>: text in an English key matching <regex> must appear unchanged in every translation.
+# brew subcommands are listed because "brew" also appears in prose, such as "the brew executable".
+keep \bbrew (autoremove|bundle|cleanup|config|deps|doctor|info|install|leaves|link|list|outdated|pin|reinstall|search|services|tap|uninstall|unlink|unpin|untap|update|upgrade|uses|vulns)\b
+keep (?<![A-Za-z0-9-])--[a-z][a-z0-9=-]*
+keep \bHOMEBREW_[A-Z0-9_]+
+keep ~/[A-Za-z0-9._/-]*[A-Za-z0-9_/-]
+keep \bHomebrew\b
+keep \bBrewfile\b
