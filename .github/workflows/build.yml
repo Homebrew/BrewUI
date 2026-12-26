@@ -57,7 +57,7 @@ jobs:
       github.actor != 'dependabot[bot]' &&
       (github.event_name != 'pull_request' ||
        github.event.pull_request.head.repo.full_name == github.repository)
-    runs-on: macos-26
+    runs-on: xcode-27
     env:
       NOTARIZE: ${{ inputs.notarize == true || (github.event_name == 'push' && github.ref == 'refs/heads/main') }}
     steps:
@@ -72,6 +72,9 @@ jobs:
           # Nothing here pushes; don't leave the token in .git/config where it
           # could leak into an uploaded artifact (zizmor: artipacked).
           persist-credentials: false
+
+      - name: Select Xcode
+        uses: ./.github/actions/select-xcode # zizmor: ignore[self-repository] actionlint does not accept $/ yet.
 
       # fetch-depth: 0 already retrieves tags, but re-fetch defensively so
       # git describe in the derivation scripts always sees every v* tag.

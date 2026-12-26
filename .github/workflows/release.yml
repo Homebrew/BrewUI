@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   prepare:
-    runs-on: ${{ github.event_name == 'push' && 'ubuntu-latest' || 'macos-26' }}
+    runs-on: ${{ github.event_name == 'push' && 'ubuntu-latest' || 'xcode-27' }}
     outputs:
       tag: ${{ steps.compute.outputs.tag }}
       version: ${{ steps.compute.outputs.version }}

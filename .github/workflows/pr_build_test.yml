@@ -20,6 +20,8 @@ on:
       - "scripts/test-ui"
       - "Brewfile"
       - "Mintfile"
+      - ".xcode-version"
+      - ".github/actions/select-xcode/**"
       - ".periphery.yml"
       - ".periphery-baseline.json"
       - ".github/workflows/pr_build_test.yml"
@@ -40,6 +42,8 @@ on:
       - "scripts/test"
       - "scripts/test-ui"
       - "Mintfile"
+      - ".xcode-version"
+      - ".github/actions/select-xcode/**"
       - ".periphery.yml"
       - ".periphery-baseline.json"
       - ".github/workflows/pr_build_test.yml"
@@ -62,7 +66,7 @@ concurrency:
 jobs:
   build-and-test:
     name: Build + unit/integration tests
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 25
     env:
       MINT_PATH: ${{ github.workspace }}/mint
@@ -72,6 +76,9 @@ jobs:
         with:
           # The job uploads artifacts on failure; a persisted token in .git/config could ride along.
           persist-credentials: false
+
+      - name: Select Xcode
+        uses: ./.github/actions/select-xcode # zizmor: ignore[self-repository] actionlint does not accept $/ yet.
 
       - name: Resolve package dependencies
         run: xcodebuild -resolvePackageDependencies -project Homebrew.xcodeproj
@@ -139,9 +146,9 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ github.workspace }}/mint
-          key: ${{ runner.os }}-mint-${{ hashFiles('**/Mintfile') }}
+          key: ${{ runner.os }}-mint-${{ hashFiles('.xcode-version') }}-${{ hashFiles('**/Mintfile') }}
           restore-keys: |
-            ${{ runner.os }}-mint-
+            ${{ runner.os }}-mint-${{ hashFiles('.xcode-version') }}-
 
       - name: Install Mintfile packages
         if: steps.mint-cache.outputs.cache-hit != 'true'
@@ -190,7 +197,7 @@ jobs:
 
   ui-test:
     name: UI tests
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 25
     steps:
       - name: Checkout
@@ -198,6 +205,9 @@ jobs:
         with:
           # The job uploads artifacts on failure; a persisted token in .git/config could ride along.
           persist-credentials: false
+
+      - name: Select Xcode
+        uses: ./.github/actions/select-xcode # zizmor: ignore[self-repository] actionlint does not accept $/ yet.
 
       - name: Build and run UI tests (Brew-UI scheme)
         # Through env rather than interpolated into the script body, so the input cannot inject shell.

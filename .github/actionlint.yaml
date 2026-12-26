@@ -1,0 +1,4 @@
+self-hosted-runner:
+  # GitHub-hosted labels that actionlint does not know yet. The Xcode 27 image is macOS 27 on arm64.
+  labels:
+    - xcode-27

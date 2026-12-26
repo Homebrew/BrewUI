@@ -11,6 +11,8 @@ on:
       - ".swiftformat"
       - "Brewfile"
       - "Mintfile"
+      - ".xcode-version"
+      - ".github/actions/select-xcode/**"
       - "Tools/BrewUILint/**"
       - "scripts/bootstrap"
       - "scripts/pre-commit"
@@ -26,6 +28,8 @@ on:
       - ".swiftformat"
       - "Brewfile"
       - "Mintfile"
+      - ".xcode-version"
+      - ".github/actions/select-xcode/**"
       - "Tools/BrewUILint/**"
       - "scripts/bootstrap"
       - "scripts/pre-commit"
@@ -39,7 +43,7 @@ permissions:
 jobs:
   swift-quality:
     name: SwiftFormat + SwiftLint + BrewUILint
-    runs-on: macos-26
+    runs-on: xcode-27
     env:
       MINT_PATH: ${{ github.workspace }}/mint
     steps:
@@ -47,6 +51,9 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+
+      - name: Select Xcode
+        uses: ./.github/actions/select-xcode # zizmor: ignore[self-repository] actionlint does not accept $/ yet.
 
       - name: Cache Homebrew prefix
         uses: Homebrew/actions/cache-homebrew-prefix@8cb84bb24421587dec8b6428eaff69339e71b29c # 2026.12.28.1
@@ -60,9 +67,9 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ github.workspace }}/mint
-          key: ${{ runner.os }}-mint-${{ hashFiles('**/Mintfile') }}
+          key: ${{ runner.os }}-mint-${{ hashFiles('.xcode-version') }}-${{ hashFiles('**/Mintfile') }}
           restore-keys: |
-            ${{ runner.os }}-mint-
+            ${{ runner.os }}-mint-${{ hashFiles('.xcode-version') }}-
 
       - name: Install Mintfile packages
         if: steps.mint-cache.outputs.cache-hit != 'true'
