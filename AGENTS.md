@@ -138,10 +138,18 @@ Follow the [Swift API Design Guidelines](https://www.swift.org/documentation/api
   shared state is required and concurrency-safe.
 - Repositories fetch, parse and map source data. Put hard-coded guidance and display-only derived
   strings in presentation layers. Domain models must not acquire UI-facing extensions.
-- Keep AppKit bridges in the view layer; ViewModels do not import AppKit.
 - Extract repeated call sequences only when they express one shared operation at multiple call sites.
   Name the function for its intent and make component functions private when they have no other callers.
 - Prefer Foundation and SwiftUI; justify additional packages in `Package.swift` and lock versions.
+
+### Platform APIs
+
+- Use SwiftUI and the newest SwiftUI and macOS APIs the deployment target supports. Use AppKit only
+  when SwiftUI cannot meet a requirement.
+- Strictly no AppKit or Cocoa in ViewModels or non-UI layers, such as domain models, repositories,
+  commands, networking and services.
+- In views and app code, give each AppKit import a one-line comment saying why.
+- Do not use APIs deprecated on the deployment target.
 
 ### Presentation and errors
 
