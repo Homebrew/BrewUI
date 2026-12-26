@@ -155,23 +155,31 @@ verify() {
     [[ $failed -eq 0 ]] && echo "String catalogs verified." || exit 1
 }
 
-# Commands, flags, variables, paths and names must read the same in every language, because people
-# type them into Terminal and search for them. The terms live in scripts/localize-glossary.txt.
+# Commands, flags, variables, paths, names and Homebrew's own nouns must read the same in every
+# language, because people type them into Terminal and search for them. The terms live in
+# scripts/localize-glossary.txt.
 verify_glossary() {
-    local keep errors failed=0
+    local keep nouns errors failed=0
     keep="$(sed -n 's/^keep //p' scripts/localize-glossary.txt | jq -R . | jq -s .)"
+    nouns="$(sed -n 's/^noun //p' scripts/localize-glossary.txt | jq -R . | jq -s .)"
     for catalog in "${CATALOGS[@]}"; do
-        errors="$(jq -r --arg catalog "$catalog" --argjson keep "$keep" '
+        errors="$(jq -r --arg catalog "$catalog" --argjson keep "$keep" --argjson nouns "$nouns" '
             .sourceLanguage as $src
             | .strings | to_entries[]
             | .key as $key
             | ([$keep[] as $re | $key | match($re; "g").string] | unique) as $terms
-            | select($terms | length > 0)
+            | [$nouns[] | select(. as $noun | $key | test("\\b\($noun)(e|s)?\\b"; "i"))] as $keyNouns
+            | select(($terms + $keyNouns) | length > 0)
             | (.value.localizations // {}) | to_entries[] | select(.key != $src)
             | .key as $lang
-            | [.value | .. | objects | select(has("stringUnit")) | .stringUnit.value | strings][] as $value
-            | $terms[] | select(. as $term | $value | contains($term) | not)
-            | "error: \($catalog) — the \($lang) translation of \($key | tojson) drops \(tojson); keep it exactly as in English (see the glossary in TRANSLATING.md)"
+            # A plural variation is a whole string, but a substitution is part of its main value, so
+            # those are checked joined together.
+            | [.value | .. | objects | select(has("stringUnit")) | .stringUnit.value | strings] as $values
+            | (if .value | has("substitutions") then [$values | join(" ")] else $values end)[] as $value
+            | ($terms[] | select(. as $term | $value | contains($term) | not)
+                | "error: \($catalog) — the \($lang) translation of \($key | tojson) drops \(tojson); keep it exactly as in English (see the glossary in TRANSLATING.md)"),
+              ($keyNouns[] | select(. as $noun | $value | ascii_downcase | contains($noun | ascii_downcase) | not)
+                | "error: \($catalog) — the \($lang) translation of \($key | tojson) translates the Homebrew term \(tojson); keep it in English (see the glossary in TRANSLATING.md)")
         ' "$catalog" | sort -u)"
         if [[ -n "$errors" ]]; then
             echo "$errors" >&2

@@ -8,3 +8,14 @@ keep \bHOMEBREW_[A-Z0-9_]+
 keep ~/[A-Za-z0-9._/-]*[A-Za-z0-9_/-]
 keep \bHomebrew\b
 keep \bBrewfile\b
+#
+# noun <term>: a key using this Homebrew noun must keep it in English in every translation. Matching
+# ignores case and a plural ending, so "formula" also covers "Formulae".
+noun formula
+noun cask
+noun tap
+noun bottle
+noun keg
+noun keg-only
+noun Cellar
+noun Doctor
