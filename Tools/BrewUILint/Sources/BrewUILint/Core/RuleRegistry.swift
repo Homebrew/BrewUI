@@ -4,5 +4,6 @@ enum RuleRegistry {
         NonisolatedExtensionRule.self,
         LocalizedCopyRule.self,
         LocalizationLayerRule.self,
+        AppKitLayerRule.self,
     ]
 }

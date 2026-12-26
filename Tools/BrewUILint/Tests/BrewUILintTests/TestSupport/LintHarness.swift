@@ -47,6 +47,10 @@ enum LintHarness {
         lint(LocalizationLayerRule(), source: source, file: file)
     }
 
+    static func lintAppKitLayerRule(_ source: String, file: String) -> [Violation] {
+        lint(AppKitLayerRule(), source: source, file: file)
+    }
+
     private static func lint(_ rule: some Rule, source: String, file: String) -> [Violation] {
         let tree = Parser.parse(source: source)
         let context = RuleContext(file: file, tree: tree)
