@@ -45,6 +45,55 @@ The hook also runs BrewUILint over the production tree. If unresolved lint viola
 See [development setup](AGENTS.md#development-setup) for signing configuration, [conventions and testing](AGENTS.md#coding-conventions)
 for contributor guidance and [architecture](ARCHITECTURE.md) for system design.
 
+## 📏 Pull request size
+
+Keep each pull request to 1000 added lines of Swift or fewer. The *Swift lines added* check counts
+lines added across every `.swift` file, tests and fixtures included, and fails above the limit.
+Removed lines, string catalogs and documentation do not count, so delete as much as you like.
+
+Small pull requests get reviewed sooner, are easier to verify by hand and are easier to revert. When a
+change is bigger than that, split it into pull requests that each build, pass tests and are safe to
+ship on their own.
+
+### Splitting a large feature
+
+Some features are big by nature. Land them in pieces, each of which is reachable in the app when it
+merges. Code that nothing in the app reaches yet is reported as unused by
+[dead-code analysis](AGENTS.md#dead-code-analysis).
+
+1. **Write down the plan.** Put it in the first pull request's description, or in a gist that pull
+   request links to, listing each pull request you intend to open. Later pull requests link back to
+   it. An Apple platform maintainer reviews the plan along with the first pull request, so agreeing
+   the design does not wait for the whole feature.
+2. **Refactors first.** Reshape existing code in its own pull request, with no change in behaviour.
+3. **Smallest complete version.** One pull request that goes all the way from the repository to the
+   sidebar entry or menu command while doing as little as possible. A new tab might only list what
+   it shows, with no detail pane or actions yet.
+4. **Extend it a slice at a time.** Each later pull request adds one capability through every layer
+   it touches, such as the detail pane, then the actions, then any settings.
+
+Keep tests in the same pull request as the code they cover.
+
+### Stacking pull requests
+
+If you can push branches to this repository, use GitHub's
+[stacked pull requests](https://docs.github.com/en/pull-requests/get-started/about-stacked-prs). Each
+pull request in a stack is diffed against the one below it, so the size check counts each layer on
+its own.
+
+GitHub does not support stacks across forks, so from a fork:
+
+1. Open the first pull request against `main` as usual.
+2. Open each pull request that builds on it against `main` as a **draft**, and say which pull
+   request it depends on and which commits are new. The size check skips drafts.
+3. Once the pull request below has merged, rebase onto `main` and mark the draft ready for review.
+   The size check then counts only what is left.
+
+### Exceptions
+
+Mechanical changes such as a formatter upgrade or a rename across the codebase can be larger. A
+maintainer can add the `large pr approved` label to skip the check; say why in the pull request.
+
 ## 🌍 Translations
 
 Translations are community-sourced and a partial one is welcome: any string without a translation
@@ -95,6 +144,54 @@ The key is the English text, so rewording a string makes a new entry rather than
    while one lingers, but a catalog full of them buries the entries still worth rescuing.
 5. Commit the `.xcstrings` changes with the code. CI compares the catalogs against the built sources
    and fails if they have drifted.
+
+## 🔍 Reviewing pull requests
+
+This section is for Homebrew maintainers. The app's main maintainer is sometimes unavailable for a
+while, and most pull requests do not need Swift or macOS expertise to review, so any Homebrew
+maintainer can help keep them moving. What a pull request needs before it can merge depends on what
+it changes:
+
+| Change | Who can approve and merge | Before merging |
+| --- | --- | --- |
+| Translations and documentation | Any Homebrew maintainer | CI and the CodeRabbit review |
+| Bug fixes | Any Homebrew maintainer | The above, plus manual verification |
+| Features, enhancements and UX or UI changes | An Apple platform maintainer | Design and architecture review |
+
+If a pull request mixes categories, it needs whatever the strictest one requires. If you are unsure
+which category it falls into, treat it as a feature.
+
+### Translations and documentation
+
+1. Check the diff only touches what it should. A translation changes `.xcstrings` catalogs, and
+   `knownRegions` in `Homebrew.xcodeproj` when it adds a language. Documentation changes Markdown.
+2. Wait for CI to pass. *Swift Quality* runs `scripts/localize verify`, which catches blank
+   translations and languages missing from the app catalog.
+3. Read the CodeRabbit review and check that each comment has been fixed or answered.
+4. Approve and merge.
+
+You do not need to read the language. A translation that is wrong in places is still better than
+falling back to English, and native speakers can correct it later.
+
+### Bug fixes
+
+Do the same checks, then confirm the fix in the app before approving:
+
+1. Follow [development setup](AGENTS.md#development-setup), build `main` in Xcode and reproduce the
+   bug using the steps in the pull request.
+2. Check out the pull request with `gh pr checkout <number>`, build it and confirm the bug is gone
+   and nothing nearby has broken.
+3. Check that the pull request adds a regression test, or explains why one is impractical.
+4. Approve and merge, noting in your review what you checked.
+
+If the fix changes how something looks or behaves beyond the bug itself, treat it as a feature.
+
+### Features, enhancements and UX or UI changes
+
+These need a review from a maintainer with Apple platform experience. They decide whether the change
+fits the app, follows the [architecture](ARCHITECTURE.md), [conventions](AGENTS.md#coding-conventions)
+and [design system](AGENTS.md#design-system), and works with the keyboard, VoiceOver and both
+appearances. Other maintainers are still welcome to review them and leave comments.
 
 ## 🚧 Status
 
