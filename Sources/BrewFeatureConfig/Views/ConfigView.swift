@@ -65,7 +65,7 @@ struct ConfigView: View {
     private var settingsNote: LocalizedStringResource {
         LocalizedStringResource("""
         Homebrew settings are read from brew.env files. Shell profiles and exported variables are ignored. \
-        Put user settings in ~/.homebrew/brew.env, then relaunch BrewUI.
+        Put user settings in ~/.homebrew/brew.env, then relaunch the Homebrew app.
         """, bundle: #bundle, comment: "Configuration tab: where Homebrew reads its settings from")
     }
 

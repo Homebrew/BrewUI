@@ -22,7 +22,7 @@ brew install --cask homebrew-app
 
 ## Homebrew configuration
 
-Put Homebrew options in `brew.env` and relaunch BrewUI after changing them. Shell aliases and
+Put Homebrew options in `brew.env` and relaunch the Homebrew app after changing them. Shell aliases and
 exported variables do not configure the app. See [Homebrew configuration](ARCHITECTURE.md#homebrew-configuration).
 
 ## 🛠️ Development

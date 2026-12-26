@@ -391,67 +391,67 @@
         }
       }
     },
-    "Homebrew settings are read from brew.env files. Shell profiles and exported variables are ignored. Put user settings in ~/.homebrew/brew.env, then relaunch BrewUI.": {
+    "Homebrew settings are read from brew.env files. Shell profiles and exported variables are ignored. Put user settings in ~/.homebrew/brew.env, then relaunch the Homebrew app.": {
       "comment": "Configuration tab: where Homebrew reads its settings from",
       "localizations": {
         "de": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-Einstellungen werden aus brew.env-Dateien gelesen. Shell-Profile und exportierte Variablen werden ignoriert. Trage Benutzereinstellungen in ~/.homebrew/brew.env ein und starte BrewUI dann neu."
+            "state": "needs_review",
+            "value": "Homebrew-Einstellungen werden aus brew.env-Dateien gelesen. Shell-Profile und exportierte Variablen werden ignoriert. Trage Benutzereinstellungen in ~/.homebrew/brew.env ein und starte die Homebrew-App dann neu."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Homebrew lit ses réglages dans les fichiers brew.env. Les profils de shell et les variables exportées sont ignorés. Ajoutez vos réglages à ~/.homebrew/brew.env, puis relancez BrewUI."
+            "value": "Homebrew lit ses réglages dans les fichiers brew.env. Les profils de shell et les variables exportées sont ignorés. Ajoutez vos réglages à ~/.homebrew/brew.env, puis relancez l’app Homebrew."
           }
         },
         "es": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Los ajustes de Homebrew se leen de los archivos brew.env. Se ignoran los perfiles de shell y las variables exportadas. Pon tus ajustes de usuario en ~/.homebrew/brew.env y vuelve a abrir BrewUI."
+            "state": "needs_review",
+            "value": "Los ajustes de Homebrew se leen de los archivos brew.env. Se ignoran los perfiles de shell y las variables exportadas. Pon tus ajustes de usuario en ~/.homebrew/brew.env y vuelve a abrir la app Homebrew."
           }
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 设置从 brew.env 文件读取，不读取 Shell 配置文件或导出的环境变量。请将用户设置写入 ~/.homebrew/brew.env，然后重新打开 BrewUI。"
+            "state": "needs_review",
+            "value": "Homebrew 设置从 brew.env 文件读取，不读取 Shell 配置文件或导出的环境变量。请将用户设置写入 ~/.homebrew/brew.env，然后重新打开 Homebrew App。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 設定從 brew.env 檔案讀取，不讀取 Shell 設定檔或匯出的環境變數。請將使用者設定寫入 ~/.homebrew/brew.env，然後重新開啟 BrewUI。"
+            "state": "needs_review",
+            "value": "Homebrew 設定從 brew.env 檔案讀取，不讀取 Shell 設定檔或匯出的環境變數。請將使用者設定寫入 ~/.homebrew/brew.env，然後重新開啟 Homebrew App。"
           }
         },
         "sv": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Inställningar för Homebrew läses från filerna brew.env. Skalprofiler och exporterade variabler ignoreras. Lägg användarinställningar i ~/.homebrew/brew.env och starta sedan om BrewUI."
+            "state": "needs_review",
+            "value": "Inställningar för Homebrew läses från filerna brew.env. Skalprofiler och exporterade variabler ignoreras. Lägg användarinställningar i ~/.homebrew/brew.env och starta sedan om appen Homebrew."
           }
         },
         "ko": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 설정은 brew.env 파일에서 읽습니다. 셸 프로파일과 내보낸 변수는 무시됩니다. 사용자 설정을 ~/.homebrew/brew.env에 넣은 다음 BrewUI를 다시 실행하세요."
+            "state": "needs_review",
+            "value": "Homebrew 설정은 brew.env 파일에서 읽습니다. 셸 프로파일과 내보낸 변수는 무시됩니다. 사용자 설정을 ~/.homebrew/brew.env에 넣은 다음 Homebrew 앱을 다시 실행하세요."
           }
         },
         "ja": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew の設定は brew.env ファイルから読み込まれます。シェルのプロファイルやエクスポートされた変数は無視されます。ユーザ設定を ~/.homebrew/brew.env に記述してから BrewUI を再起動してください。"
+            "state": "needs_review",
+            "value": "Homebrew の設定は brew.env ファイルから読み込まれます。シェルのプロファイルやエクスポートされた変数は無視されます。ユーザ設定を ~/.homebrew/brew.env に記述してから Homebrew アプリを再起動してください。"
           }
         },
         "uk": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Налаштування Homebrew зчитуються з файлів brew.env. Профілі оболонки та експортовані змінні ігноруються. Додайте користувацькі параметри у ~/.homebrew/brew.env та перезапустіть BrewUI."
+            "state": "needs_review",
+            "value": "Налаштування Homebrew зчитуються з файлів brew.env. Профілі оболонки та експортовані змінні ігноруються. Додайте користувацькі параметри у ~/.homebrew/brew.env та перезапустіть застосунок Homebrew."
           }
         },
         "ru": {
           "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew читает настройки из файлов brew.env и игнорирует профили оболочки и экспортированные переменные. Укажите пользовательские настройки в ~/.homebrew/brew.env и перезапустите BrewUI."
+            "state": "needs_review",
+            "value": "Homebrew читает настройки из файлов brew.env и игнорирует профили оболочки и экспортированные переменные. Укажите пользовательские настройки в ~/.homebrew/brew.env и перезапустите приложение Homebrew."
           }
         }
       }

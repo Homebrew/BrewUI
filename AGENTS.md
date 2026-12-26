@@ -18,8 +18,9 @@ tool-specific rule files or a documentation site.
   refactoring. Check active issues and the requested deliverable before implementing future work.
 - Surface ambiguous requirements and conflicts with documented decisions rather than guessing silently.
 - For bugs and regressions, use red-green TDD and change the fewest lines needed.
-- Prefer self-documenting code and brief comments for non-obvious behaviour. Code examples should
-  compile, include required imports and handle errors unless pseudocode is explicitly requested.
+- Prefer self-documenting code and follow [documentation and comments](#documentation-and-comments).
+  Code examples should compile, include required imports and handle errors unless pseudocode is
+  explicitly requested.
 - Use UK spelling without Oxford commas or em dashes, gender-neutral language and one space after
   sentences. Use title case for document titles and sentence case for section headings. Use relative
   Markdown links for repository documentation.
@@ -27,6 +28,24 @@ tool-specific rule files or a documentation site.
   without accumulating a chronological session history.
 - Inspect `git diff` and run checks appropriate to the change before reporting completion. Summarise
   what changed, why, validation results and anything not checked.
+
+### Documentation and comments
+
+Write code, comments and documentation in English, the project's working language. Agents tend to
+over-document: before opening a PR, cut generated prose down to what a maintainer needs.
+
+- **Comments:** document public and shared API whose purpose is not clear from its name, such as an
+  error enum. Otherwise comment only behaviour the code cannot explain itself, in one or two lines.
+  Do not narrate what the code does, record history or leave notes to reviewers.
+- **[ARCHITECTURE.md](ARCHITECTURE.md):** module boundaries, data flow and decisions that cut across
+  features, not how one feature is implemented. One paragraph per topic is usually enough.
+- **[README.md](README.md):** what the app does today, installation, the contribution and review
+  process and translation. Never unreleased or in-progress features.
+- **AGENTS.md:** coding conventions, testing and the design system that contributors and agents must
+  follow.
+- **User-facing copy:** call the app "the Homebrew app" so it is not confused with the command-line
+  tool. "BrewUI" is the repository and project name only. Follow macOS wording patterns ("Homebrew wants to make changes. Enter your password to allow
+  this.") and avoid jargon such as "for sudo".
 
 ## Verify changing values
 
