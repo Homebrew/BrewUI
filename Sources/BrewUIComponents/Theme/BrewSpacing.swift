@@ -71,6 +71,7 @@ public enum BrewLayout {
 
     /// Derived rather than picked: ``mainPaneMinHeight`` (521) + ``consoleMinExpandedHeight`` (150) +
     /// the split's own 7pt of chrome = 678, rounded up. Sized against the console's floor, not its default.
+    /// A smaller window would squash panes that do not scroll.
     public static let minWindowHeight: CGFloat = 680
 
     // MARK: Command Console

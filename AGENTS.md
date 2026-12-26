@@ -797,8 +797,8 @@ Follows an 8pt base grid, with a 4pt half-step for tight internal spacing.
 | `spacing.xxl` | `32pt` | Empty state vertical margins |
 | `layout.sidebarWidth` | `220pt` | Default sidebar width |
 | `layout.inspectorWidth` | `280pt` | Detail inspector panel width |
-| `layout.minWindowWidth` | `800pt` | Minimum supported window width |
-| `layout.minWindowHeight` | `520pt` | Minimum supported window height |
+| `layout.minWindowWidth` | `820pt` | Minimum supported window width |
+| `layout.minWindowHeight` | `680pt` | Minimum supported window height |
 
 ---
 
