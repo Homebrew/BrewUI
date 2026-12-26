@@ -40,6 +40,12 @@ is_ui_layer() {
     esac
 }
 
+# Xcode 27.3 names package target intermediates `<target>-t.build`; earlier versions `<target>.build`.
+find_stringsdata() {
+    find "$1/Build/Intermediates.noindex" \( -path "*/$2.build/Objects-normal/*" -o -path "*/$2-t.build/Objects-normal/*" \) \
+        -name '*.stringsdata' 2>/dev/null | sort
+}
+
 build() {
     echo "==> Building Brew so the compiler emits string data (DerivedData: $1)"
     xcodebuild build -quiet \
@@ -65,14 +71,14 @@ sync() {
         local target stringsdata=() output="$catalog"
         target="$(target_for "$catalog")"
         while IFS= read -r file; do stringsdata+=("$file"); done < <(
-            find "$derived_data/Build/Intermediates.noindex" -path "*/${target}.build/Objects-normal/*" -name '*.stringsdata' 2>/dev/null | sort
+            find_stringsdata "$derived_data" "$target"
         )
         # The askpass helper has no catalog of its own. It reads the app bundle at runtime, so its
         # prompt copy is extracted into the app catalog with the rest of the shell strings.
         if [[ "$catalog" == "$APP_CATALOG" ]]; then
             local helper_strings=()
             while IFS= read -r file; do helper_strings+=("$file"); done < <(
-                find "$derived_data/Build/Intermediates.noindex" -path "*/HomebrewAskpassHelper.build/Objects-normal/*" -name '*.stringsdata' 2>/dev/null | sort
+                find_stringsdata "$derived_data" HomebrewAskpassHelper
             )
             if [[ ${#helper_strings[@]} -eq 0 ]]; then
                 echo "error: no .stringsdata for HomebrewAskpassHelper under $derived_data — prompt copy is extracted into $APP_CATALOG" >&2
