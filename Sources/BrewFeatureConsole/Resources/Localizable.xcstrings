@@ -1,1554 +1,1554 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Clear": {
-      "comment": "Console toolbar: remove finished jobs",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Leeren"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "— %@" : {
+      "comment" : "Console status bar suffix while a command runs; %@ is the phase label",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "· %@"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Effacer"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Borrar"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "— %@"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "清除"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "清除"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rensa"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "지우기"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "消去"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Очистити"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Очистить"
-          }
-        }
-      }
-    },
-    "Clear completed jobs": {
-      "comment": "Tooltip: console clear button",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abgeschlossene Vorgänge entfernen"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Effacer les tâches terminées"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Borrar tareas completadas"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "清除已完成的任务"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "清除已完成的工作"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rensa slutförda jobb"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "완료된 작업 지우기"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完了したジョブを消去"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Очистити завершені завдання "
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить завершённые задачи из консоли"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— %@"
           }
         }
       }
     },
-    "Cleared": {
-      "comment": "Console toolbar: shown briefly after clearing",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Geleert"
+    "— done" : {
+      "comment" : "Console status bar suffix after a command succeeded",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "· fertig"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Effacé"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— completado"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Borrado"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "— terminé"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已清除"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 完了"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已清除"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 완료"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rensat"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— завершено"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "지워짐"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ": klar"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "消去しました"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- готово"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Очищено"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 已完成"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Очищено"
-          }
-        }
-      }
-    },
-    "Copied": {
-      "comment": "Console toolbar: shown briefly after copying",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopiert"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Copié"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Copiado"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已复制"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已拷貝"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopierat"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "복사됨"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コピーしました"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопійовано"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопировано"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 已完成"
           }
         }
       }
     },
-    "Copy": {
-      "comment": "Console toolbar: copy output",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopieren"
+    "— failed · exit %d" : {
+      "comment" : "Console status bar suffix after a command failed; %d is the exit code",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "· fehlgeschlagen · Exit-Code %d"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Copier"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— falló · código de salida %d"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Copiar"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "— échec · code de sortie %d"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "复制"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 失敗 · 終了コード %d"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "拷貝"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 실패 · 종료 코드 %d"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopiera"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— ошибка · код завершения %d"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "복사"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ": misslyckades · avslutningskod %d"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コピー"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- помилка · вихід %d"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Копіювати"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 失败 · 退出码 %d"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопировать"
-          }
-        }
-      }
-    },
-    "Copy output to clipboard": {
-      "comment": "Tooltip: console copy button",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ausgabe in die Zwischenablage kopieren"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Copier la sortie dans le presse-papiers"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Copiar salida al portapapeles"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "将输出复制到剪贴板"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "將輸出拷貝到剪貼簿"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopiera utdata till urklipp"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "출력을 클립보드에 복사"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "出力をクリップボードにコピー"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопіювати вивід у буфер обміну"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопировать вывод в буфер обмена"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "— 失敗 · 結束代碼 %d"
           }
         }
       }
     },
-    "Dismiss": {
-      "comment": "Tooltip: close a finished job tab",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Schließen"
+    "Clear" : {
+      "comment" : "Console toolbar: remove finished jobs",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leeren"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Fermer"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cerrar"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Effacer"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "关闭"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消去"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "關閉"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지우기"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stäng"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "닫기"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rensa"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "閉じる"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Закрити"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Закрыть"
-          }
-        }
-      }
-    },
-    "Expand Console Panel Automatically": {
-      "comment": "View menu: open the console when a command starts",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konsole automatisch einblenden"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Afficher automatiquement le panneau de la console"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Expandir el panel de la consola automáticamente"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自动展开控制台面板"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自動展開主控台面板"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Expandera konsolpanelen automatiskt"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "콘솔 패널 자동으로 펼치기"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コンソールパネルを自動的に展開"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Автоматично розгортати панель консолі"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Открывать консоль автоматически"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除"
           }
         }
       }
     },
-    "Hide Console": {
-      "comment": "View menu: collapse the console panel (⌘`)",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konsole ausblenden"
+    "Clear completed jobs" : {
+      "comment" : "Tooltip: console clear button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgeschlossene Vorgänge entfernen"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Masquer la console"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar tareas completadas"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ocultar consola"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Effacer les tâches terminées"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "隐藏控制台"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了したジョブを消去"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "隱藏主控台"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료된 작업 지우기"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dölj konsol"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить завершённые задачи из консоли"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "콘솔 가리기"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rensa slutförda jobb"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コンソールを非表示"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистити завершені завдання "
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сховати консоль"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除已完成的任务"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скрыть консоль"
-          }
-        }
-      }
-    },
-    "Hide console": {
-      "comment": "Console status bar: collapse button\nConsole toolbar: collapse button",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konsole ausblenden"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Masquer la console"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ocultar consola"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "隐藏控制台"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "隱藏主控台"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dölj konsol"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "콘솔 가리기"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コンソールを非表示"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сховати консоль"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скрыть консоль"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "清除已完成的工作"
           }
         }
       }
     },
-    "No activity": {
-      "comment": "Console empty state title\nConsole toolbar title when nothing has run",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Aktivität"
+    "Cleared" : {
+      "comment" : "Console toolbar: shown briefly after clearing",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geleert"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Aucune activité"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrado"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sin actividad"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Effacé"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "暂无活动"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "消去しました"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "尚無活動"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지워짐"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ingen aktivitet"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очищено"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "활동 없음"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rensat"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アクティビティなし"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очищено"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Немає активності"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已清除"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Нет задач"
-          }
-        }
-      }
-    },
-    "Ready": {
-      "comment": "Console status bar when nothing has run",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bereit"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Prêt"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Listo"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "就绪"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "就緒"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Redo"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "준비됨"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "準備完了"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Готово"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Готово"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已清除"
           }
         }
       }
     },
-    "Run a brew command to see output here.": {
-      "comment": "Console empty state body",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Führe einen brew-Befehl aus, um hier die Ausgabe zu sehen."
+    "Copied" : {
+      "comment" : "Console toolbar: shown briefly after copying",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiert"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Exécutez une commande brew pour afficher sa sortie ici."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiado"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ejecuta un comando de brew para ver su salida aquí."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copié"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "运行 brew 命令后，可在此处查看输出。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーしました"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "執行 brew 指令後，輸出會顯示在這裡。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복사됨"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kör kommandot brew för att se utdata här."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировано"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "brew 명령을 실행하면 여기에 출력이 표시됩니다."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopierat"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "brew コマンドを実行すると、ここに出力が表示されます。"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопійовано"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Запустіть команду brew, щоб побачити тут вивід."
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已复制"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Выполните команду brew, чтобы увидеть здесь её вывод."
-          }
-        }
-      }
-    },
-    "Save": {
-      "comment": "Console toolbar: save output to a file",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Speichern"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Enregistrer"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guardar"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spara"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "저장"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Зберегти "
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохранить"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已拷貝"
           }
         }
       }
     },
-    "Save output to file": {
-      "comment": "Tooltip: console save button",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ausgabe in Datei speichern"
+    "Copy" : {
+      "comment" : "Console toolbar: copy output",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieren"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Enregistrer la sortie dans un fichier"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guardar salida en un archivo"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copier"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "将输出保存到文件"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "將輸出儲存為檔案"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복사"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spara utdata till fil"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "출력을 파일로 저장"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiera"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "出力をファイルに保存"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копіювати"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Зберегти вивід у файл"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохранить вывод в файл"
-          }
-        }
-      }
-    },
-    "Show Console": {
-      "comment": "View menu: expand the console panel (⌘`)",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konsole einblenden"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Afficher la console"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar consola"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示控制台"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示主控台"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa konsol"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "콘솔 보기"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コンソールを表示"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Показати консоль"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Показать консоль"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷貝"
           }
         }
       }
     },
-    "Show console": {
-      "comment": "Console status bar: expand button",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konsole einblenden"
+    "Copy output to clipboard" : {
+      "comment" : "Tooltip: console copy button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgabe in die Zwischenablage kopieren"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Afficher la console"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar salida al portapapeles"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar consola"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copier la sortie dans le presse-papiers"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示控制台"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力をクリップボードにコピー"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示主控台"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "출력을 클립보드에 복사"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa konsol"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать вывод в буфер обмена"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "콘솔 보기"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiera utdata till urklipp"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コンソールを表示"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопіювати вивід у буфер обміну"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Показати консоль"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将输出复制到剪贴板"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Показать консоль"
-          }
-        }
-      }
-    },
-    "done": {
-      "comment": "Console status bar: operation finished",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "fertig"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "terminé"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "completado"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已完成"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已完成"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "klar"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "완료"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完了"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "готово"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "завершено"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "將輸出拷貝到剪貼簿"
           }
         }
       }
     },
-    "failed": {
-      "comment": "Console status bar: operation failed",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "fehlgeschlagen"
+    "Dismiss" : {
+      "comment" : "Tooltip: close a finished job tab",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "échec"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "falló"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fermer"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "失败"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "失敗"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "닫기"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "misslyckades"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрыть"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실패"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stäng"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "失敗"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрити"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "помилка"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ошибка"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "關閉"
           }
         }
       }
     },
-    "refreshing": {
-      "comment": "Console status bar: command finished, refreshing the installed package list",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "lädt neu"
+    "done" : {
+      "comment" : "Console status bar: operation finished",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fertig"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "actualisation"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "completado"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "recargando"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "terminé"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "uppdaterar"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "새로 고치는 중"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再読み込み中"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "завершено"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "оновлення"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "klar"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "обновление списка пакетов"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "готово"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已完成"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已完成"
           }
         }
       }
     },
-    "running": {
-      "comment": "Console status bar: operation in progress",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "läuft"
+    "Expand Console Panel Automatically" : {
+      "comment" : "View menu: open the console when a command starts",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konsole automatisch einblenden"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "en cours"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandir el panel de la consola automáticamente"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "en ejecución"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Afficher automatiquement le panneau de la console"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "正在运行"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンソールパネルを自動的に展開"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "執行中"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "콘솔 패널 자동으로 펼치기"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "körs"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открывать консоль автоматически"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실행 중"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandera konsolpanelen automatiskt"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "実行中"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автоматично розгортати панель консолі"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "виконується"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动展开控制台面板"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "выполняется"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動展開主控台面板"
           }
         }
       }
     },
-    "— %@": {
-      "comment": "Console status bar suffix while a command runs; %@ is the phase label",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "· %@"
+    "failed" : {
+      "comment" : "Console status bar: operation failed",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fehlgeschlagen"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "— %@"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "falló"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "échec"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실패"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ошибка"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "misslyckades"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "помилка"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失败"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— %@"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗"
           }
         }
       }
     },
-    "— done": {
-      "comment": "Console status bar suffix after a command succeeded",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "· fertig"
+    "Hide console" : {
+      "comment" : "Console status bar: collapse button\nConsole toolbar: collapse button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konsole ausblenden"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "— terminé"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar consola"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— completado"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Masquer la console"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 已完成"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンソールを非表示"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 已完成"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "콘솔 가리기"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": ": klar"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть консоль"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 완료"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dölj konsol"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 完了"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сховати консоль"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "- готово"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏控制台"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— завершено"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隱藏主控台"
           }
         }
       }
     },
-    "— failed · exit %d": {
-      "comment": "Console status bar suffix after a command failed; %d is the exit code",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "· fehlgeschlagen · Exit-Code %d"
+    "Hide Console" : {
+      "comment" : "View menu: collapse the console panel (⌘`)",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konsole ausblenden"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "— échec · code de sortie %d"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar consola"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— falló · código de salida %d"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Masquer la console"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 失败 · 退出码 %d"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンソールを非表示"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 失敗 · 結束代碼 %d"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "콘솔 가리기"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": ": misslyckades · avslutningskod %d"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть консоль"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 실패 · 종료 코드 %d"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dölj konsol"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— 失敗 · 終了コード %d"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сховати консоль"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "- помилка · вихід %d"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐藏控制台"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "— ошибка · код завершения %d"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隱藏主控台"
+          }
+        }
+      }
+    },
+    "No activity" : {
+      "comment" : "Console empty state title\nConsole toolbar title when nothing has run",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Aktivität"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin actividad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucune activité"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクティビティなし"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "활동 없음"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет задач"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen aktivitet"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає активності"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂无活动"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚無活動"
+          }
+        }
+      }
+    },
+    "Ready" : {
+      "comment" : "Console status bar when nothing has run",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereit"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Prêt"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "準備完了"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "준비됨"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redo"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "就绪"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "就緒"
+          }
+        }
+      }
+    },
+    "refreshing" : {
+      "comment" : "Console status bar: command finished, refreshing the installed package list",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lädt neu"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "recargando"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "actualisation"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再読み込み中"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새로 고치는 중"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "обновление списка пакетов"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "uppdaterar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "оновлення"
+          }
+        }
+      }
+    },
+    "Run a brew command to see output here." : {
+      "comment" : "Console empty state body",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Führe einen brew-Befehl aus, um hier die Ausgabe zu sehen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ejecuta un comando de brew para ver su salida aquí."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Exécutez une commande brew pour afficher sa sortie ici."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "brew コマンドを実行すると、ここに出力が表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "brew 명령을 실행하면 여기에 출력이 표시됩니다."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выполните команду brew, чтобы увидеть здесь её вывод."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kör kommandot brew för att se utdata här."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустіть команду brew, щоб побачити тут вивід."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "运行 brew 命令后，可在此处查看输出。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "執行 brew 指令後，輸出會顯示在這裡。"
+          }
+        }
+      }
+    },
+    "running" : {
+      "comment" : "Console status bar: operation in progress",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "läuft"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "en ejecución"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "en cours"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行中"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 중"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "выполняется"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "körs"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "виконується"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在运行"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "執行中"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "comment" : "Console toolbar: save output to a file",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichern"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enregistrer"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저장"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spara"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зберегти "
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存"
+          }
+        }
+      }
+    },
+    "Save output to file" : {
+      "comment" : "Tooltip: console save button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgabe in Datei speichern"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar salida en un archivo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enregistrer la sortie dans un fichier"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力をファイルに保存"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "출력을 파일로 저장"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить вывод в файл"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spara utdata till fil"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зберегти вивід у файл"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将输出保存到文件"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "將輸出儲存為檔案"
+          }
+        }
+      }
+    },
+    "Show console" : {
+      "comment" : "Console status bar: expand button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konsole einblenden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar consola"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Afficher la console"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンソールを表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "콘솔 보기"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать консоль"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa konsol"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати консоль"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示控制台"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示主控台"
+          }
+        }
+      }
+    },
+    "Show Console" : {
+      "comment" : "View menu: expand the console panel (⌘`)",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konsole einblenden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar consola"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Afficher la console"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンソールを表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "콘솔 보기"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать консоль"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa konsol"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати консоль"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示控制台"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示主控台"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.3"
 }

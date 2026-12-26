@@ -1,2525 +1,2525 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "%@: %@": {
-      "comment": "Services: action failure; %1$@ is the service name, %2$@ is the error detail",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@: %2$@"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@: %@" : {
+      "comment" : "Services: action failure; %1$@ is the service name, %2$@ is the error detail",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "%@ : %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@: %2$@"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ : %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "new",
-            "value": "%1$@: %2$@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@: %2$@"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@: %2$@"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@: %2$@"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@: %2$@"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@:%2$@"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@: %@"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@:%2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@"
+          }
         }
       }
     },
-    "%lld running services": {
-      "comment": "Services subtitle: running service count, never one",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld laufende Dienste"
+    "%lld running services" : {
+      "comment" : "Services subtitle: running service count, never one",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld laufende Dienste"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Services actifs : %lld"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Services actifs : %lld"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld 个服务正在运行"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個のサービスが実行中"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld 個服務正在執行"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 중인 서비스 %lld개"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld tjänster körs"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запущено служб: %lld"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실행 중인 서비스 %lld개"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld tjänster körs"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld 個のサービスが実行中"
-          }
-        },
-        "uk": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld запущений сервіс"
+        "uk" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld запущені сервіси"
                 }
               },
-              "few": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld запущені сервіси"
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld запущених сервісів"
                 }
               },
-              "many": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld запущених сервісів"
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld запущений сервіс"
                 }
               },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld запущених сервісів"
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld запущених сервісів"
                 }
               }
             }
           }
         },
-        "ru": {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Запущено служб: %lld"
+            "value" : "%lld 个服务正在运行"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個服務正在執行"
           }
         }
       }
     },
-    "1 running service": {
-      "comment": "Services subtitle: one running service",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 laufender Dienst"
+    "1 running service" : {
+      "comment" : "Services subtitle: one running service",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 laufender Dienst"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Services actifs : 1"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Services actifs : 1"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 个服务正在运行"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 個のサービスが実行中"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 個服務正在執行"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 중인 서비스 1개"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 tjänst körs"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실행 중인 서비스 1개"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 個のサービスが実行中"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 запущений сервіс"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Запущена 1 служба"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 tjänst körs"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 запущений сервіс"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 个服务正在运行"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 個服務正在執行"
+          }
         }
       }
     },
-    "All": {
-      "comment": "Services filter: every service",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle"
+    "All" : {
+      "comment" : "Services filter: every service",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Tous"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tous"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "全部"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "全部"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전체"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alla"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "전체"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すべて"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Усі"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Все"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alla"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Усі"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全部"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全部"
+          }
         }
       }
     },
-    "Check the error log for details.": {
-      "comment": "Service details: error status guidance",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Details findest du im Fehlerprotokoll."
+    "Check the error log for details." : {
+      "comment" : "Service details: error status guidance",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details findest du im Fehlerprotokoll."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Consultez le journal des erreurs pour en savoir plus."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Consultez le journal des erreurs pour en savoir plus."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "请查看错误日志以了解详情。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細はエラーログを確認してください。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "請查看錯誤日誌以瞭解詳細資訊。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자세한 내용은 오류 로그를 확인하세요."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kontrollera felloggen för mer information."
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "자세한 내용은 오류 로그를 확인하세요."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "詳細はエラーログを確認してください。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Перевірте журнал помилок для деталей."
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Подробности в журнале ошибок."
           }
-        }
-      }
-    },
-    "Choose All to see every service.": {
-      "comment": "Services: filter-empty state hint; All is the status filter option",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wähle „Alle“, um alle Dienste zu sehen."
-          }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Sélectionnez « Tous » pour afficher tous les services."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Välj Alla för att se alla tjänster."
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "모든 서비스를 보려면 전체를 선택하세요."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すべてのサービスを表示するには「すべて」を選択してください。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Виберіть «Усі», щоб побачити кожен сервіс."
-          }
-        },
-        "ru": {
+        "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите «Все», чтобы увидеть все службы."
+            "value" : "Kontrollera felloggen för mer information."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевірте журнал помилок для деталей."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请查看错误日志以了解详情。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請查看錯誤日誌以瞭解詳細資訊。"
           }
         }
       }
     },
-    "Choose a service from the list to see details.": {
-      "comment": "Service detail placeholder body when nothing is selected",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wähle einen Dienst aus der Liste, um Details zu sehen."
+    "Choose a service from the list to see details." : {
+      "comment" : "Service detail placeholder body when nothing is selected",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen Dienst aus der Liste, um Details zu sehen."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Sélectionnez un service dans la liste pour en afficher les détails."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sélectionnez un service dans la liste pour en afficher les détails."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Välj en tjänst i listan för att se information."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リストからサービスを選択すると詳細が表示されます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "목록에서 서비스를 선택하면 세부사항이 표시됩니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "목록에서 서비스를 선택하면 세부사항이 표시됩니다."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リストからサービスを選択すると詳細が表示されます。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Виберіть сервіс зі списку, щоб переглянути деталі."
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Выберите службу из списка, чтобы посмотреть сведения о ней."
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj en tjänst i listan för att se information."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виберіть сервіс зі списку, щоб переглянути деталі."
+          }
         }
       }
     },
-    "Configuration file": {
-      "comment": "Service details: launchd service file path",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konfigurationsdatei"
+    "Choose All to see every service." : {
+      "comment" : "Services: filter-empty state hint; All is the status filter option",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle „Alle“, um alle Dienste zu sehen."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Fichier de configuration"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sélectionnez « Tous » pour afficher tous les services."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "配置文件"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのサービスを表示するには「すべて」を選択してください。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "配置檔案"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 서비스를 보려면 전체를 선택하세요."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konfigurationsfil"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите «Все», чтобы увидеть все службы."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "구성 파일"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj Alla för att se alla tjänster."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "設定ファイル"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виберіть «Усі», щоб побачити кожен сервіс."
+          }
+        }
+      }
+    },
+    "Configuration file" : {
+      "comment" : "Service details: launchd service file path",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigurationsdatei"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Файл конфігурації "
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fichier de configuration"
           }
         },
-        "ru": {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定ファイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구성 파일"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Файл конфигурации"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigurationsfil"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл конфігурації "
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置文件"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置檔案"
+          }
         }
       }
     },
-    "Copied": {
-      "comment": "Service files: confirms the path was copied",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopiert"
+    "Copied" : {
+      "comment" : "Service files: confirms the path was copied",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiert"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Copié"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copié"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已复制"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピーしました"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已拷貝"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복사됨"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopierat"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "복사됨"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コピーしました"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопійовано"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Скопировано"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopierat"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопійовано"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已复制"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已拷貝"
+          }
         }
       }
     },
-    "Copy": {
-      "comment": "Service files: copy a file path",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopieren"
+    "Copy" : {
+      "comment" : "Service files: copy a file path",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieren"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Copier"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copier"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "复制"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "拷貝"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복사"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopiera"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "복사"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コピー"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Копіювати"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Скопировать"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiera"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копіювати"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷貝"
+          }
         }
       }
     },
-    "Copy path: %@": {
-      "comment": "Service files: copy button; %@ is the configuration or log path label",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pfad kopieren: %@"
+    "Copy path: %@" : {
+      "comment" : "Service files: copy button; %@ is the configuration or log path label",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pfad kopieren: %@"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Copier le chemin : %@"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copier le chemin : %@"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "复制路径：%@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスをコピー: %@"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "拷貝路徑：%@"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경로 복사: %@"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopiera sökväg: %@"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "경로 복사: %@"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "パスをコピー: %@"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Копіювати шлях: %@"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Скопировать путь: %@"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiera sökväg: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копіювати шлях: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制路径：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷貝路徑：%@"
+          }
         }
       }
     },
-    "Couldn't read Homebrew services.": {
-      "comment": "Services: fallback message when reading the service inventory fails",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-Dienste konnten nicht gelesen werden."
+    "Couldn't read Homebrew services." : {
+      "comment" : "Services: fallback message when reading the service inventory fails",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-Dienste konnten nicht gelesen werden."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Impossible de lire la liste des services Homebrew."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Impossible de lire la liste des services Homebrew."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "无法读取 Homebrew 服务。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew のサービスを読み込めませんでした。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無法讀取 Homebrew 服務。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 서비스를 읽을 수 없습니다."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Det gick inte att läsa tjänster från Homebrew."
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 서비스를 읽을 수 없습니다."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew のサービスを読み込めませんでした。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не вдалося прочитати сервіси Homebrew."
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Не удалось получить список служб Homebrew."
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Det gick inte att läsa tjänster från Homebrew."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося прочитати сервіси Homebrew."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法读取 Homebrew 服务。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法讀取 Homebrew 服務。"
+          }
         }
       }
     },
-    "Details": {
-      "comment": "Service details: section containing ownership and login registration",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Details"
+    "Details" : {
+      "comment" : "Service details: section containing ownership and login registration",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Détails"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Détails"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "详情"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "詳細資訊"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세부사항"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Information"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "세부사항"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "詳細"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Деталі"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сведения"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Деталі"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "详情"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細資訊"
+          }
         }
       }
     },
-    "Error log": {
-      "comment": "Service details: standard error log path",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fehlerprotokoll"
+    "Error log" : {
+      "comment" : "Service details: standard error log path",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlerprotokoll"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Journal des erreurs"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Journal des erreurs"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "错误日志"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エラーログ"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "錯誤日誌"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오류 로그"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fellogg"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "오류 로그"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "エラーログ"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Журнал помилок"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Журнал ошибок"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fellogg"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Журнал помилок"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "错误日志"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "錯誤日誌"
+          }
         }
       }
     },
-    "Exit code": {
-      "comment": "Service details: last process exit code reported by Homebrew",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exit-Code"
+    "Exit code" : {
+      "comment" : "Service details: last process exit code reported by Homebrew",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exit-Code"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Code de sortie"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Code de sortie"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "退出码"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了コード"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "結束代碼"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "종료 코드"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avslutningskod"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "종료 코드"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "終了コード"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Код завершення "
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Код завершения"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avslutningskod"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Код завершення "
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出码"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結束代碼"
+          }
         }
       }
     },
-    "Files": {
-      "comment": "Service details: section containing configuration and log paths",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dateien"
+    "Files" : {
+      "comment" : "Service details: section containing configuration and log paths",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateien"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Fichiers"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fichiers"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "文件"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檔案"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filer"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "파일"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ファイル"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Файли"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Файлы"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filer"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файли"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "檔案"
+          }
         }
       }
     },
-    "Homebrew hasn't reported enough information to manage this service.": {
-      "comment": "Services: actions are unavailable when registration or load state is unknown",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew hat nicht genügend Informationen gemeldet, um diesen Dienst zu verwalten."
+    "Homebrew hasn't reported enough information to manage this service." : {
+      "comment" : "Services: actions are unavailable when registration or load state is unknown",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew hat nicht genügend Informationen gemeldet, um diesen Dienst zu verwalten."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Homebrew n’a pas fourni assez d’informations pour gérer ce service."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Homebrew n’a pas fourni assez d’informations pour gérer ce service."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew har inte rapporterat tillräckligt med information för att hantera den här tjänsten."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このサービスを管理するのに十分な情報が Homebrew から報告されていません。"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 提供的服务信息不足，暂时无法操作。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew에서 이 서비스를 관리하는 데 필요한 정보를 충분히 제공하지 않았습니다."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 提供的服務資訊不足，暫時無法操作。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew에서 이 서비스를 관리하는 데 필요한 정보를 충분히 제공하지 않았습니다."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "このサービスを管理するのに十分な情報が Homebrew から報告されていません。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew не надав достатньо інформації для керування цим сервісом."
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Homebrew не предоставил достаточно сведений для управления этой службой."
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew har inte rapporterat tillräckligt med information för att hantera den här tjänsten."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew не надав достатньо інформації для керування цим сервісом."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 提供的服务信息不足，暂时无法操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 提供的服務資訊不足，暫時無法操作。"
+          }
         }
       }
     },
-    "No": {
-      "comment": "Service details: reported boolean is false",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nein"
+    "No" : {
+      "comment" : "Service details: reported boolean is false",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nein"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Non"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Non"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "否"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いいえ"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "否"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아니요"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nej"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "아니요"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "いいえ"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ні"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Нет"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nej"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ні"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "否"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "否"
+          }
         }
       }
     },
-    "No error log path reported.": {
-      "comment": "Service details: Homebrew returned an error without an error log path",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kein Pfad zum Fehlerprotokoll gemeldet."
+    "No error log path reported." : {
+      "comment" : "Service details: Homebrew returned an error without an error log path",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Pfad zum Fehlerprotokoll gemeldet."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Homebrew n’a pas indiqué le chemin du journal des erreurs."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Homebrew n’a pas indiqué le chemin du journal des erreurs."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未提供错误日志路径。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エラーログのパスは報告されていません。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未提供錯誤日誌路徑。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보고된 오류 로그 경로가 없습니다."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ingen sökväg till fellogg rapporterades."
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "보고된 오류 로그 경로가 없습니다."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "エラーログのパスは報告されていません。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Шлях до журналу помилок не вказано."
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Путь к журналу ошибок не указан."
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen sökväg till fellogg rapporterades."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шлях до журналу помилок не вказано."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未提供错误日志路径。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未提供錯誤日誌路徑。"
+          }
         }
       }
     },
-    "No matching services": {
-      "comment": "Services: filter-empty state title",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine passenden Dienste"
+    "No matching services" : {
+      "comment" : "Services: filter-empty state title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine passenden Dienste"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Aucun service correspondant"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucun service correspondant"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inga matchande tjänster"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一致するサービスはありません"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "일치하는 서비스 없음"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일치하는 서비스 없음"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一致するサービスはありません"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Немає відповідних сервісів"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Подходящих служб нет"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inga matchande tjänster"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає відповідних сервісів"
+          }
         }
       }
     },
-    "No selection": {
-      "comment": "Service detail placeholder title when nothing is selected",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Auswahl"
+    "No selection" : {
+      "comment" : "Service detail placeholder title when nothing is selected",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Auswahl"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Aucune sélection"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucune sélection"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inget valt"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択されていません"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "선택 항목 없음"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택 항목 없음"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択されていません"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Нічого не вибрано "
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ничего не выбрано"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inget valt"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нічого не вибрано "
+          }
         }
       }
     },
-    "No services": {
-      "comment": "Services: empty inventory title",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Dienste"
+    "No services" : {
+      "comment" : "Services: empty inventory title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Dienste"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Aucun service"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucun service"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "暂无服务"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サービスはありません"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "尚無服務"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "서비스 없음"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inga tjänster"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "서비스 없음"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "サービスはありません"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Немає сервісів"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Нет служб"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inga tjänster"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає сервісів"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂无服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尚無服務"
+          }
         }
       }
     },
-    "Only services owned by the current user can be managed here.": {
-      "comment": "Services: other-user and system services remain read-only",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hier können nur Dienste des aktuellen Benutzerkontos verwaltet werden."
+    "Only services owned by the current user can be managed here." : {
+      "comment" : "Services: other-user and system services remain read-only",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier können nur Dienste des aktuellen Benutzerkontos verwaltet werden."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Vous pouvez uniquement gérer ici les services qui appartiennent à votre compte."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vous pouvez uniquement gérer ici les services qui appartiennent à votre compte."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Här kan endast tjänster som ägs av den aktuella användaren hanteras."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ここで管理できるのは現在のユーザが所有するサービスのみです。"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "这里只能管理当前用户的服务。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 사용자가 소유한 서비스만 여기에서 관리할 수 있습니다."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "這裡只能管理目前使用者的服務。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "현재 사용자가 소유한 서비스만 여기에서 관리할 수 있습니다."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ここで管理できるのは現在のユーザが所有するサービスのみです。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Тут можна керувати лише сервісами, які належать поточному користувачу."
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Здесь можно управлять только службами текущего пользователя."
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Här kan endast tjänster som ägs av den aktuella användaren hanteras."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тут можна керувати лише сервісами, які належать поточному користувачу."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这里只能管理当前用户的服务。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這裡只能管理目前使用者的服務。"
+          }
         }
       }
     },
-    "Process ID (PID)": {
-      "comment": "Service details: process identifier reported by Homebrew",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Prozess-ID (PID)"
+    "Process ID (PID)" : {
+      "comment" : "Service details: process identifier reported by Homebrew",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prozess-ID (PID)"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Identifiant du processus (PID)"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Identifiant du processus (PID)"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "进程 ID（PID）"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロセス ID(PID)"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行程 ID（PID）"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로세스 ID(PID)"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Process ID (PID)"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "프로세스 ID(PID)"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "プロセス ID(PID)"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ідентифікатор процесу (PID)"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Идентификатор процесса (PID)"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Process ID (PID)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ідентифікатор процесу (PID)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "进程 ID（PID）"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行程 ID（PID）"
+          }
         }
       }
     },
-    "Refresh": {
-      "comment": "Services: read the current service inventory",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neu laden"
+    "Refresh" : {
+      "comment" : "Services: read the current service inventory",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu laden"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Actualiser"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Actualiser"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "刷新"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再読み込み"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重新整理"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새로 고침"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uppdatera"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "새로 고침"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再読み込み"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Оновити"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Обновить список"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppdatera"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оновити"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刷新"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新整理"
+          }
         }
       }
     },
-    "Restart": {
-      "comment": "Service action: restart the selected service",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neu starten"
+    "Restart" : {
+      "comment" : "Service action: restart the selected service",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu starten"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Redémarrer"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Redémarrer"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Starta om"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再起動"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重启"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재시작"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重新啟動"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "재시작"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再起動"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Перезапустити"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перезапустить"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starta om"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перезапустити"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重启"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新啟動"
+          }
         }
       }
     },
-    "Restarts this service": {
-      "comment": "Service restart command summary",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Startet diesen Dienst neu"
+    "Restarts this service" : {
+      "comment" : "Service restart command summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startet diesen Dienst neu"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Redémarre ce service."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Redémarre ce service."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Startar om den här tjänsten"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このサービスを再起動します"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重启此服务"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 서비스를 재시작합니다"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重新啟動此服務"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 서비스를 재시작합니다"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "このサービスを再起動します"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Перезапускає цей сервіс"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перезапускает эту службу"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startar om den här tjänsten"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перезапускає цей сервіс"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重启此服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新啟動此服務"
+          }
         }
       }
     },
-    "Running": {
-      "comment": "Services filter: running processes",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Laufend"
+    "Running" : {
+      "comment" : "Services filter: running processes",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laufend"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Actifs"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Actifs"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "运行中"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行中"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "執行中"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 중"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Körs"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실행 중"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "実行中"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Запущено"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Запущенные"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Körs"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запущено"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "运行中"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "執行中"
+          }
         }
       }
     },
-    "Schedulable": {
-      "comment": "Service details: whether the service defines a cron schedule or fixed interval",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeitgesteuert"
+    "Schedulable" : {
+      "comment" : "Service details: whether the service defines a cron schedule or fixed interval",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeitgesteuert"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Exécution planifiée"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Exécution planifiée"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "支持定时运行"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スケジュール可能"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "支援定時執行"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "예약 가능"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kan schemaläggas"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "예약 가능"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "スケジュール可能"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "За розкладом"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Запуск по расписанию"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan schemaläggas"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "За розкладом"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持定时运行"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支援定時執行"
+          }
         }
       }
     },
-    "Services": {
-      "comment": "Services list heading\nVoiceOver: the services list",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dienste"
+    "Services" : {
+      "comment" : "Services list heading\nVoiceOver: the services list",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dienste"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Services"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Services"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "服务"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サービス"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "服務"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "서비스"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tjänster"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "서비스"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "サービス"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сервіси"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Службы"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tjänster"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервіси"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "服務"
+          }
         }
       }
     },
-    "Services from installed formulae will appear here.": {
-      "comment": "Services: empty inventory explanation",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hier erscheinen Dienste aus installierten Formulae."
+    "Services from installed formulae will appear here." : {
+      "comment" : "Services: empty inventory explanation",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier erscheinen Dienste aus installierten Formulae."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Les services des formulae installées s’afficheront ici."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Les services des formulae installées s’afficheront ici."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已安装 Formula 的服务将显示在这里。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール済みの Formula のサービスがここに表示されます。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已安裝 Formula 的服務會顯示在這裡。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치된 Formula의 서비스가 여기에 표시됩니다."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tjänster från installerade formulae visas här."
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "설치된 Formula의 서비스가 여기에 표시됩니다."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "インストール済みの Formula のサービスがここに表示されます。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сервіси зі встановлених formulae зʼявляться тут."
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Здесь появятся службы из установленных formulae."
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tjänster från installerade formulae visas här."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервіси зі встановлених formulae зʼявляться тут."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已安装 Formula 的服务将显示在这里。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已安裝 Formula 的服務會顯示在這裡。"
+          }
         }
       }
     },
-    "Shows services for the current user": {
-      "comment": "Services command: reads the current user inventory",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeigt Dienste des aktuellen Benutzerkontos"
+    "Shows services for the current user" : {
+      "comment" : "Services command: reads the current user inventory",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt Dienste des aktuellen Benutzerkontos"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Affiche les services de votre compte."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Affiche les services de votre compte."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示当前用户的服务"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のユーザのサービスを表示します"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示目前使用者的服務"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 사용자의 서비스를 표시합니다"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visar tjänster för den aktuella användaren"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "현재 사용자의 서비스를 표시합니다"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "現在のユーザのサービスを表示します"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Показує сервіси для поточного користувача"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Показывает службы текущего пользователя"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visar tjänster för den aktuella användaren"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показує сервіси для поточного користувача"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示当前用户的服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示目前使用者的服務"
+          }
         }
       }
     },
-    "Standard log": {
-      "comment": "Service details: standard output log path",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Standardprotokoll"
+    "Standard log" : {
+      "comment" : "Service details: standard output log path",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standardprotokoll"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Journal de sortie standard"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Journal de sortie standard"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "标准输出日志"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標準ログ"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "標準輸出日誌"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "표준 로그"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Standardlogg"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "표준 로그"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "標準ログ"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Стандартний журнал "
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Журнал стандартного вывода"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standardlogg"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стандартний журнал "
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "标准输出日志"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標準輸出日誌"
+          }
         }
       }
     },
-    "Start": {
-      "comment": "Service action: start the selected service",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Starten"
+    "Start" : {
+      "comment" : "Service action: start the selected service",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starten"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Démarrer"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Démarrer"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Starta"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "启动"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "啟動"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "시작"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開始"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Запустити"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Запустить"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starta"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустити"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "启动"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "啟動"
+          }
         }
       }
     },
-    "Starts at login": {
-      "comment": "Service details: whether Homebrew registered this service for login",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Startet bei der Anmeldung"
+    "Starts at login" : {
+      "comment" : "Service details: whether Homebrew registered this service for login",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startet bei der Anmeldung"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Démarrage à l’ouverture de session"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Démarrage à l’ouverture de session"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "登录时启动"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ログイン時に開始"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "登入時啟動"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로그인 시 시작"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Startar vid inloggning"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "로그인 시 시작"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ログイン時に開始"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Запустити при вході"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Запуск при входе"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startar vid inloggning"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустити при вході"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登录时启动"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登入時啟動"
+          }
         }
       }
     },
-    "Starts this service": {
-      "comment": "Service start command summary",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Startet diesen Dienst"
+    "Starts this service" : {
+      "comment" : "Service start command summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startet diesen Dienst"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Démarre ce service."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Démarre ce service."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Startar den här tjänsten"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このサービスを開始します"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "启动此服务"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 서비스를 시작합니다"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "啟動此服務"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 서비스를 시작합니다"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "このサービスを開始します"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Запускає цей сервіс"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Запускает эту службу"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startar den här tjänsten"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запускає цей сервіс"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "启动此服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "啟動此服務"
+          }
         }
       }
     },
-    "Status": {
-      "comment": "Services: status filter label",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Status"
+    "Status" : {
+      "comment" : "Services: status filter label",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "État"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "État"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "状态"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "狀態"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상태"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Status"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "상태"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "状態"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Стан"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Состояние"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стан"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状态"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "狀態"
+          }
         }
       }
     },
-    "Stop": {
-      "comment": "Service action: stop the selected service",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stoppen"
+    "Stop" : {
+      "comment" : "Service action: stop the selected service",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stoppen"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Arrêter"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Arrêter"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stoppa"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "停止"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중지"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "停止"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "중지"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "停止"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Зупинити"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Остановить"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stoppa"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зупинити"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止"
+          }
         }
       }
     },
-    "Stopped": {
-      "comment": "Services filter: services without a running process",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gestoppt"
+    "Stopped" : {
+      "comment" : "Services filter: services without a running process",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestoppt"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Arrêtés"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Arrêtés"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已停止"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止中"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已停止"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중지됨"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stoppad"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "중지됨"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "停止中"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Зупинено"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Остановленные"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stoppad"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зупинено"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已停止"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已停止"
+          }
         }
       }
     },
-    "Stops this service": {
-      "comment": "Service stop command summary",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stoppt diesen Dienst"
+    "Stops this service" : {
+      "comment" : "Service stop command summary",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stoppt diesen Dienst"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Arrête ce service."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Arrête ce service."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stoppar den här tjänsten"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このサービスを停止します"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "停止此服务"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 서비스를 중지합니다"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "停止此服務"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 서비스를 중지합니다"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "このサービスを停止します"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Зупиняє цей сервіс"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Останавливает эту службу"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stoppar den här tjänsten"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зупиняє цей сервіс"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止此服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止此服務"
+          }
         }
       }
     },
-    "Unknown": {
-      "comment": "Service details: Homebrew did not report this value",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unbekannt"
+    "Unknown" : {
+      "comment" : "Service details: Homebrew did not report this value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannt"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Non renseigné"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Non renseigné"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未知"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不明"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未知"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알 수 없음"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Okänd"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "알 수 없음"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "不明"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Невідомо"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Неизвестно"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okänd"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Невідомо"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未知"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未知"
+          }
         }
       }
     },
-    "User": {
-      "comment": "Service details: service owner reported by Homebrew",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Benutzer"
+    "User" : {
+      "comment" : "Service details: service owner reported by Homebrew",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzer"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Utilisateur"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Utilisateur"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用户"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザ"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用者"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Användare"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "사용자"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ユーザ"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Користувач"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пользователь"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Användare"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Користувач"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用户"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用者"
+          }
         }
       }
     },
-    "Yes": {
-      "comment": "Service details: reported boolean is true",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ja"
+    "Yes" : {
+      "comment" : "Service details: reported boolean is true",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ja"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Oui"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Oui"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "是"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はい"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "是"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "예"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ja"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "예"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "はい"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Так"
-          }
-        },
-        "ru": {
+        "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Да"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ja"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Так"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "是"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "是"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.3"
 }

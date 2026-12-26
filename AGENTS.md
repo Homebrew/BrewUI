@@ -331,6 +331,12 @@ from the command line, and CI fails if a catalog no longer matches the code. Cha
 makes a new key and marks the old one stale, kept while it still has translations; delete stale
 entries once nothing needs them.
 
+Catalogs are committed exactly as the Xcode in [.xcode-version](.xcode-version) writes them, so an
+Xcode save never reformats a whole file. `scripts/localize sync` keeps them that way, and
+`scripts/localize format` does it without a build after editing a catalog by hand or with another tool.
+`scripts/localize verify` fails on a catalog in any other form. When `.xcode-version` changes, update
+`formatVersion` in `scripts/localize-format.swift` to the version that Xcode writes and run `format`.
+
 To check a build, run it with `-AppleLanguages "(en-GB)"` to force a language, or
 `-NSShowNonLocalizedStrings YES` to show copy that bypasses localisation in capitals.
 *Scheme › Options › App Language › Double-Length Pseudolanguage* stretches every localised string;

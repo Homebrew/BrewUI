@@ -3,12 +3,14 @@
 # localize — keep the String Catalogs in step with the code using Xcode's own tools.
 #
 #   scripts/localize sync [--check] [--skip-build] [--derived-data DIR]
+#   scripts/localize format
 #   scripts/localize verify
 #   scripts/localize status [--markdown]
 #
 # `sync` builds the app so the compiler emits .stringsdata, then runs `xcstringstool sync` on
 # each catalog exactly as the Xcode IDE does after a build. `--check` reports drift instead of
-# writing. `--skip-build` reuses a build already in DIR (default: DerivedData).
+# writing. `--skip-build` reuses a build already in DIR (default: DerivedData). `format` rewrites
+# the catalogs in the form Xcode writes them, without a build, after editing them by hand.
 
 set -euo pipefail
 
@@ -97,6 +99,8 @@ sync() {
         fi
         # Notices about keys reused with different comments are informational.
         xcrun xcstringstool sync "$output" --stringsdata "${stringsdata[@]}" 2>&1 | { grep -v "^notice:" || true; }
+        # xcstringstool leaves a catalog it has nothing to add to untouched, in whatever form it was in.
+        format_catalogs "$output"
         if [[ $check -eq 1 ]] && ! diff -u "$catalog" "$output" --label "$catalog" --label "$catalog (synced)"; then
             failed=1
         fi
@@ -108,6 +112,10 @@ sync() {
         exit 1
     fi
     [[ $check -eq 1 ]] && echo "String catalogs are in sync." || echo "String catalogs updated."
+}
+
+format_catalogs() {
+    xcrun swift scripts/localize-format.swift "$@"
 }
 
 # An empty translation compiles to an empty string and renders blank, not as English; plurals
@@ -157,6 +165,7 @@ verify() {
     done
 
     verify_glossary || failed=1
+    xcrun swift scripts/localize-format.swift --check "${CATALOGS[@]}" || failed=1
 
     [[ $failed -eq 0 ]] && echo "String catalogs verified." || exit 1
 }
@@ -237,7 +246,8 @@ status() {
 
 case "${1:-}" in
     sync) shift; sync "$@" ;;
+    format) format_catalogs "${CATALOGS[@]}" ;;
     verify) verify ;;
     status) shift; status "$@" ;;
-    *) sed -n '3,11p' "$0" | sed 's/^# \{0,1\}//'; exit 64 ;;
+    *) sed -n '3,13p' "$0" | sed 's/^# \{0,1\}//'; exit 64 ;;
 esac
