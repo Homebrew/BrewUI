@@ -27,6 +27,9 @@ exported variables do not configure the app. See [Homebrew configuration](ARCHIT
 
 ## 🛠️ Development
 
+Build and test with the latest release of Xcode. Older versions write the string catalogs differently,
+which shows up as unrelated changes in pull requests.
+
 After cloning:
 
 ```bash
