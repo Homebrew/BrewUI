@@ -17,6 +17,15 @@ if ! xcode-select -p >/dev/null 2>&1; then
     exit 1
 fi
 
+# Xcode versions write .xcstrings catalogs differently, so everyone builds with the one pinned here.
+echo "==> Checking Xcode version"
+expected_xcode="$(tr -d '[:space:]' < "$ROOT_DIR/.xcode-version")"
+actual_xcode="$(xcodebuild -version 2>/dev/null | awk 'NR == 1 { print $2 }' || true)"
+if [[ "$actual_xcode" != "$expected_xcode" && "$actual_xcode" != "$expected_xcode".* ]]; then
+    echo "warning: BrewUI is built with Xcode $expected_xcode (.xcode-version), but the selected Xcode is ${actual_xcode:-not a full Xcode install}."
+    echo "         Select it with xcode-select or DEVELOPER_DIR, or builds may rewrite the string catalogs."
+fi
+
 echo "==> Checking Homebrew"
 if ! command -v brew >/dev/null 2>&1; then
     echo "Homebrew not found. Installing..."
