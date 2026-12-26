@@ -3,6 +3,7 @@
 //  BrewFeatureDoctor
 //
 
+import AppKit
 import BrewAccessibilityID
 import BrewCore
 import BrewUIComponents
@@ -60,9 +61,10 @@ struct DoctorView: View {
                         .controlSize(.small)
                         .accessibilityLabel(String(localized: "Re-checking", bundle: #bundle, comment: "VoiceOver: Doctor re-check spinner"))
                 }
-                if viewModel.rawDoctorOutput != nil {
+                if let output = viewModel.rawDoctorOutput {
                     Button(String(localized: "Copy output", bundle: #bundle, comment: "Doctor header: copy raw brew doctor output")) {
-                        viewModel.copyDoctorOutput()
+                        NSPasteboard.general.clearContents()
+                        NSPasteboard.general.setString(output, forType: .string)
                     }
                     .controlSize(.small)
                     .accessibilityLabel(String(localized: "Copy brew doctor output", bundle: #bundle, comment: "VoiceOver: Doctor copy-output button"))
