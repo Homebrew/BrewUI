@@ -5,6 +5,9 @@
 //  Created by Graeme Arthur on 6/3/2026.
 //
 
+// NSWindow.allowsAutomaticWindowTabbing: SwiftUI has no setting to turn off window tabbing.
+// swiftlint:disable:next appkit_import
+import AppKit
 import BrewAppEnvironment
 import BrewCLI
 import BrewCore

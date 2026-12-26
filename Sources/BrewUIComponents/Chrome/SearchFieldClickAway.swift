@@ -1,3 +1,5 @@
+// NSEvent monitor: SwiftUI focus does not move for clicks on headers, pickers or empty space.
+// swiftlint:disable:next appkit_import
 import AppKit
 import SwiftUI
 

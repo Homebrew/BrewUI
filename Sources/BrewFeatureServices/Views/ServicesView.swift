@@ -1,3 +1,5 @@
+// NSApplication.didBecomeActiveNotification: services change outside the app, so refresh on return.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewAccessibilityID
 import BrewAppEnvironment

@@ -3,6 +3,8 @@
 //  Homebrew
 //
 
+// NSSavePanel: SwiftUI's fileExporter needs a view, and Save Brewfile… runs from a menu command.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewAppEnvironment
 import BrewCore

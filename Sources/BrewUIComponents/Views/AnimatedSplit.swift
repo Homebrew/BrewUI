@@ -3,6 +3,8 @@
 //  Brew
 //
 
+// NSView, NSPanGestureRecognizer and NSAnimationContext: see AnimatedSplit for why NSSplitView and withAnimation fall short.
+// swiftlint:disable:next appkit_import
 import AppKit
 import SwiftUI
 

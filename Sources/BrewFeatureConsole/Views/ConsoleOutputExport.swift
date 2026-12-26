@@ -3,6 +3,8 @@
 //  Brew
 //
 
+// NSPasteboard and NSSavePanel: the console toolbar's Copy and Save buttons have no SwiftUI equivalent.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewRepositoryInterfaces
 

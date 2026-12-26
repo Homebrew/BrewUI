@@ -1,4 +1,3 @@
-import AppKit
 import BrewAccessibilityID
 import BrewAppEnvironment
 import BrewCore
