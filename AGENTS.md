@@ -3,9 +3,10 @@
 Read this file before working in the repository. It is the single source of agent guidance.
 [`CLAUDE.md`](CLAUDE.md) is a relative symlink to this file.
 
-Project overview, motivation, technology, installation, development and status live in
-[`README.md`](README.md). System structure and Homebrew configuration live in [`ARCHITECTURE.md`](ARCHITECTURE.md). Contributor
-workflows, coding conventions, testing and the [design system](#design-system) live here. Update the
+Project overview, motivation, technology, installation, development, the pull request process,
+review guidelines, translation and status live in [`README.md`](README.md).
+System structure and Homebrew configuration live in [`ARCHITECTURE.md`](ARCHITECTURE.md). Coding
+conventions, testing and the [design system](#design-system) live here. Update the
 relevant document when those change. Do not create separate memory logs, progress templates,
 tool-specific rule files or a documentation site.
 
@@ -84,6 +85,11 @@ and results and disclose AI assistance accurately. Do not invent issue links or 
 Return the description in chat unless the user requests a file. Include before and after screenshots
 for visible changes; explain when screenshots do not apply. Keep the template short.
 
+Before opening a PR, read the README's [feature scope](README.md#-feature-scope),
+[pull request expectations](README.md#-pull-request-expectations) and
+[pull request size](README.md#-pull-request-size) sections and follow them. Split changes over the
+size limit as described there rather than asking for the `large pr approved` label.
+
 ## Guardrails
 
 - Do not modify `LICENSE` or commit secrets, credentials or the local signing configuration.
@@ -121,8 +127,7 @@ strict SwiftLint validation. It also runs BrewUILint over the production tree. I
 fully staged files that the tools changed; if formatting changes a partially staged file, it blocks
 so that unstaged work is not accidentally committed. Package tests remain a separate check.
 
-Use [the PR template](.github/PULL_REQUEST_TEMPLATE.md), report actual validation and include before
-and after screenshots for visible changes. Keep each commit focused with an imperative subject.
+Keep each commit focused with an imperative subject.
 
 ## Coding conventions
 
