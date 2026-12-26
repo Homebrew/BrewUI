@@ -211,7 +211,7 @@ between runs to avoid rebuilding SwiftSyntax.
 
 The app follows the macOS language, including the per-app language under *Applications* in System
 Settings, and falls back to English for each untranslated string, so a partially translated language
-is fine to ship. Homebrew's own console output is always English.
+is fine to ship. Homebrew's own console output is always English. Do not add an in-app language picker.
 
 ### Translating
 
@@ -221,6 +221,8 @@ the English copy, and each entry's comment says where it appears and what any `%
 for. Add a language in Xcode with `+`, or by hand as a `localizations` entry on the string.
 [Translations](README.md#-translations) in the README walks a contributor through adding a language,
 translating a string and changing English copy.
+
+The README [glossary](README.md#glossary) says which Homebrew terms stay in English.
 
 - macOS only lists a language in the per-app picker if the app bundle ships it, so
   `Homebrew/Localizable.xcstrings` needs a translation in your language before the package catalogs

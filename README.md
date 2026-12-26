@@ -119,7 +119,7 @@ behind the steps below.
 1. Find the catalog that holds it:
    `grep -rl "Run Again" Homebrew/Localizable.xcstrings Sources/*/Resources/Localizable.xcstrings`.
 2. Read the comment before translating. It says where the string appears and what each `%@` or
-   `%lld` stands for.
+   `%lld` stands for. Check the [glossary](#glossary) for Homebrew terms that stay in English.
 3. Keep every format specifier the English has, and number them (`%1$@`, `%2$lld`) if your language
    needs a different order. Nothing checks this for you and a mismatch shows the wrong value at
    runtime.
@@ -145,6 +145,60 @@ The key is the English text, so rewording a string makes a new entry rather than
 5. Commit the `.xcstrings` changes with the code. CI compares the catalogs against the built sources
    and fails if they have drifted.
 
+### Glossary
+
+Homebrew is an English command-line tool and the app is a window onto it. People move between the app,
+Terminal, the Homebrew documentation and bug reports, so the words they type into `brew` and the words
+`brew` prints must look the same everywhere. Use this glossary to decide what to translate.
+
+#### Never translate
+
+Most of these are shown with `Text(verbatim:)` or passed into `String(localized:)` as arguments, so
+translators rarely see them. If one appears inside a key, keep it exactly as written in your
+translation.
+
+| Term | Examples | Why |
+| --- | --- | --- |
+| `brew` commands, subcommands and flags | `brew install`, `brew doctor`, `brew cleanup`, `--cask` | People type these |
+| The kind badges | `FORMULA`, `CASK` | Homebrew keywords, matching `--formula` and `--cask` |
+| Package, tap and service names | `wget`, `homebrew/core`, `postgresql@16` | Identifiers |
+| Versions, paths and file names | `1.2.3`, `/opt/homebrew`, `~/.homebrew/brew.env` | Identifiers |
+| Environment variables | `HOMEBREW_PREFIX`, `HOMEBREW_NO_AUTO_UPDATE` | Identifiers |
+| Anything Homebrew printed | `brew doctor` findings, console output, caveats, package descriptions | It changes between Homebrew releases and must match what people report and search for |
+| The product name | **Homebrew** | Say "the Homebrew app", translating only "app", so it is not confused with the command-line tool. "BrewUI" is only the repository name and never appears in the app |
+
+#### Keep the Homebrew term in English inside a translated sentence
+
+These are Homebrew's own words with specific meanings. Translate the sentence around them but keep the
+term itself in English, so it matches the command line and the documentation. Adapt only what your
+grammar strictly needs, such as a particle in Japanese or Korean, and never inflect the term itself.
+
+| Term | Meaning in Homebrew |
+| --- | --- |
+| formula, formulae | A package built from source or installed from a bottle (`brew install <formula>`) |
+| cask, casks | A package that installs a macOS app or binary (`brew install --cask`) |
+| tap | A third-party repository of formulae and casks (`brew tap`) |
+| bottle | A precompiled binary package. "Poured from bottle" means installed from one |
+| keg, keg-only | The installed directory of a formula. Keg-only formulae are not linked into the prefix |
+| Cellar | Where kegs are installed |
+| Brewfile | The file `brew bundle` reads and writes |
+| Doctor | The tab named after `brew doctor`. It stays "Doctor" in every language |
+
+When a term needs explaining, put the explanation in the translator comment on the key, not as a gloss
+in the translation.
+
+#### Translate normally, and consistently
+
+Everyday words are translated, even when they share a name with a command. Use the same translation for
+a word everywhere in your language.
+
+| Term | Note |
+| --- | --- |
+| Installed, Outdated, Deprecated | Including the upper-case badges `INSTALLED`, `OUTDATED` and `DEPRECATED` |
+| Install, Uninstall, Upgrade, Upgrade All | Buttons and menu items, not the `brew` commands |
+| Pinned, Dependencies, Services | Plain descriptions, even though `brew pin` and `brew services` exist |
+| Clean Up, Discover, Configuration | Menu items and tab names |
+
 ## 🔍 Reviewing pull requests
 
 This section is for Homebrew maintainers. The app's main maintainer is sometimes unavailable for a
@@ -165,6 +219,7 @@ which category it falls into, treat it as a feature.
 
 1. Check the diff only touches what it should. A translation changes `.xcstrings` catalogs, and
    `knownRegions` in `Homebrew.xcodeproj` when it adds a language. Documentation changes Markdown.
+   In a translation, check that the [glossary](#glossary) terms are still in English.
 2. Wait for CI to pass. *Swift Quality* runs `scripts/localize verify`, which catches blank
    translations and languages missing from the app catalog.
 3. Read the CodeRabbit review and check that each comment has been fixed or answered.
