@@ -55,6 +55,20 @@ over power-user features.
 - Support performance changes with traces or measurements from the path that is actually slow. Do not
   add caches or indexes that duplicate existing state without them.
 
+## ✅ Pull request expectations
+
+Every pull request should be ready for a maintainer to review when you open it:
+
+- **Run it on a Mac.** Build the change and check the affected workflow by hand. A pull request that
+  has never run is not ready for review.
+- **Show visible changes.** Include before and after screenshots, or a short video for an
+  interaction.
+- **Describe it.** Fill in the [pull request template](.github/PULL_REQUEST_TEMPLATE.md) with what
+  changed, why and how you checked it. Say if AI helped, and check its output yourself.
+- **Get CI green before asking for review.** Run the [Swift quality](AGENTS.md#swift-quality) checks
+  and `scripts/test` locally first. If a check fails for a reason outside your change, say so.
+- **Look for duplicates.** Search [open pull requests](https://github.com/Homebrew/BrewUI/pulls)
+  first and build on an existing one rather than opening a second.
 
 ## 📏 Pull request size
 

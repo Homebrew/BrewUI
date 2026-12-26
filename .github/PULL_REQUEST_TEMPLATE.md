@@ -13,6 +13,7 @@
 
 - [ ] I followed the [conventions and workflow](https://github.com/Homebrew/BrewUI/blob/HEAD/AGENTS.md#development-setup), checked for duplicate [PRs](https://github.com/Homebrew/BrewUI/pulls) and kept this change focused.
 - [ ] I added regression coverage for bug fixes or explained why automated coverage is impractical, and reported the relevant validation above.
+- [ ] I ran this change on a Mac, checked the affected workflow by hand and CI is green or I explained why not.
 
 ## Screenshots
 
