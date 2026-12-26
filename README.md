@@ -45,6 +45,17 @@ The hook also runs BrewUILint over the production tree. If unresolved lint viola
 See [development setup](AGENTS.md#development-setup) for signing configuration, [conventions and testing](AGENTS.md#coding-conventions)
 for contributor guidance and [architecture](ARCHITECTURE.md) for system design.
 
+## 🧭 Feature scope
+
+Before 1.0 the app favours the everyday flows (discover, install, upgrade, uninstall and diagnose)
+over power-user features.
+
+- Build the smallest version that achieves the goal, then iterate.
+- Change layout gradually, one visual change per pull request.
+- Support performance changes with traces or measurements from the path that is actually slow. Do not
+  add caches or indexes that duplicate existing state without them.
+
+
 ## 📏 Pull request size
 
 Keep each pull request to 1000 added lines of Swift or fewer. The *Swift lines added* check counts
