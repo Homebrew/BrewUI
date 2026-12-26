@@ -125,6 +125,11 @@ It also creates `Configurations/Signing.local.xcconfig` from the committed examp
 Replace `YOUR_TEAM_ID_HERE` with your 10-character Apple Team ID before opening the project.
 The local signing file is gitignored and must not be committed.
 
+Build with the Xcode version in [.xcode-version](.xcode-version), which CI also selects on the
+`xcode-27` runner image. Bootstrap warns when the selected Xcode differs; switch with `xcode-select`
+or `DEVELOPER_DIR`. Other versions rewrite the string catalogs differently, which shows up as unrelated
+`.xcstrings` churn.
+
 The pre-commit hook formats staged Swift files with SwiftFormat, applies SwiftLint fixes and runs
 strict SwiftLint validation. It also runs BrewUILint over the production tree. It only re-stages
 fully staged files that the tools changed; if formatting changes a partially staged file, it blocks
@@ -155,8 +160,11 @@ Follow the [Swift API Design Guidelines](https://www.swift.org/documentation/api
 - Use SwiftUI and the newest SwiftUI and macOS APIs the deployment target supports. Use AppKit only
   when SwiftUI cannot meet a requirement.
 - Strictly no AppKit or Cocoa in ViewModels or non-UI layers, such as domain models, repositories,
-  commands, networking and services.
-- In views and app code, give each AppKit import a one-line comment saying why.
+  commands, networking and services: no imports and no AppKit types. ViewModels also do not import
+  SwiftUI. BrewUILint `appkit_layer` enforces this and is never suppressed; move the code into a view.
+- In views and app code, import AppKit explicitly wherever an AppKit type is used, even where SwiftUI
+  already makes it visible, with a one-line comment saying why and
+  `// swiftlint:disable:next appkit_import`. SwiftLint `appkit_import` only sees explicit imports.
 - Do not use APIs deprecated on the deployment target.
 
 ### Presentation and errors
@@ -243,6 +251,15 @@ needs to see all declarations, and `localized_copy` needs every `LocalizedString
 declaration to know which arguments carry copy. Tests are excluded. Keep `Tools/BrewUILint/.build`
 between runs to avoid rebuilding SwiftSyntax.
 
+Beyond the shared style, these checks enforce repository conventions:
+
+- BrewUILint `appkit_layer` and SwiftLint `appkit_import` enforce the
+  [platform API conventions](#platform-apis).
+- SwiftLint `non_english_comment` keeps comments in English.
+- Every BrewKit package target treats `DeprecatedDeclaration` warnings as errors, matching
+  `SWIFT_TREAT_WARNINGS_AS_ERRORS` on the app targets. Replace the deprecated API rather than
+  downgrading the warning.
+
 ## Localisation
 
 The app follows the macOS language, including the per-app language under *Applications* in System
@@ -270,7 +287,10 @@ stay in English.
   catalog is consulted.
 
 `scripts/localize verify` fails on all three, and on a key that reaches a catalog without a
-translator comment. `scripts/localize status` shows how far each language is, and CI prints it in the
+translator comment. It also enforces the glossary in [scripts/localize-glossary.txt](scripts/localize-glossary.txt):
+a translation must keep every `brew` command, flag, `HOMEBREW_*` variable, `~/` path, "Homebrew" and
+"Brewfile" from its key, and keep Homebrew's own nouns (formula, cask, tap, bottle, keg-only, Cellar,
+Doctor) in English. `scripts/localize status` shows how far each language is, and CI prints it in the
 Swift Quality job summary.
 
 ### Writing copy

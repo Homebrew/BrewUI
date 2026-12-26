@@ -20,7 +20,9 @@ Every pull request should be ready for a maintainer to review when you open it:
 - **Run it on a Mac.** Build the change and check the affected workflow by hand. A pull request that
   has never run is not ready for review.
 - **Show visible changes.** Include before and after screenshots, or a short video for an
-  interaction.
+  interaction. A pull request that changes views, theme, assets or menus without them gets
+  a `needs screenshots` label and a comment, both removed once the description has screenshots or
+  says "Not applicable" and why.
 - **Describe it.** Fill in the [pull request template](.github/PULL_REQUEST_TEMPLATE.md) with what
   changed, why and how you checked it. Say if AI helped, and check its output yourself.
 - **Get CI green before asking for review.** Run the [Swift quality](AGENTS.md#swift-quality) checks
