@@ -252,18 +252,30 @@ struct UninstallBlockedCallout: View {
     let lead: String
     let bodyText: String
 
+    @Environment(\.brewTextScale) private var textScale
+
     var body: some View {
         HStack(alignment: .top, spacing: BrewSpacing.sm) {
             Image(systemName: "exclamationmark.triangle.fill")
                 .brewWarningGlyphStyle()
                 .brewFont(.subheadline)
-            (Text(lead).fontWeight(.semibold) + Text(verbatim: " ") + Text(bodyText))
+            Text(message)
                 .brewFont(.callout)
                 .foregroundStyle(Color.brewTextPrimary)
         }
         .padding(BrewSpacing.sm)
         .background(Color.brewStatusWarningSubtle)
         .clipShape(RoundedRectangle(cornerRadius: BrewRadius.md))
+    }
+
+    /// One run of text so the lead and body wrap together; `Text` concatenation is deprecated. The
+    /// lead's run carries its own font, so it is scaled here rather than by `.brewFont`.
+    private var message: AttributedString {
+        var emphasisedLead = AttributedString(lead)
+        // Scaled by textScale, as .brewFont would be.
+        // swiftlint:disable:next raw_font
+        emphasisedLead.font = BrewFontStyle.callout.font(scale: textScale, weight: .semibold)
+        return emphasisedLead + AttributedString(" " + bodyText)
     }
 }
 
