@@ -71,7 +71,9 @@ CI workflows and git hooks are the source of truth for executable enforcement.
   and non-Swift changes when no commit is being made.
 - After changing user-facing copy, run `scripts/localize sync` and commit the `.xcstrings` changes
   with the code. See [localisation](#localisation).
-- For UI changes, run `scripts/test-ui` and review the manual checks in [testing](#testing).
+- Run `scripts/test-ui` locally only when adding or changing UI tests, and then only those tests:
+  `scripts/test-ui -only-testing:BrewUITests/ConsoleUITests`. CI runs the full suite on every PR.
+  For other UI changes, do the manual checks in [testing](#testing).
 - Never run `scripts/test-e2e` unless explicitly asked. It uses real Homebrew and the network and
   installs and uninstalls `hello`. `scripts/test-ui` is the deterministic suite.
 - Fix failing checks before committing. Surface unrelated regressions or environment blockers;
@@ -196,8 +198,9 @@ scripts/test-ui
 ```
 
 `scripts/test` runs both Swift packages, BrewKit and BrewUILint, matching CI. `scripts/test-ui`
-runs the deterministic `Brew-UI` plan. It opens real windows: keep the screen unlocked and avoid
-using the keyboard or mouse during the run. See [troubleshooting UI tests](#test-troubleshooting).
+runs the deterministic `Brew-UI` plan, which CI runs in full on every PR. Locally, run only the UI
+tests you added or changed, with `-only-testing:`. It opens real windows: keep the screen unlocked
+and avoid using the keyboard or mouse during the run. See [troubleshooting UI tests](#test-troubleshooting).
 For visible changes, also check keyboard navigation, VoiceOver, light/dark appearance and the relevant
 manual workflow. Include actual results and any checks not run in the PR.
 
