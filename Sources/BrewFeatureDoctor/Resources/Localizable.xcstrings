@@ -51,6 +51,12 @@
             "state": "translated",
             "value": "%@, доступне виправлення "
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, доступно исправление"
+          }
         }
       }
     },
@@ -103,6 +109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Скопіювати вивід brew doctor"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать вывод brew doctor"
           }
         }
       }
@@ -157,6 +169,12 @@
             "state": "translated",
             "value": "Скопіювати вивід"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать вывод"
+          }
         }
       }
     },
@@ -209,6 +227,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Небезпека "
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Опасность"
           }
         }
       }
@@ -263,6 +287,12 @@
             "state": "translated",
             "value": "Діагностика "
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Диагностика"
+          }
         }
       }
     },
@@ -315,6 +345,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Проблеми діагностики "
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список проблем диагностики"
           }
         }
       }
@@ -369,6 +405,12 @@
             "state": "translated",
             "value": "Доступне виправлення "
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступно исправление"
+          }
         }
       }
     },
@@ -421,6 +463,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Остання перевірка"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Последняя проверка:"
           }
         }
       }
@@ -475,6 +523,12 @@
             "state": "translated",
             "value": "Потрібні права адміністратора - запускається в Терміналі"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запускается в Терминале с правами администратора"
+          }
         }
       }
     },
@@ -527,6 +581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Проблем не виявлено"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проблем не найдено"
           }
         }
       }
@@ -581,6 +641,12 @@
             "state": "translated",
             "value": "Нічого не вибрано"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ничего не выбрано"
+          }
         }
       }
     },
@@ -633,6 +699,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Необроблений вивід"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исходный вывод"
           }
         }
       }
@@ -687,6 +759,12 @@
             "state": "translated",
             "value": "Повторна перевірка"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторная проверка"
+          }
         }
       }
     },
@@ -739,6 +817,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Повторна перевірка…"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторная проверка…"
           }
         }
       }
@@ -793,6 +877,12 @@
             "state": "translated",
             "value": "Запустити знову"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить ещё раз"
+          }
         }
       }
     },
@@ -845,6 +935,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Виконати виправлення "
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Применить исправление"
           }
         }
       }
@@ -899,6 +995,12 @@
             "state": "translated",
             "value": "Запустіть діагностику, а потім виберіть проблему, щоб переглянути деталі та виправлення."
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запустите диагностику, затем выберите проблему, чтобы посмотреть сведения и способы её устранения."
+          }
         }
       }
     },
@@ -951,6 +1053,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Виконується brew doctor…"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выполняется brew doctor…"
           }
         }
       }
@@ -1005,6 +1113,12 @@
             "state": "translated",
             "value": "Важливість: %@"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень: %@"
+          }
         }
       }
     },
@@ -1057,6 +1171,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Не вдалося завершити перевірку"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось завершить проверку"
           }
         }
       }
@@ -1111,6 +1231,12 @@
             "state": "translated",
             "value": "Не підтримується "
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не поддерживается"
+          }
         }
       }
     },
@@ -1163,6 +1289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Попередження "
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предупреждение"
           }
         }
       }
@@ -1217,6 +1349,12 @@
             "state": "translated",
             "value": "Знайдено попередження "
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обнаружены проблемы"
+          }
         }
       }
     },
@@ -1270,6 +1408,12 @@
             "state": "translated",
             "value": "Ваша система готова до роботи з Homebrew"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Система готова к работе с Homebrew"
+          }
         }
       }
     },
@@ -1322,6 +1466,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "brew doctor не виявив проблем."
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда brew doctor не обнаружила проблем."
           }
         }
       }

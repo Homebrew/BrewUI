@@ -51,6 +51,12 @@
             "state": "translated",
             "value": "Доступна нова версія програми Homebrew"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступна новая версия приложения Homebrew"
+          }
         }
       }
     },
@@ -103,6 +109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Пізніше "
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Позже"
           }
         }
       }
@@ -157,6 +169,12 @@
             "state": "translated",
             "value": "Програму Homebrew оновлено до останньої версії."
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложение Homebrew обновлено до последней версии."
+          }
         }
       }
     },
@@ -209,6 +227,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Програма Homebrew актуальна"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установлена последняя версия Homebrew"
           }
         }
       }
@@ -263,6 +287,12 @@
             "state": "translated",
             "value": "Програму Homebrew не вдалося оновити"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось обновить приложение Homebrew"
+          }
         }
       }
     },
@@ -315,6 +345,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Оновлення не завершилось, тому залишається попередня версія.\nВи можете спробувати ще раз через банер над вашими пакетами."
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновление не завершилось. Приложение осталось на прежней версии. Повторить попытку можно с панели над списком пакетов."
           }
         }
       }
@@ -369,6 +405,12 @@
             "state": "translated",
             "value": "Оновити програму Homebrew"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновление приложения Homebrew"
+          }
         }
       }
     },
@@ -421,6 +463,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Помилка оновлення: %@"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось обновить: %@"
           }
         }
       }
@@ -475,6 +523,12 @@
             "state": "translated",
             "value": "Оновити програму Homebrew"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить приложение Homebrew"
+          }
         }
       }
     },
@@ -527,6 +581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Оновити да %@"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить до %@"
           }
         }
       }

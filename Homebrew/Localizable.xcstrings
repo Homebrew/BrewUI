@@ -33,6 +33,12 @@
             "state": "translated",
             "value": "Пароль адміністратора"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароль администратора"
+          }
         }
       }
     },
@@ -67,6 +73,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Підтвердити"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подтвердить"
           }
         }
       }
@@ -121,6 +133,12 @@
             "state": "translated",
             "value": "Переглядайте та шукайте серед %lld+ пакетів"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр и поиск по каталогу (%lld+ пакетов)"
+          }
         }
       }
     },
@@ -174,6 +192,12 @@
             "state": "translated",
             "value": "Переглядайте або шукайте встановлені пакети"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр и поиск установленных пакетов"
+          }
         }
       }
     },
@@ -208,6 +232,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Скасувати"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
           }
         }
       }
@@ -262,6 +292,12 @@
             "state": "translated",
             "value": "Перевірте інсталяцію Homebrew на наявність проблем"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка установки Homebrew"
+          }
         }
       }
     },
@@ -284,6 +320,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Очищення…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить…"
           }
         }
       }
@@ -344,6 +386,12 @@
             "state": "translated",
             "value": "Конфігурація"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Конфигурация"
+          }
         }
       }
     },
@@ -354,6 +402,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Не вдалося вибрати Brewfile"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось выбрать Brewfile"
           }
         }
       }
@@ -414,6 +468,12 @@
             "state": "translated",
             "value": "Огляд"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каталог"
+          }
         }
       }
     },
@@ -473,6 +533,12 @@
             "state": "translated",
             "value": "Діагностика"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диагностика"
+          }
         }
       }
     },
@@ -507,6 +573,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Введіть свій пароль, щоб дозволити це."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для этого введите свой пароль."
           }
         }
       }
@@ -561,6 +633,12 @@
             "state": "translated",
             "value": "Документація Homebrew"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Документация Homebrew"
+          }
         }
       }
     },
@@ -571,6 +649,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Homebrew може виконати код із вибраного файлу. Виберіть Brewfile, якому довіряєте."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew может выполнить код из выбранного файла. Выбирайте только Brewfile, которым доверяете."
           }
         }
       }
@@ -625,6 +709,12 @@
             "state": "translated",
             "value": "Середовище та діагностика Homebrew"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Окружение и диагностика Homebrew"
+          }
         }
       }
     },
@@ -660,6 +750,12 @@
             "state": "translated",
             "value": "Програма Homebrew хоче внести зміни."
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew запрашивает разрешение на внесение изменений."
+          }
         }
       }
     },
@@ -671,6 +767,12 @@
             "state": "translated",
             "value": "Встановити"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установить"
+          }
         }
       }
     },
@@ -681,6 +783,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Встановити з Brewfile…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установить из Brewfile…"
           }
         }
       }
@@ -741,6 +849,12 @@
             "state": "translated",
             "value": "Встановлені"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установленные"
+          }
         }
       }
     },
@@ -793,6 +907,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Гаразд"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОК"
           }
         }
       }
@@ -847,6 +967,12 @@
             "state": "translated",
             "value": "Повідомити про проблему…"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сообщить о проблеме…"
+          }
         }
       }
     },
@@ -900,6 +1026,12 @@
             "state": "translated",
             "value": "Переглядайте та оновлюйте застарілі пакети"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Список устаревших пакетов и их обновление"
+          }
         }
       }
     },
@@ -934,6 +1066,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Зберегти Brewfile..."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить Brewfile…"
           }
         }
       }
@@ -981,6 +1119,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Сервіси"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Службы"
           }
         }
       }
@@ -1035,6 +1179,12 @@
             "state": "translated",
             "value": "У цій збірці програми Homebrew відсутній помічник оновлення."
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В этой сборке приложения Homebrew нет вспомогательной программы обновления."
+          }
         }
       }
     },
@@ -1057,6 +1207,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Інструменти"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Инструменты"
           }
         }
       }
@@ -1117,6 +1273,12 @@
             "state": "translated",
             "value": "Оновлення"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновления"
+          }
         }
       }
     },
@@ -1163,6 +1325,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Переглядайте ваші сервіси Homebrew"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр служб Homebrew"
           }
         }
       }
@@ -1216,6 +1384,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Дочекайтеся завершення поточної команди Homebrew, а потім оновіть програму Homebrew."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дождитесь завершения текущей команды Homebrew, затем обновите приложение Homebrew."
           }
         }
       }

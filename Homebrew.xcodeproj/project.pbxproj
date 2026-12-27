@@ -401,6 +401,7 @@
 				Base,
 				es,
 				sv,
+				ru,
 				ko,
 				ja,
 				fr,

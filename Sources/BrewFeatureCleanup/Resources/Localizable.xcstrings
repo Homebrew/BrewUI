@@ -45,6 +45,12 @@
               }
             }
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устаревшие версии, загрузки и журналы (%lld)"
+          }
         }
       }
     },
@@ -92,6 +98,12 @@
               }
             }
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ненужные зависимости (%lld)"
+          }
         }
       }
     },
@@ -114,6 +126,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "1 стара версія, завантаження або журнал"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 устаревшая версия, загрузка или журнал"
           }
         }
       }
@@ -138,6 +156,12 @@
             "state": "translated",
             "value": "1 непотрібна залежність"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 ненужная зависимость"
+          }
         }
       }
     },
@@ -160,6 +184,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Можна звільнити близько %@"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Можно освободить около %@"
           }
         }
       }
@@ -184,6 +214,12 @@
             "state": "translated",
             "value": "Додає --prune=all. Без нього Homebrew зберігає недавні завантаження, щоб перевстановлення було швидшим."
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавляет параметр --prune=all. Без него Homebrew сохраняет недавние загрузки для быстрой переустановки."
+          }
         }
       }
     },
@@ -206,6 +242,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Бите посилання"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нерабочая ссылка"
           }
         }
       }
@@ -230,6 +272,12 @@
             "state": "translated",
             "value": "Скасувати"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
+          }
         }
       }
     },
@@ -252,6 +300,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Повторна перевірка "
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторная проверка"
           }
         }
       }
@@ -276,6 +330,12 @@
             "state": "translated",
             "value": "Очистити"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить"
+          }
         }
       }
     },
@@ -298,6 +358,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Очистити Homebrew"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистка Homebrew"
           }
         }
       }
@@ -322,6 +388,12 @@
             "state": "translated",
             "value": "Не вдалося перевірити, що Homebrew може очистити."
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось проверить, что Homebrew может удалить."
+          }
         }
       }
     },
@@ -344,6 +416,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Готово"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
           }
         }
       }
@@ -368,6 +446,12 @@
             "state": "translated",
             "value": "Порожня тека"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пустая папка"
+          }
         }
       }
     },
@@ -390,6 +474,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Homebrew також вивів рядки, яких немає в цьому списку, тому він може бути неповним:"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew вывел строки, которые не удалось распознать. Список может быть неполным:"
           }
         }
       }
@@ -414,6 +504,12 @@
             "state": "translated",
             "value": "Встановлено лише як залежності формул, яким вони більше не потрібні."
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эти пакеты были установлены только как зависимости и больше не нужны ни одной формуле."
+          }
         }
       }
     },
@@ -436,6 +532,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Немає чого очищати"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нечего очищать"
           }
         }
       }
@@ -460,6 +562,12 @@
             "state": "translated",
             "value": "Старі версії та кешовані завантаження видаляються і їх не можна відновити."
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устаревшие версии и кэшированные загрузки будут удалены без возможности восстановления."
+          }
         }
       }
     },
@@ -482,6 +590,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Готово до очищення"
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Всё готово к очистке"
           }
         }
       }
@@ -506,6 +620,12 @@
             "state": "translated",
             "value": "Видалити всі кешовані завантаження "
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить все кэшированные загрузки"
+          }
         }
       }
     },
@@ -528,6 +648,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Видаляє все перелічене вище, а також неповʼязані кешовані завантаження "
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удаляет всё из списка выше и кэшированные загрузки, на которые больше нет ссылок"
           }
         }
       }
@@ -552,6 +678,12 @@
             "state": "translated",
             "value": "Повторити"
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
+          }
         }
       }
     },
@@ -574,6 +706,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Це також видалить %@."
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Также будут удалены: %@."
           }
         }
       }
@@ -598,6 +736,12 @@
             "state": "translated",
             "value": "Зачекайте поки завершиться поточна операція."
           }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дождитесь завершения текущей операции."
+          }
         }
       }
     },
@@ -620,6 +764,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "brew cleanup не знайшов старих версій, застарілих завантажень або непотрібних залежностей."
+          }
+        },
+        "ru": {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда brew cleanup не нашла устаревших версий, старых загрузок или ненужных зависимостей."
           }
         }
       }

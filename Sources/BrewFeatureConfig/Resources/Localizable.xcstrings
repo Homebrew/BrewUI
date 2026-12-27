@@ -51,6 +51,12 @@
             "state": "translated",
             "value": "Налаштування збірки "
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Параметры сборки"
+          }
         }
       }
     },
@@ -103,6 +109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Скопіювати звіт"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировать отчёт"
           }
         }
       }
@@ -157,6 +169,12 @@
             "state": "translated",
             "value": "Не вдалося знайти виконуваний файл brew. Встановіть Homebrew і оновіть."
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось найти исполняемый файл brew. Установите Homebrew и обновите данные."
+          }
         }
       }
     },
@@ -210,6 +228,12 @@
             "state": "translated",
             "value": "Не вдалося прочитати конфігурацію Homebrew"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось прочитать конфигурацию Homebrew."
+          }
         }
       }
     },
@@ -259,6 +283,12 @@
           }
         },
         "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew"
+          }
+        },
+        "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Homebrew"
@@ -316,6 +346,12 @@
             "state": "translated",
             "value": "Homebrew не знайдено"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew не найден"
+          }
         }
       }
     },
@@ -368,6 +404,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Налаштування Homebrew зчитуються з файлів brew.env. Профілі оболонки та експортовані змінні ігноруються. Додайте користувацькі параметри у ~/.homebrew/brew.env та перезапустіть BrewUI."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew читает настройки из файлов brew.env и игнорирует профили оболочки и экспортированные переменные. Укажите пользовательские настройки в ~/.homebrew/brew.env и перезапустите BrewUI."
           }
         }
       }
@@ -422,6 +464,12 @@
             "state": "translated",
             "value": "Оновити"
           }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить данные"
+          }
         }
       }
     },
@@ -471,6 +519,12 @@
           }
         },
         "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Система"
+          }
+        },
+        "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Система"
