@@ -66,6 +66,10 @@ struct AXIDTests {
         #expect(AXID.cleanupRow(name: "libyaml").rawValue == "cleanup.row.libyaml")
     }
 
+    @Test func `console tabs are namespaced by their command`() {
+        #expect(AXID.consoleTab(command: "brew doctor").rawValue == "console.tab.brew doctor")
+    }
+
     @Test func `service identifiers keep their wire format`() {
         #expect([AXID.servicesScreen.rawValue, AXID.servicesRefreshButton.rawValue] == ["services.screen", "services.refresh"])
     }

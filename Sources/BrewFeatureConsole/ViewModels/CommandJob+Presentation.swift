@@ -17,6 +17,11 @@ extension CommandJob {
         return succeeded ? .succeeded : .failed
     }
 
+    /// `command` is what the user would type, so only the state is localised.
+    var accessibilityLabel: String {
+        "\(command), \(phase.shortLabel)"
+    }
+
     /// Plain-text dump of the output buffer for clipboard / save use. `stderr` lines get a `[stderr] ` prefix
     /// so a reader can disambiguate without losing the timeline. ANSI colour codes are stripped so exported
     /// logs are plain text, matching what the reader sees on screen.

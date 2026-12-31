@@ -3,6 +3,7 @@
 //  BrewTests
 //
 
+import AppKit
 import BrewCore
 @testable import BrewFeatureConsole
 import BrewRepositories
@@ -80,6 +81,21 @@ struct ConsoleStatusPresentationTests {
         } else {
             Issue.record("expected running summary")
         }
+    }
+}
+
+struct ConsoleDotStateSymbolTests {
+    private static let symbols = [ConsoleStatusPresentation.DotState.running, .succeeded, .failed, .idle].map(\.systemImage)
+
+    @Test func `each state has its own symbol, so colour is not the only difference`() {
+        #expect(Set(Self.symbols).count == Self.symbols.count)
+    }
+
+    /// A misspelt name draws nothing instead of failing to compile.
+    @Test func `each symbol exists`() {
+        let missing = Self.symbols.filter { NSImage(systemSymbolName: $0, accessibilityDescription: nil) == nil }
+
+        #expect(missing.isEmpty)
     }
 }
 

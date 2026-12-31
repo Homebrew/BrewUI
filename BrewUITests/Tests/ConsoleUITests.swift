@@ -53,4 +53,37 @@ final class ConsoleUITests: BrewUITestCase {
             .goToInstalled()
             .assertDoesNotHavePackage("ripgrep")
     }
+
+    /// The state must reach VoiceOver, which cannot read it from the icon.
+    @MainActor
+    func testTabsAnnounceHowTheirCommandEnded() {
+        launchWithDoctorAndFailedInstallTabs()
+            .assertTab("brew doctor", announces: "done")
+            .assertTab("brew install ripgrep", announces: "failed")
+    }
+
+    @MainActor
+    func testOnlyTheChosenTabIsAnnouncedAsSelected() {
+        launchWithDoctorAndFailedInstallTabs()
+            .selectTab("brew doctor")
+            .assertTab("brew doctor", isSelected: true)
+            .assertTab("brew install ripgrep", isSelected: false)
+    }
+
+    @MainActor
+    private func launchWithDoctorAndFailedInstallTabs() -> ConsoleScreen {
+        let installed = launch(.installFailure)
+
+        installed.sidebar
+            .goToDoctor()
+            .assertIsHealthy()
+
+        return installed.sidebar
+            .goToDiscover()
+            .search(for: "ripgrep")
+            .openDetail(for: "ripgrep")
+            .install()
+            .console
+            .assertOutputContains("git clone` exited with 128")
+    }
 }
