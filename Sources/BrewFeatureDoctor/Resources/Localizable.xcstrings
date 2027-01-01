@@ -4,6 +4,12 @@
     "%@, Fix available": {
       "comment": "VoiceOver label for a Doctor issue with a runnable fix; %@ is the issue title",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, Lösung verfügbar"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -63,6 +69,12 @@
     "Copy brew doctor output": {
       "comment": "VoiceOver: Doctor copy-output button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabe von brew doctor kopieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -122,6 +134,12 @@
     "Copy output": {
       "comment": "Doctor header: copy raw brew doctor output",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabe kopieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -181,6 +199,12 @@
     "Danger": {
       "comment": "Doctor severity name",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gefahr"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -240,6 +264,12 @@
     "Doctor": {
       "comment": "Doctor tab heading",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnose"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -299,6 +329,12 @@
     "Doctor issues": {
       "comment": "VoiceOver: the Doctor issues list",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gefundene Probleme"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -358,6 +394,12 @@
     "Fix available": {
       "comment": "Doctor issue row badge",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lösung verfügbar"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -417,6 +459,12 @@
     "Last checked": {
       "comment": "Doctor header: lead-in before a relative time, e.g. “Last checked 5 minutes ago”",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt geprüft"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -476,6 +524,12 @@
     "Needs admin · runs in Terminal": {
       "comment": "Doctor fix note: the command needs sudo so it opens in Terminal",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benötigt Adminrechte · läuft im Terminal"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -535,6 +589,12 @@
     "No problems found": {
       "comment": "Doctor subtitle, healthy",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Probleme gefunden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -594,6 +654,12 @@
     "No selection": {
       "comment": "Doctor detail placeholder title when nothing is selected",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Auswahl"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -653,6 +719,12 @@
     "Raw output": {
       "comment": "Doctor detail: collapsible header for the raw brew doctor text",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rohausgabe"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -712,6 +784,12 @@
     "Re-checking": {
       "comment": "VoiceOver: Doctor re-check spinner",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird erneut geprüft"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -771,6 +849,12 @@
     "Re-checking…": {
       "comment": "Doctor subtitle while a re-check runs",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird erneut geprüft …"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -830,6 +914,12 @@
     "Run Again": {
       "comment": "Doctor header: re-run brew doctor",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut ausführen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -889,6 +979,12 @@
     "Run Fix": {
       "comment": "Doctor detail: run the suggested fix button\nVoiceOver: run-fix button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lösung ausführen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -948,6 +1044,12 @@
     "Run diagnostics, then choose an issue to see details and fixes.": {
       "comment": "Doctor detail placeholder body when nothing is selected",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Führe die Diagnose aus und wähle dann ein Problem, um Details und Lösungen zu sehen."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1007,6 +1109,12 @@
     "Running brew doctor…": {
       "comment": "Doctor subtitle during the first check",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor wird ausgeführt …"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1066,6 +1174,12 @@
     "Severity: %@": {
       "comment": "VoiceOver: Doctor severity badge; %@ is the severity name",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schweregrad: %@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1125,6 +1239,12 @@
     "The check could not be completed": {
       "comment": "Doctor subtitle when brew doctor failed to run",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Prüfung konnte nicht abgeschlossen werden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1184,6 +1304,12 @@
     "Unsupported": {
       "comment": "Doctor severity name: unsupported configuration",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht unterstützt"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1243,6 +1369,12 @@
     "Warning": {
       "comment": "Doctor severity name",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warnung"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1302,6 +1434,12 @@
     "Warnings found": {
       "comment": "Doctor subtitle, issues listed",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warnungen gefunden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1361,6 +1499,12 @@
     "Your system is ready to brew": {
       "comment": "Doctor healthy state title",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein System ist bereit für Homebrew"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1420,6 +1564,12 @@
     "brew doctor found no problems.": {
       "comment": "Doctor healthy state body",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew doctor hat keine Probleme gefunden."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",

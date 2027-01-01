@@ -4,6 +4,12 @@
     "%@ %@": {
       "comment": "Last-updated label: %1$@ is the lead phrase (e.g. “Last checked”), %2$@ the relative time",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -69,6 +75,12 @@
     "%lld days ago": {
       "comment": "Relative time, %lld ≥ 2",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %lld Tagen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -164,6 +176,12 @@
     "%lld hours ago": {
       "comment": "Relative time, %lld ≥ 2",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %lld Stunden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -259,6 +277,12 @@
     "%lld minutes ago": {
       "comment": "Relative time, %lld ≥ 2",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %lld Minuten"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -354,6 +378,12 @@
     "1 day ago": {
       "comment": "Relative time",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor 1 Tag"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -413,6 +443,12 @@
     "1 hour ago": {
       "comment": "Relative time",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor 1 Stunde"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -472,6 +508,12 @@
     "1 minute ago": {
       "comment": "Relative time",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor 1 Minute"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -531,6 +573,12 @@
     "Actual Size": {
       "comment": "View menu: reset text size to default (⌘0)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Originalgröße"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -548,6 +596,12 @@
     "Copied": {
       "comment": "Command block: shown briefly after copying",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -607,6 +661,12 @@
     "Copy": {
       "comment": "Command block: copy the command",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -666,6 +726,12 @@
     "Copy all": {
       "comment": "Command block: copy every command",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle kopieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -725,6 +791,12 @@
     "Could not find Homebrew. Install it or ensure brew is in the default location.": {
       "comment": "Error when the brew executable is not in either default prefix",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew wurde nicht gefunden. Installiere es oder stelle sicher, dass sich brew am Standardort befindet."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -784,6 +856,12 @@
     "Find": {
       "comment": "Edit menu: focus the search field (⌘F)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -843,6 +921,12 @@
     "Homebrew command failed.": {
       "comment": "Error when brew exits non-zero without printing anything to stderr",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Befehl fehlgeschlagen."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -902,6 +986,12 @@
     "Homebrew finished, but the service hasn't reached the requested state. Check the console and refresh.": {
       "comment": "Service action error: reported state does not match the completed command",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew ist fertig, aber der Dienst hat den gewünschten Zustand nicht erreicht. Prüfe die Konsole und lade neu."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -955,6 +1045,12 @@
     "Homebrew returned output the app couldn’t read.": {
       "comment": "Error when brew succeeded but its JSON output failed to decode",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew hat eine Ausgabe geliefert, die die App nicht lesen konnte."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1014,6 +1110,12 @@
     "Make Text Bigger": {
       "comment": "View menu: increase text size (⌘+)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text vergrößern"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1031,6 +1133,12 @@
     "Make Text Smaller": {
       "comment": "View menu: decrease text size (⌘-)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text verkleinern"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -1048,6 +1156,12 @@
     "Refresh": {
       "comment": "View menu: refresh every surface (⌘R)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu laden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1107,6 +1221,12 @@
     "Retry": {
       "comment": "Error state: retry the failed load",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1166,6 +1286,12 @@
     "Terminal command": {
       "comment": "Command block header, one command",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminalbefehl"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1225,6 +1351,12 @@
     "Terminal commands": {
       "comment": "Command block header, several commands",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminalbefehle"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1284,6 +1416,12 @@
     "This service can't be managed here. Refresh its status or use Terminal.": {
       "comment": "Service action error: ownership or state prevents a safe operation",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser Dienst kann hier nicht verwaltet werden. Lade seinen Status neu oder verwende das Terminal."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1337,6 +1475,12 @@
     "just now": {
       "comment": "Relative time: under a minute ago",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gerade eben"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
