@@ -72,7 +72,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ Installationen (30 Tage)"
+            "value": "Installationen (30 Tage): %@"
           }
         },
         "fr": {
@@ -137,7 +137,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ Installationen in 30 Tagen"
+            "value": "Installationen in 30 Tagen: %@"
           }
         },
         "fr": {

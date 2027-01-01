@@ -657,9 +657,21 @@
       "comment": "VoiceOver: sidebar badge; %lld is the outdated count",
       "localizations": {
         "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Updates verfügbar"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Update verfügbar"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Updates verfügbar"
+                }
+              }
+            }
           }
         },
         "fr": {
@@ -5073,9 +5085,21 @@
       "comment": "VoiceOver: upgrade-all button; %lld is the outdated count",
       "localizations": {
         "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle %lld Pakete aktualisieren"
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Paket aktualisieren"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Alle %lld Pakete aktualisieren"
+                }
+              }
+            }
           }
         },
         "fr": {
