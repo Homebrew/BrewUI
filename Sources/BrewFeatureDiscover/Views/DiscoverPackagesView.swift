@@ -168,6 +168,7 @@ private struct DiscoverPackageSections: View {
     /// The redacted-placeholder or loaded packages handed down by `AsyncContentView` for this render.
     let packages: [DiscoveryBrewPackage]
     @FocusState.Binding var focus: SearchFocusTarget?
+    @State private var listTop: CGFloat = 0
 
     private var formulae: [DiscoveryBrewPackage] {
         viewModel.showsFormulaeSection ? DiscoverViewModel.section(packages, kind: .formula) : []
@@ -181,17 +182,24 @@ private struct DiscoverPackageSections: View {
         ScrollViewReader { proxy in
             List {
                 if viewModel.showsFormulaeSection {
-                    Section(viewModel.formulaeSectionTitle) {
+                    Section {
                         sectionContent(formulae, kind: .formula)
+                    } header: {
+                        Text(viewModel.formulaeSectionTitle)
+                            .brewSectionHeaderSeparator(listTop: listTop)
                     }
                 }
                 if viewModel.showsCasksSection {
-                    Section(viewModel.casksSectionTitle) {
+                    Section {
                         sectionContent(casks, kind: .cask)
+                    } header: {
+                        Text(viewModel.casksSectionTitle)
+                            .brewSectionHeaderSeparator(listTop: listTop)
                     }
                 }
             }
             .listStyle(.inset)
+            .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { listTop = $0 }
             .accessibilityLabel(String(localized: "Discover packages", bundle: #bundle, comment: "VoiceOver: the Discover results list"))
             .axid(.discoverList)
             .onAppear {
