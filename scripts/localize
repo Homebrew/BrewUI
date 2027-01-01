@@ -76,7 +76,9 @@ sync() {
             find_stringsdata "$derived_data" "$target"
         )
         # The askpass helper has no catalog of its own. It reads the app bundle at runtime, so its
-        # prompt copy is extracted into the app catalog with the rest of the shell strings.
+        # prompt copy is extracted into the app catalog with the rest of the shell strings. Those keys
+        # are marked manual in the catalog: Xcode's own sync of the app catalog leaves the helper out
+        # and would otherwise mark them stale.
         if [[ "$catalog" == "$APP_CATALOG" ]]; then
             local helper_strings=()
             while IFS= read -r file; do helper_strings+=("$file"); done < <(

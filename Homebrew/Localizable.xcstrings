@@ -3,6 +3,7 @@
   "strings" : {
     "Administrator password" : {
       "comment" : "Askpass: secure password field label",
+      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -50,6 +51,7 @@
     },
     "Authenticate" : {
       "comment" : "Askpass: submit the administrator password",
+      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -227,6 +229,7 @@
     },
     "Cancel" : {
       "comment" : "Askpass: cancel administrator authentication",
+      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -610,6 +613,7 @@
     },
     "Enter your password to allow this." : {
       "comment" : "Askpass: explains that the password allows the change",
+      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -810,6 +814,7 @@
     },
     "Homebrew wants to make changes." : {
       "comment" : "Askpass: primary message, standard macOS authorization wording",
+      "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
