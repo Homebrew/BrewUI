@@ -4,6 +4,12 @@
     "Administrator password": {
       "comment": "Askpass: secure password field label",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Administratorpasswort"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -45,6 +51,12 @@
     "Authenticate": {
       "comment": "Askpass: submit the administrator password",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authentifizieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -86,6 +98,12 @@
     "Browse and search %lld+ packages": {
       "comment": "Window subtitle, Discover; %lld is the approximate catalog size",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über %lld Pakete entdecken"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -145,6 +163,12 @@
     "Browse or search your installed packages": {
       "comment": "Window subtitle, Installed",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installierte Pakete ansehen oder durchsuchen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -204,6 +228,12 @@
     "Cancel": {
       "comment": "Askpass: cancel administrator authentication",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -245,6 +275,12 @@
     "Check your Homebrew installation for problems": {
       "comment": "Window subtitle, Doctor",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Installation auf Probleme prüfen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -304,6 +340,12 @@
     "Clean Up…": {
       "comment": "Tools menu: preview and run brew cleanup",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufräumen …"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -333,6 +375,12 @@
     "Configuration": {
       "comment": "Sidebar: brew config and environment",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfiguration"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -398,6 +446,12 @@
     "Could not select the Brewfile": {
       "comment": "Title when the Brewfile picker cannot open the selected file",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brewfile konnte nicht ausgewählt werden"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -415,6 +469,12 @@
     "Discover": {
       "comment": "Sidebar: browse and search the catalog",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entdecken"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -480,6 +540,12 @@
     "Doctor": {
       "comment": "Sidebar: brew doctor diagnostics",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnose"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -545,6 +611,12 @@
     "Enter your password to allow this.": {
       "comment": "Askpass: explains that the password allows the change",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib dein Passwort ein, um dies zu erlauben."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -586,6 +658,12 @@
     "Homebrew Documentation": {
       "comment": "Help menu",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Dokumentation"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -645,6 +723,12 @@
     "Homebrew can run code from the selected file. Choose a Brewfile you trust.": {
       "comment": "Warning shown inside the Brewfile picker before installing",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew kann Code aus der ausgewählten Datei ausführen. Wähle ein Brewfile, dem du vertraust."
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -662,6 +746,12 @@
     "Homebrew environment & diagnostics": {
       "comment": "Window subtitle, Configuration",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Umgebung und Diagnosedaten"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -721,6 +811,12 @@
     "Homebrew wants to make changes.": {
       "comment": "Askpass: primary message, standard macOS authorization wording",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew möchte Änderungen vornehmen."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -762,6 +858,12 @@
     "Install": {
       "comment": "Confirmation button in the Brewfile picker",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installieren"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -779,6 +881,12 @@
     "Install from Brewfile…": {
       "comment": "File menu: choose a Brewfile to install from",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Brewfile installieren …"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
@@ -796,6 +904,12 @@
     "Installed": {
       "comment": "Sidebar: installed packages",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -861,6 +975,12 @@
     "OK": {
       "comment": "Self-upgrade outcome alert: dismiss",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -920,6 +1040,12 @@
     "Report an Issue…": {
       "comment": "Help menu: opens the GitHub issue form",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problem melden …"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -979,6 +1105,12 @@
     "Review and upgrade outdated packages": {
       "comment": "Window subtitle, Upgrades",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veraltete Pakete prüfen und aktualisieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1038,6 +1170,12 @@
     "Save Brewfile…": {
       "comment": "File menu: save the installed packages as a Brewfile",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brewfile speichern …"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1079,6 +1217,12 @@
     "Services": {
       "comment": "Sidebar: read-only Homebrew service inventory",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dienste"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1132,6 +1276,12 @@
     "The upgrade helper is missing from this build of the Homebrew app.": {
       "comment": "Shown when the bundled self-upgrade helper executable cannot be found",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In diesem Build der Homebrew-App fehlt das Hilfsprogramm für Updates."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1191,6 +1341,12 @@
     "Tools": {
       "comment": "Menu bar: occasional Homebrew maintenance commands",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkzeuge"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1220,6 +1376,12 @@
     "Upgrades": {
       "comment": "Sidebar: outdated packages",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updates"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1285,6 +1447,12 @@
     "View your Homebrew services": {
       "comment": "Window subtitle, read-only Services tab",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Dienste ansehen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1338,6 +1506,12 @@
     "Wait for the running Homebrew command to finish, then upgrade the Homebrew app.": {
       "comment": "Shown when the self-upgrade is attempted while another brew command is still running",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warte, bis der laufende Homebrew-Befehl abgeschlossen ist, und aktualisiere dann die Homebrew-App."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",

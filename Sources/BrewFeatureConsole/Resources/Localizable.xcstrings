@@ -4,6 +4,12 @@
     "Clear": {
       "comment": "Console toolbar: remove finished jobs",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leeren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -63,6 +69,12 @@
     "Clear completed jobs": {
       "comment": "Tooltip: console clear button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgeschlossene Vorgänge entfernen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -122,6 +134,12 @@
     "Cleared": {
       "comment": "Console toolbar: shown briefly after clearing",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geleert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -181,6 +199,12 @@
     "Copied": {
       "comment": "Console toolbar: shown briefly after copying",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -240,6 +264,12 @@
     "Copy": {
       "comment": "Console toolbar: copy output",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -299,6 +329,12 @@
     "Copy output to clipboard": {
       "comment": "Tooltip: console copy button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabe in die Zwischenablage kopieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -358,6 +394,12 @@
     "Dismiss": {
       "comment": "Tooltip: close a finished job tab",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schließen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -417,6 +459,12 @@
     "Expand Console Panel Automatically": {
       "comment": "View menu: open the console when a command starts",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konsole automatisch einblenden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -476,6 +524,12 @@
     "Hide Console": {
       "comment": "View menu: collapse the console panel (⌘`)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konsole ausblenden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -535,6 +589,12 @@
     "Hide console": {
       "comment": "Console status bar: collapse button\nConsole toolbar: collapse button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konsole ausblenden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -594,6 +654,12 @@
     "No activity": {
       "comment": "Console empty state title\nConsole toolbar title when nothing has run",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Aktivität"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -653,6 +719,12 @@
     "Ready": {
       "comment": "Console status bar when nothing has run",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereit"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -712,6 +784,12 @@
     "Run a brew command to see output here.": {
       "comment": "Console empty state body",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Führe einen brew-Befehl aus, um hier die Ausgabe zu sehen."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -771,6 +849,12 @@
     "Save": {
       "comment": "Console toolbar: save output to a file",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichern"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -830,6 +914,12 @@
     "Save output to file": {
       "comment": "Tooltip: console save button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabe in Datei speichern"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -889,6 +979,12 @@
     "Show Console": {
       "comment": "View menu: expand the console panel (⌘`)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konsole einblenden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -948,6 +1044,12 @@
     "Show console": {
       "comment": "Console status bar: expand button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konsole einblenden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1007,6 +1109,12 @@
     "done": {
       "comment": "Console status bar: operation finished",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fertig"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1066,6 +1174,12 @@
     "failed": {
       "comment": "Console status bar: operation failed",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fehlgeschlagen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1125,6 +1239,12 @@
     "refreshing": {
       "comment": "Console status bar: command finished, refreshing the installed package list",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lädt neu"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1172,6 +1292,12 @@
     "running": {
       "comment": "Console status bar: operation in progress",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "läuft"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1231,6 +1357,12 @@
     "— %@": {
       "comment": "Console status bar suffix while a command runs; %@ is the phase label",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1290,6 +1422,12 @@
     "— done": {
       "comment": "Console status bar suffix after a command succeeded",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· fertig"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1349,6 +1487,12 @@
     "— failed · exit %d": {
       "comment": "Console status bar suffix after a command failed; %d is the exit code",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· fehlgeschlagen · Exit-Code %d"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",

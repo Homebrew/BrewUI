@@ -4,6 +4,12 @@
     "%@ (linked)": {
       "comment": "Installed version label; %@ is the version, annotated when that keg is the linked one",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (verlinkt)"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -63,6 +69,12 @@
     "%@ installs (30d)": {
       "comment": "Discover row: 30-day install count; %@ is a formatted number",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installationen (30 Tage): %@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -122,6 +134,12 @@
     "%@ installs in 30 days": {
       "comment": "VoiceOver: install count over the last 30 days; %@ is the formatted count",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installationen in 30 Tagen: %@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -181,6 +199,12 @@
     "%lld packages match “%@”": {
       "comment": "Discover subhead, search result count",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Pakete entsprechen „%2$@“"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -246,6 +270,12 @@
     "1 package matches “%@”": {
       "comment": "Discover subhead, single search result",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Paket entspricht „%@“"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -305,6 +335,12 @@
     "30-day installs": {
       "comment": "Package detail row: Homebrew analytics install count",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installationen (30 Tage)"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -364,6 +400,12 @@
     "All": {
       "comment": "Scope picker: every package kind",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -423,6 +465,12 @@
     "As dependency": {
       "comment": "Install reason row: installed only because another package needed it",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als Abhängigkeit"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -482,6 +530,12 @@
     "Casks": {
       "comment": "Discover casks section header while searching\nScope picker: casks only",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casks"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -541,6 +595,12 @@
     "Choose a package from Discover to see details.": {
       "comment": "Package detail placeholder body when nothing is selected",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle unter „Entdecken“ ein Paket aus, um Details zu sehen."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -600,6 +660,12 @@
     "Could not load packages": {
       "comment": "Discover subtitle on error",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakete konnten nicht geladen werden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -659,6 +725,12 @@
     "Could not search packages": {
       "comment": "Discover subtitle on search error",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakete konnten nicht durchsucht werden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -718,6 +790,12 @@
     "Dependencies": {
       "comment": "Package detail section heading",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abhängigkeiten"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -777,6 +855,12 @@
     "Details": {
       "comment": "Package detail section heading",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -836,6 +920,12 @@
     "Discover packages": {
       "comment": "VoiceOver: the Discover results list",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakete entdecken"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -895,6 +985,12 @@
     "Formulae": {
       "comment": "Discover formulae section header while searching\nScope picker: formulae only",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formulae"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -954,6 +1050,12 @@
     "Homepage": {
       "comment": "Package detail row: homepage link",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homepage"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1013,6 +1115,12 @@
     "INSTALLED": {
       "comment": "Discover installed status badge label",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INSTALLIERT"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1072,6 +1180,12 @@
     "Install": {
       "comment": "Discover detail: install button\nPackage detail section heading\nVoiceOver: install button",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1131,6 +1245,12 @@
     "Install reason": {
       "comment": "Package detail row: on request or as a dependency",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installationsgrund"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1190,6 +1310,12 @@
     "Installed": {
       "comment": "Discover installed status badge accessibility label\nDiscover list row installed status\nDiscover package installed status\nPackage detail row: installed version(s)",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1249,6 +1375,12 @@
     "Installed on": {
       "comment": "Package detail row: install date",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiert am"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1308,6 +1440,12 @@
     "Installing": {
       "comment": "VoiceOver: package installing",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird installiert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1367,6 +1505,12 @@
     "Installs this package on your Mac": {
       "comment": "Command block summary above brew install",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiert dieses Paket auf deinem Mac"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1426,6 +1570,12 @@
     "Latest version": {
       "comment": "Package detail row",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neueste Version"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1485,6 +1635,12 @@
     "License": {
       "comment": "Package detail row",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lizenz"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1550,6 +1706,12 @@
     "Loading packages…": {
       "comment": "Discover subtitle while loading",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakete werden geladen …"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1609,6 +1771,12 @@
     "Most-installed packages in the last 30 days": {
       "comment": "Discover subhead on the trending landing",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meistinstallierte Pakete der letzten 30 Tage"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1668,6 +1836,12 @@
     "No casks match": {
       "comment": "Discover empty casks section",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine passenden Casks"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1727,6 +1901,12 @@
     "No dependencies.": {
       "comment": "Package detail: empty dependency list",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Abhängigkeiten."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1786,6 +1966,12 @@
     "No formulae match": {
       "comment": "Discover empty formulae section",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine passenden Formulae"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1845,6 +2031,12 @@
     "No matches": {
       "comment": "Discover list heading, zero search results",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Treffer"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1904,6 +2096,12 @@
     "No selection": {
       "comment": "Package detail placeholder title when nothing is selected",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Auswahl"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1963,6 +2161,12 @@
     "Nothing found for “%@”": {
       "comment": "Discover subhead, no search results",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nichts gefunden für „%@“"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2022,6 +2226,12 @@
     "Popular Casks": {
       "comment": "Discover trending casks section header",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beliebte Casks"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2081,6 +2291,12 @@
     "Popular Formulae": {
       "comment": "Discover trending formulae section header",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beliebte Formulae"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2140,6 +2356,12 @@
     "Poured from bottle — %@": {
       "comment": "Install date row; %@ is the formatted date",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (aus Bottle)"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2199,6 +2421,12 @@
     "Results": {
       "comment": "Discover list heading, search results",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnisse"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2258,6 +2486,12 @@
     "Scope": {
       "comment": "Discover tab: formula/cask scope picker label",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakettyp"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2317,6 +2551,12 @@
     "Search Homebrew’s Packages": {
       "comment": "Search field placeholder, Discover tab",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Pakete durchsuchen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2376,6 +2616,12 @@
     "Searching…": {
       "comment": "Discover subtitle while searching",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche läuft …"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2435,6 +2681,12 @@
     "Something went wrong loading Discover packages.": {
       "comment": "Discover tab generic load failure",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Laden der Pakete für „Entdecken“ ist ein Fehler aufgetreten."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2494,6 +2746,12 @@
     "Something went wrong searching the catalog.": {
       "comment": "Discover tab generic search failure",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Durchsuchen des Katalogs ist ein Fehler aufgetreten."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2559,6 +2817,12 @@
     "Something went wrong while installing this package.": {
       "comment": "Discover detail generic install error",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim Installieren dieses Pakets ist ein Fehler aufgetreten."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2618,6 +2882,12 @@
     "Source": {
       "comment": "Package detail row: source tap",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelle"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2677,6 +2947,12 @@
     "Trending": {
       "comment": "Discover list heading, trending landing",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Trend"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",

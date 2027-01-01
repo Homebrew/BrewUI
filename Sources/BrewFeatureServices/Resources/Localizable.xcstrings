@@ -4,6 +4,12 @@
     "%@: %@": {
       "comment": "Services: action failure; %1$@ is the service name, %2$@ is the error detail",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -63,6 +69,12 @@
     "%lld running services": {
       "comment": "Services subtitle: running service count, never one",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld laufende Dienste"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -140,6 +152,12 @@
     "1 running service": {
       "comment": "Services subtitle: one running service",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 laufender Dienst"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -193,6 +211,12 @@
     "All": {
       "comment": "Services filter: every service",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -246,6 +270,12 @@
     "Check the error log for details.": {
       "comment": "Service details: error status guidance",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details findest du im Fehlerprotokoll."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -299,6 +329,12 @@
     "Choose All to see every service.": {
       "comment": "Services: filter-empty state hint; All is the status filter option",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle „Alle“, um alle Dienste zu sehen."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -340,6 +376,12 @@
     "Choose a service from the list to see details.": {
       "comment": "Service detail placeholder body when nothing is selected",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle einen Dienst aus der Liste, um Details zu sehen."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -381,6 +423,12 @@
     "Configuration file": {
       "comment": "Service details: launchd service file path",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfigurationsdatei"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -434,6 +482,12 @@
     "Copied": {
       "comment": "Service files: confirms the path was copied",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -487,6 +541,12 @@
     "Copy": {
       "comment": "Service files: copy a file path",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopieren"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -540,6 +600,12 @@
     "Copy path: %@": {
       "comment": "Service files: copy button; %@ is the configuration or log path label",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pfad kopieren: %@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -593,6 +659,12 @@
     "Couldn't read Homebrew services.": {
       "comment": "Services: fallback message when reading the service inventory fails",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Dienste konnten nicht gelesen werden."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -646,6 +718,12 @@
     "Details": {
       "comment": "Service details: section containing ownership and login registration",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -699,6 +777,12 @@
     "Error log": {
       "comment": "Service details: standard error log path",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlerprotokoll"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -752,6 +836,12 @@
     "Exit code": {
       "comment": "Service details: last process exit code reported by Homebrew",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit-Code"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -805,6 +895,12 @@
     "Files": {
       "comment": "Service details: section containing configuration and log paths",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateien"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -858,6 +954,12 @@
     "Homebrew hasn't reported enough information to manage this service.": {
       "comment": "Services: actions are unavailable when registration or load state is unknown",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew hat nicht genügend Informationen gemeldet, um diesen Dienst zu verwalten."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -911,6 +1013,12 @@
     "No": {
       "comment": "Service details: reported boolean is false",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nein"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -964,6 +1072,12 @@
     "No error log path reported.": {
       "comment": "Service details: Homebrew returned an error without an error log path",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Pfad zum Fehlerprotokoll gemeldet."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1017,6 +1131,12 @@
     "No matching services": {
       "comment": "Services: filter-empty state title",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine passenden Dienste"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1058,6 +1178,12 @@
     "No selection": {
       "comment": "Service detail placeholder title when nothing is selected",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Auswahl"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1099,6 +1225,12 @@
     "No services": {
       "comment": "Services: empty inventory title",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Dienste"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1152,6 +1284,12 @@
     "Only services owned by the current user can be managed here.": {
       "comment": "Services: other-user and system services remain read-only",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier können nur Dienste des aktuellen Benutzerkontos verwaltet werden."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1205,6 +1343,12 @@
     "Process ID (PID)": {
       "comment": "Service details: process identifier reported by Homebrew",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prozess-ID (PID)"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1258,6 +1402,12 @@
     "Refresh": {
       "comment": "Services: read the current service inventory",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu laden"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1311,6 +1461,12 @@
     "Restart": {
       "comment": "Service action: restart the selected service",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu starten"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1364,6 +1520,12 @@
     "Restarts this service": {
       "comment": "Service restart command summary",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startet diesen Dienst neu"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1417,6 +1579,12 @@
     "Running": {
       "comment": "Services filter: running processes",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laufend"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1470,6 +1638,12 @@
     "Schedulable": {
       "comment": "Service details: whether the service defines a cron schedule or fixed interval",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitgesteuert"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1523,6 +1697,12 @@
     "Services": {
       "comment": "Services list heading\nVoiceOver: the services list",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dienste"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1576,6 +1756,12 @@
     "Services from installed formulae will appear here.": {
       "comment": "Services: empty inventory explanation",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier erscheinen Dienste aus installierten Formulae."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1629,6 +1815,12 @@
     "Shows services for the current user": {
       "comment": "Services command: reads the current user inventory",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeigt Dienste des aktuellen Benutzerkontos"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1682,6 +1874,12 @@
     "Standard log": {
       "comment": "Service details: standard output log path",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardprotokoll"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1735,6 +1933,12 @@
     "Start": {
       "comment": "Service action: start the selected service",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1788,6 +1992,12 @@
     "Starts at login": {
       "comment": "Service details: whether Homebrew registered this service for login",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startet bei der Anmeldung"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1841,6 +2051,12 @@
     "Starts this service": {
       "comment": "Service start command summary",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startet diesen Dienst"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1894,6 +2110,12 @@
     "Status": {
       "comment": "Services: status filter label",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -1947,6 +2169,12 @@
     "Stop": {
       "comment": "Service action: stop the selected service",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stoppen"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2000,6 +2228,12 @@
     "Stopped": {
       "comment": "Services filter: services without a running process",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestoppt"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2053,6 +2287,12 @@
     "Stops this service": {
       "comment": "Service stop command summary",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stoppt diesen Dienst"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2106,6 +2346,12 @@
     "Unknown": {
       "comment": "Service details: Homebrew did not report this value",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannt"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2159,6 +2405,12 @@
     "User": {
       "comment": "Service details: service owner reported by Homebrew",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benutzer"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
@@ -2212,6 +2464,12 @@
     "Yes": {
       "comment": "Service details: reported boolean is true",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
