@@ -137,7 +137,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ausgabe kopieren"
+            "value": "Kopieren"
           }
         },
         "fr": {
@@ -917,7 +917,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Erneut ausführen"
+            "value": "Neu prüfen"
           }
         },
         "fr": {

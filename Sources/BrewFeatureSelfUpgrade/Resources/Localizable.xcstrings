@@ -7,7 +7,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eine neue Version der Homebrew-App ist verfügbar"
+            "value": "Neue Version verfügbar"
           }
         },
         "fr": {
@@ -592,7 +592,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auf %@ aktualisieren"
+            "value": "Update auf %@"
           }
         },
         "fr": {

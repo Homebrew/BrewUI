@@ -1048,7 +1048,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Homebrew hat eine Ausgabe geliefert, die die App nicht lesen konnte."
+            "value": "Die App konnte die Ausgabe von Homebrew nicht lesen."
           }
         },
         "fr": {

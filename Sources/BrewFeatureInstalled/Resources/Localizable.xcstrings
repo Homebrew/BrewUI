@@ -499,7 +499,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld oben aufgeführte Pakete hängen von %2$@ ab. Deinstalliere sie zuerst."
+            "value": "%1$lld oben aufgeführte Pakete hängen von %2$@ ab. Deinstalliere diese zuerst."
           }
         },
         "fr": {
@@ -896,7 +896,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 oben aufgeführtes Paket hängt von %@ ab. Deinstalliere es zuerst."
+            "value": "Das oben aufgeführte Paket hängt von %@ ab. Deinstalliere dieses zuerst."
           }
         },
         "fr": {
@@ -5572,7 +5572,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualisiert die %lld Pakete, die deiner Suche entsprechen"
+            "value": "Aktualisiert %lld passende Pakete"
           }
         },
         "fr": {
@@ -5661,7 +5661,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualisiert das 1 Paket, das deiner Suche entspricht"
+            "value": "Aktualisiert 1 passendes Paket"
           }
         },
         "fr": {
