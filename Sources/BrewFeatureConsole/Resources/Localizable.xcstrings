@@ -1107,7 +1107,7 @@
       }
     },
     "done": {
-      "comment": "Console status bar: operation finished",
+      "comment": "Console status bar and VoiceOver tab state: operation finished",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -1172,7 +1172,7 @@
       }
     },
     "failed": {
-      "comment": "Console status bar: operation failed",
+      "comment": "Console status bar and VoiceOver tab state: operation failed",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -1237,7 +1237,7 @@
       }
     },
     "refreshing": {
-      "comment": "Console status bar: command finished, refreshing the installed package list",
+      "comment": "Console status bar and VoiceOver tab state: command finished, refreshing the installed package list",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -1290,7 +1290,7 @@
       }
     },
     "running": {
-      "comment": "Console status bar: operation in progress",
+      "comment": "Console status bar and VoiceOver tab state: operation in progress",
       "localizations": {
         "de": {
           "stringUnit": {

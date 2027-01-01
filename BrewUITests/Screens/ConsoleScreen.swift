@@ -109,4 +109,40 @@ struct ConsoleScreen: Screen {
         status.assertContains("failed · exit \(exitCode)", timeout: timeout, file: file, line: line)
         return self
     }
+
+    @discardableResult
+    func selectTab(_ command: String, file: StaticString = #filePath, line: UInt = #line) -> Self {
+        expand(file: file, line: line)
+        tab(command).tap(file: file, line: line)
+        return self
+    }
+
+    /// The label is what VoiceOver reads for the tab.
+    @discardableResult
+    func assertTab(
+        _ command: String,
+        announces state: String,
+        file: StaticString = #filePath,
+        line: UInt = #line,
+    ) -> Self {
+        expand(file: file, line: line)
+        tab(command).assertLabel("\(command), \(state)", file: file, line: line)
+        return self
+    }
+
+    @discardableResult
+    func assertTab(
+        _ command: String,
+        isSelected: Bool,
+        file: StaticString = #filePath,
+        line: UInt = #line,
+    ) -> Self {
+        expand(file: file, line: line)
+        tab(command).assertSelected(isSelected, file: file, line: line)
+        return self
+    }
+
+    private func tab(_ command: String) -> BrewUIButton {
+        BrewUIButton(app, .consoleTab(command: command))
+    }
 }

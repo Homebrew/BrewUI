@@ -80,6 +80,8 @@ public enum AXID: Hashable, Sendable {
     case consoleStatus
     case consoleToggle
     case consoleOutput
+    /// Carries the command the tab shows. Running a command again opens a second tab with the same identifier.
+    case consoleTab(command: String)
 
     /// Shared failure chrome. Every loadable surface renders the same view, so scope a query to a
     /// screen root to say which one failed.
@@ -151,6 +153,7 @@ public enum AXID: Hashable, Sendable {
         case .consoleStatus: "console.status"
         case .consoleToggle: "console.toggle"
         case .consoleOutput: "console.output"
+        case let .consoleTab(command): "console.tab.\(command)"
         case .errorState: "error.state"
         case .errorRetryButton: "error.retry"
         }

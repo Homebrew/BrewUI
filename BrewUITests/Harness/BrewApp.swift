@@ -26,6 +26,8 @@ enum BrewApp {
         app.launchArguments += [BrewUITestingEnvironmentKey.launchArgument, "YES"]
         // English whatever the host's language, so menu commands can be found by title (`BrewUIMenuItem`).
         app.launchArguments += ["-AppleLanguages", "(en)"]
+        // A killed app can leave window state behind, and a window rebuilt from it does not save its frame.
+        app.launchArguments += ["-ApplePersistenceIgnoreState", "YES"]
         app.launchEnvironment[BrewUITestingEnvironmentKey.scenario] = scenario.rawValue
         app.launchEnvironment[BrewUITestingEnvironmentKey.payload] = encoded
         app.launchEnvironment.merge(environment) { _, extra in extra }

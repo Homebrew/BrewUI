@@ -83,4 +83,42 @@ final class BrewUIButton: BrewUIElement {
         XCTAssertFalse(element.isEnabled, "Expected \(id.rawValue) to be disabled", file: file, line: line)
         return self
     }
+
+    @discardableResult
+    func assertLabel(
+        _ expected: String,
+        timeout: TimeInterval = BrewUITestTimeout.default,
+        file: StaticString = #filePath,
+        line: UInt = #line,
+    ) -> Self {
+        let matches = NSPredicate(format: "label == %@", expected)
+        let expectation = XCTNSPredicateExpectation(predicate: matches, object: element)
+        XCTAssertEqual(
+            XCTWaiter().wait(for: [expectation], timeout: timeout),
+            .completed,
+            "Expected \(id.rawValue) to have the label “\(expected)” within \(timeout)s",
+            file: file,
+            line: line,
+        )
+        return self
+    }
+
+    @discardableResult
+    func assertSelected(
+        _ selected: Bool,
+        timeout: TimeInterval = BrewUITestTimeout.default,
+        file: StaticString = #filePath,
+        line: UInt = #line,
+    ) -> Self {
+        let state = NSPredicate(format: "exists == true AND isSelected == %@", NSNumber(value: selected))
+        let expectation = XCTNSPredicateExpectation(predicate: state, object: element)
+        XCTAssertEqual(
+            XCTWaiter().wait(for: [expectation], timeout: timeout),
+            .completed,
+            "Expected \(id.rawValue) to be \(selected ? "selected" : "unselected") within \(timeout)s",
+            file: file,
+            line: line,
+        )
+        return self
+    }
 }

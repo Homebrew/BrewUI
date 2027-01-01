@@ -123,6 +123,9 @@ private struct JobPill: View {
             }
             .buttonStyle(.plain)
             .help(job.command)
+            .accessibilityLabel(job.accessibilityLabel)
+            .accessibilityAddTraits(isSelected ? [.isSelected] : [])
+            .axid(.consoleTab(command: job.command))
 
             if isHovered {
                 Button(action: onDismiss) {

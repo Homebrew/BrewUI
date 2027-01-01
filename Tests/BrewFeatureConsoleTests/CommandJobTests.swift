@@ -67,6 +67,24 @@ struct CommandJobTests {
         #expect(job.command == "brew link openssl@3")
     }
 
+    @Test(arguments: [
+        (BrewOperationPhase.running(.installFormula), "brew install gh, running"),
+        (.reconciling(.installFormula), "brew install gh, refreshing"),
+        (.idle, "brew install gh, done"),
+        (.failed(reason: .brewExecutableNotFound), "brew install gh, failed"),
+    ])
+    func `accessibility label states how the command is going`(phase: BrewOperationPhase, expected: String) {
+        let job = CommandJob.materialize(
+            id: BrewOperationID(kind: .formula, name: "gh"),
+            kind: .installFormula,
+            phase: .running(.installFormula),
+        )
+
+        job.updatePhase(phase)
+
+        #expect(job.accessibilityLabel == expected)
+    }
+
     @Test func `materialize for bulk upgrade id renders the shared display command`() {
         let job = CommandJob.materialize(
             id: .bulkUpgrade(.all),
