@@ -1765,7 +1765,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "ABGEKÜNDIGT"
+            "value": "DEPRECATED"
           }
         },
         "fr": {
@@ -1960,7 +1960,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abgekündigt"
+            "value": "Deprecated"
           }
         },
         "fr": {
@@ -3071,7 +3071,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keine installierten Pakete zu prüfen."
+            "value": "Keine installierten Pakete vorhanden."
           }
         },
         "fr": {
