@@ -27,7 +27,7 @@ jobs:
     name: Live end-to-end canaries
     # GitHub's macOS runners ship with Homebrew installed and have egress to
     # formulae.brew.sh and ghcr.io, which is what this suite requires.
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 45
     steps:
       - name: Checkout
@@ -35,6 +35,9 @@ jobs:
         with:
           # The job uploads artifacts on failure; a persisted token in .git/config could ride along.
           persist-credentials: false
+
+      - name: Select Xcode
+        uses: ./.github/actions/select-xcode # zizmor: ignore[self-repository] actionlint does not accept $/ yet.
 
       - name: Run live end-to-end canaries (Brew-E2E test plan)
         id: e2e

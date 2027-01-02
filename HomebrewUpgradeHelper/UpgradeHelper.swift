@@ -3,6 +3,8 @@
 //  HomebrewUpgradeHelper
 //
 
+// NSWorkspace relaunches the upgraded app as a new instance.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewSelfUpgradeContract
 import BrewSelfUpgradeHelperCore

@@ -475,3 +475,8 @@ let package = Package(
         ),
     ],
 )
+
+// A deprecated API fails the build, as the app targets' SWIFT_TREAT_WARNINGS_AS_ERRORS does for them.
+for target in package.targets {
+    target.swiftSettings = (target.swiftSettings ?? []) + [.treatWarning("DeprecatedDeclaration", as: .error)]
+}

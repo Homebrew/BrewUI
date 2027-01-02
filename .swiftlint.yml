@@ -90,3 +90,18 @@ custom_rules:
     excluded: '(^|/)(Tests|BrewTests|BrewUITests)/|/BrewFonts\.swift$'
     message: "Use .brewFont(_:) or .brewScaledFont(size:) so text follows View menu text zoom. For a size that must stay fixed, justify it with a comment, then add // swiftlint:disable:next raw_font"
     severity: error
+
+  appkit_import:
+    name: "AppKit Import"
+    regex: '^\s*(@\w+\s+)*import\s+(\w+\s+)?(AppKit|Cocoa)\b'
+    match_kinds: [keyword, identifier, attribute.builtin, attribute.id]
+    excluded: '(^|/)(Tests|BrewTests|BrewUITests)/'
+    message: "Prefer SwiftUI. Where a view needs AppKit, say which API and why in a comment, then add // swiftlint:disable:next appkit_import. ViewModels and non-UI packages may not import it at all (BrewUILint appkit_layer)."
+    severity: error
+
+  non_english_comment:
+    name: "Non-English Comment"
+    regex: '[\p{Han}\p{Hiragana}\p{Katakana}\p{Hangul}\p{Cyrillic}\p{Arabic}\p{Hebrew}\p{Thai}\p{Devanagari}]+'
+    match_kinds: [comment, doccomment]
+    message: "Write comments in English, the project's working language. Translations belong in the .xcstrings catalogs."
+    severity: error

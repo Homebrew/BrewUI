@@ -1,591 +1,591 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Build settings": {
-      "comment": "Configuration card title: HOMEBREW_* build options",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Build-Einstellungen"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Build settings" : {
+      "comment" : "Configuration card title: HOMEBREW_* build options",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Build-Einstellungen"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Réglages de compilation"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajustes de compilación"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ajustes de compilación"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Réglages de compilation"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "构建设置"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビルド設定"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "建置設定"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빌드 설정"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bygginställningar"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Параметры сборки"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "빌드 설정"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bygginställningar"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ビルド設定"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Налаштування збірки "
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Налаштування збірки "
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "构建设置"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Параметры сборки"
-          }
-        }
-      }
-    },
-    "Copy report": {
-      "comment": "Configuration header: copy the diagnostic report",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bericht kopieren"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Copier le rapport"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Copiar reporte"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "复制报告"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "拷貝報告"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kopiera rapport"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "보고서 복사"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "レポートをコピー"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопіювати звіт"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скопировать отчёт"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "建置設定"
           }
         }
       }
     },
-    "Couldn't locate the brew executable. Install Homebrew, then refresh.": {
-      "comment": "Configuration tab, brew-not-found message",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die ausführbare Datei brew wurde nicht gefunden. Installiere Homebrew und lade dann neu."
+    "Copy report" : {
+      "comment" : "Configuration header: copy the diagnostic report",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bericht kopieren"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Impossible de trouver l’exécutable brew. Installez Homebrew, puis actualisez la configuration."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar reporte"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No se pudo localizar el ejecutable de brew. Instala Homebrew y luego refresca."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Copier le rapport"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "找不到 brew 可执行文件。请安装 Homebrew 后刷新。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レポートをコピー"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "找不到 brew 執行檔。請安裝 Homebrew，然後重新整理。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보고서 복사"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Det gick inte att hitta det körbara programmet brew. Installera Homebrew och uppdatera sedan."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать отчёт"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "brew 실행 파일을 찾을 수 없습니다. Homebrew를 설치한 후 새로 고치세요."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiera rapport"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "brew 実行ファイルが見つかりません。Homebrew をインストールしてから再読み込みしてください。"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопіювати звіт"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не вдалося знайти виконуваний файл brew. Встановіть Homebrew і оновіть."
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制报告"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось найти исполняемый файл brew. Установите Homebrew и обновите данные."
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷貝報告"
           }
         }
       }
     },
-    "Couldn't read the Homebrew configuration.": {
-      "comment": "Configuration tab, generic load failure",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Homebrew-Konfiguration konnte nicht gelesen werden."
+    "Couldn't locate the brew executable. Install Homebrew, then refresh." : {
+      "comment" : "Configuration tab, brew-not-found message",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die ausführbare Datei brew wurde nicht gefunden. Installiere Homebrew und lade dann neu."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Impossible de lire la configuration de Homebrew."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo localizar el ejecutable de brew. Instala Homebrew y luego refresca."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No se pudo leer la configuración de Homebrew."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Impossible de trouver l’exécutable brew. Installez Homebrew, puis actualisez la configuration."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "无法读取 Homebrew 配置。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "brew 実行ファイルが見つかりません。Homebrew をインストールしてから再読み込みしてください。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無法讀取 Homebrew 配置。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "brew 실행 파일을 찾을 수 없습니다. Homebrew를 설치한 후 새로 고치세요."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Det gick inte att läsa konfigurationen för Homebrew."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось найти исполняемый файл brew. Установите Homebrew и обновите данные."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 구성을 읽을 수 없습니다."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Det gick inte att hitta det körbara programmet brew. Installera Homebrew och uppdatera sedan."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew の設定を読み込めませんでした。"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося знайти виконуваний файл brew. Встановіть Homebrew і оновіть."
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не вдалося прочитати конфігурацію Homebrew"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "找不到 brew 可执行文件。请安装 Homebrew 后刷新。"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось прочитать конфигурацию Homebrew."
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "找不到 brew 執行檔。請安裝 Homebrew，然後重新整理。"
           }
         }
       }
     },
-    "Homebrew": {
-      "comment": "Configuration card title: brew version, prefix, taps",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+    "Couldn't read the Homebrew configuration." : {
+      "comment" : "Configuration tab, generic load failure",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Homebrew-Konfiguration konnte nicht gelesen werden."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Homebrew"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo leer la configuración de Homebrew."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Impossible de lire la configuration de Homebrew."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew の設定を読み込めませんでした。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 구성을 읽을 수 없습니다."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось прочитать конфигурацию Homebrew."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Det gick inte att läsa konfigurationen för Homebrew."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося прочитати конфігурацію Homebrew"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法读取 Homebrew 配置。"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法讀取 Homebrew 配置。"
           }
         }
       }
     },
-    "Homebrew not found": {
-      "comment": "Configuration tab, brew-not-found title",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew nicht gefunden"
+    "Homebrew" : {
+      "comment" : "Configuration card title: brew version, prefix, taps",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Homebrew introuvable"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew no encontrado"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Homebrew"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未找到 Homebrew"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "找不到 Homebrew"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew hittades inte"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew를 찾을 수 없음"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew が見つかりません"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew не знайдено"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew не найден"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew"
           }
         }
       }
     },
-    "Homebrew settings are read from brew.env files. Shell profiles and exported variables are ignored. Put user settings in ~/.homebrew/brew.env, then relaunch the Homebrew app.": {
-      "comment": "Configuration tab: where Homebrew reads its settings from",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Homebrew-Einstellungen werden aus brew.env-Dateien gelesen. Shell-Profile und exportierte Variablen werden ignoriert. Trage Benutzereinstellungen in ~/.homebrew/brew.env ein und starte die Homebrew-App dann neu."
+    "Homebrew not found" : {
+      "comment" : "Configuration tab, brew-not-found title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew nicht gefunden"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Homebrew lit ses réglages dans les fichiers brew.env. Les profils de shell et les variables exportées sont ignorés. Ajoutez vos réglages à ~/.homebrew/brew.env, puis relancez l’app Homebrew."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew no encontrado"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Los ajustes de Homebrew se leen de los archivos brew.env. Se ignoran los perfiles de shell y las variables exportadas. Pon tus ajustes de usuario en ~/.homebrew/brew.env y vuelve a abrir la app Homebrew."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Homebrew introuvable"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Homebrew 设置从 brew.env 文件读取，不读取 Shell 配置文件或导出的环境变量。请将用户设置写入 ~/.homebrew/brew.env，然后重新打开 Homebrew App。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew が見つかりません"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Homebrew 設定從 brew.env 檔案讀取，不讀取 Shell 設定檔或匯出的環境變數。請將使用者設定寫入 ~/.homebrew/brew.env，然後重新開啟 Homebrew App。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew를 찾을 수 없음"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Inställningar för Homebrew läses från filerna brew.env. Skalprofiler och exporterade variabler ignoreras. Lägg användarinställningar i ~/.homebrew/brew.env och starta sedan om appen Homebrew."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew не найден"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Homebrew 설정은 brew.env 파일에서 읽습니다. 셸 프로파일과 내보낸 변수는 무시됩니다. 사용자 설정을 ~/.homebrew/brew.env에 넣은 다음 Homebrew 앱을 다시 실행하세요."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew hittades inte"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Homebrew の設定は brew.env ファイルから読み込まれます。シェルのプロファイルやエクスポートされた変数は無視されます。ユーザ設定を ~/.homebrew/brew.env に記述してから Homebrew アプリを再起動してください。"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew не знайдено"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Налаштування Homebrew зчитуються з файлів brew.env. Профілі оболонки та експортовані змінні ігноруються. Додайте користувацькі параметри у ~/.homebrew/brew.env та перезапустіть застосунок Homebrew."
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到 Homebrew"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "needs_review",
-            "value": "Homebrew читает настройки из файлов brew.env и игнорирует профили оболочки и экспортированные переменные. Укажите пользовательские настройки в ~/.homebrew/brew.env и перезапустите приложение Homebrew."
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "找不到 Homebrew"
           }
         }
       }
     },
-    "Refresh": {
-      "comment": "Configuration header: re-run brew config",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neu laden"
+    "Homebrew settings are read from brew.env files. Shell profiles and exported variables are ignored. Put user settings in ~/.homebrew/brew.env, then relaunch the Homebrew app." : {
+      "comment" : "Configuration tab: where Homebrew reads its settings from",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Homebrew-Einstellungen werden aus brew.env-Dateien gelesen. Shell-Profile und exportierte Variablen werden ignoriert. Trage Benutzereinstellungen in ~/.homebrew/brew.env ein und starte die Homebrew-App dann neu."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Actualiser"
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Los ajustes de Homebrew se leen de los archivos brew.env. Se ignoran los perfiles de shell y las variables exportadas. Pon tus ajustes de usuario en ~/.homebrew/brew.env y vuelve a abrir la app Homebrew."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Refrescar"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Homebrew lit ses réglages dans les fichiers brew.env. Les profils de shell et les variables exportées sont ignorés. Ajoutez vos réglages à ~/.homebrew/brew.env, puis relancez l’app Homebrew."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "刷新"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Homebrew の設定は brew.env ファイルから読み込まれます。シェルのプロファイルやエクスポートされた変数は無視されます。ユーザ設定を ~/.homebrew/brew.env に記述してから Homebrew アプリを再起動してください。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重新整理"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Homebrew 설정은 brew.env 파일에서 읽습니다. 셸 프로파일과 내보낸 변수는 무시됩니다. 사용자 설정을 ~/.homebrew/brew.env에 넣은 다음 Homebrew 앱을 다시 실행하세요."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uppdatera"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Homebrew читает настройки из файлов brew.env и игнорирует профили оболочки и экспортированные переменные. Укажите пользовательские настройки в ~/.homebrew/brew.env и перезапустите приложение Homebrew."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "새로 고침"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inställningar för Homebrew läses från filerna brew.env. Skalprofiler och exporterade variabler ignoreras. Lägg användarinställningar i ~/.homebrew/brew.env och starta sedan om appen Homebrew."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再読み込み"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Налаштування Homebrew зчитуються з файлів brew.env. Профілі оболонки та експортовані змінні ігноруються. Додайте користувацькі параметри у ~/.homebrew/brew.env та перезапустіть застосунок Homebrew."
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Оновити"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Homebrew 设置从 brew.env 文件读取，不读取 Shell 配置文件或导出的环境变量。请将用户设置写入 ~/.homebrew/brew.env，然后重新打开 Homebrew App。"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Обновить данные"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Homebrew 設定從 brew.env 檔案讀取，不讀取 Shell 設定檔或匯出的環境變數。請將使用者設定寫入 ~/.homebrew/brew.env，然後重新開啟 Homebrew App。"
           }
         }
       }
     },
-    "System": {
-      "comment": "Configuration card title: macOS, CPU, Xcode",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "System"
+    "Refresh" : {
+      "comment" : "Configuration header: re-run brew config",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu laden"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Système"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refrescar"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sistema"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Actualiser"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "系统"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再読み込み"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "系統"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새로 고침"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "System"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить данные"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "시스템"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppdatera"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "システム"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оновити"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Система"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刷新"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Система"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新整理"
+          }
+        }
+      }
+    },
+    "System" : {
+      "comment" : "Configuration card title: macOS, CPU, Xcode",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistema"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Système"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Система"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Система"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系统"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系統"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.3"
 }

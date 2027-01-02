@@ -1,3 +1,5 @@
+// NSAlert and NSSecureTextField: the askpass helper is a bare executable with no SwiftUI scene.
+// swiftlint:disable:next appkit_import
 import AppKit
 import Foundation
 

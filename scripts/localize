@@ -3,12 +3,14 @@
 # localize — keep the String Catalogs in step with the code using Xcode's own tools.
 #
 #   scripts/localize sync [--check] [--skip-build] [--derived-data DIR]
+#   scripts/localize format
 #   scripts/localize verify
 #   scripts/localize status [--markdown]
 #
 # `sync` builds the app so the compiler emits .stringsdata, then runs `xcstringstool sync` on
 # each catalog exactly as the Xcode IDE does after a build. `--check` reports drift instead of
-# writing. `--skip-build` reuses a build already in DIR (default: DerivedData).
+# writing. `--skip-build` reuses a build already in DIR (default: DerivedData). `format` rewrites
+# the catalogs in the form Xcode writes them, without a build, after editing them by hand.
 
 set -euo pipefail
 
@@ -40,6 +42,12 @@ is_ui_layer() {
     esac
 }
 
+# Xcode 27.3 names package target intermediates `<target>-t.build`; earlier versions `<target>.build`.
+find_stringsdata() {
+    find "$1/Build/Intermediates.noindex" \( -path "*/$2.build/Objects-normal/*" -o -path "*/$2-t.build/Objects-normal/*" \) \
+        -name '*.stringsdata' 2>/dev/null | sort
+}
+
 build() {
     echo "==> Building Brew so the compiler emits string data (DerivedData: $1)"
     xcodebuild build -quiet \
@@ -65,14 +73,16 @@ sync() {
         local target stringsdata=() output="$catalog"
         target="$(target_for "$catalog")"
         while IFS= read -r file; do stringsdata+=("$file"); done < <(
-            find "$derived_data/Build/Intermediates.noindex" -path "*/${target}.build/Objects-normal/*" -name '*.stringsdata' 2>/dev/null | sort
+            find_stringsdata "$derived_data" "$target"
         )
         # The askpass helper has no catalog of its own. It reads the app bundle at runtime, so its
-        # prompt copy is extracted into the app catalog with the rest of the shell strings.
+        # prompt copy is extracted into the app catalog with the rest of the shell strings. Those keys
+        # are marked manual in the catalog: Xcode's own sync of the app catalog leaves the helper out
+        # and would otherwise mark them stale.
         if [[ "$catalog" == "$APP_CATALOG" ]]; then
             local helper_strings=()
             while IFS= read -r file; do helper_strings+=("$file"); done < <(
-                find "$derived_data/Build/Intermediates.noindex" -path "*/HomebrewAskpassHelper.build/Objects-normal/*" -name '*.stringsdata' 2>/dev/null | sort
+                find_stringsdata "$derived_data" HomebrewAskpassHelper
             )
             if [[ ${#helper_strings[@]} -eq 0 ]]; then
                 echo "error: no .stringsdata for HomebrewAskpassHelper under $derived_data — prompt copy is extracted into $APP_CATALOG" >&2
@@ -91,6 +101,8 @@ sync() {
         fi
         # Notices about keys reused with different comments are informational.
         xcrun xcstringstool sync "$output" --stringsdata "${stringsdata[@]}" 2>&1 | { grep -v "^notice:" || true; }
+        # xcstringstool leaves a catalog it has nothing to add to untouched, in whatever form it was in.
+        format_catalogs "$output"
         if [[ $check -eq 1 ]] && ! diff -u "$catalog" "$output" --label "$catalog" --label "$catalog (synced)"; then
             failed=1
         fi
@@ -102,6 +114,10 @@ sync() {
         exit 1
     fi
     [[ $check -eq 1 ]] && echo "String catalogs are in sync." || echo "String catalogs updated."
+}
+
+format_catalogs() {
+    xcrun swift scripts/localize-format.swift "$@"
 }
 
 # An empty translation compiles to an empty string and renders blank, not as English; plurals
@@ -150,7 +166,44 @@ verify() {
         done < <(find "$out" \( -name '*.strings' -o -name '*.stringsdict' \))
     done
 
+    verify_glossary || failed=1
+    xcrun swift scripts/localize-format.swift --check "${CATALOGS[@]}" || failed=1
+
     [[ $failed -eq 0 ]] && echo "String catalogs verified." || exit 1
+}
+
+# Commands, flags, variables, paths, names and Homebrew's own nouns must read the same in every
+# language, because people type them into Terminal and search for them. The terms live in
+# scripts/localize-glossary.txt.
+verify_glossary() {
+    local keep nouns errors failed=0
+    keep="$(sed -n 's/^keep //p' scripts/localize-glossary.txt | jq -R . | jq -s .)"
+    nouns="$(sed -n 's/^noun //p' scripts/localize-glossary.txt | jq -R . | jq -s .)"
+    for catalog in "${CATALOGS[@]}"; do
+        errors="$(jq -r --arg catalog "$catalog" --argjson keep "$keep" --argjson nouns "$nouns" '
+            .sourceLanguage as $src
+            | .strings | to_entries[]
+            | .key as $key
+            | ([$keep[] as $re | $key | match($re; "g").string] | unique) as $terms
+            | [$nouns[] | select(. as $noun | $key | test("\\b\($noun)(e|s)?\\b"; "i"))] as $keyNouns
+            | select(($terms + $keyNouns) | length > 0)
+            | (.value.localizations // {}) | to_entries[] | select(.key != $src)
+            | .key as $lang
+            # A plural variation is a whole string, but a substitution is part of its main value, so
+            # those are checked joined together.
+            | [.value | .. | objects | select(has("stringUnit")) | .stringUnit.value | strings] as $values
+            | (if .value | has("substitutions") then [$values | join(" ")] else $values end)[] as $value
+            | ($terms[] | select(. as $term | $value | contains($term) | not)
+                | "error: \($catalog) — the \($lang) translation of \($key | tojson) drops \(tojson); keep it exactly as in English (see the glossary in TRANSLATING.md)"),
+              ($keyNouns[] | select(. as $noun | $value | ascii_downcase | contains($noun | ascii_downcase) | not)
+                | "error: \($catalog) — the \($lang) translation of \($key | tojson) translates the Homebrew term \(tojson); keep it in English (see the glossary in TRANSLATING.md)")
+        ' "$catalog" | sort -u)"
+        if [[ -n "$errors" ]]; then
+            echo "$errors" >&2
+            failed=1
+        fi
+    done
+    return $failed
 }
 
 # A key counts as translated when it has a non-empty value, or any plural form.
@@ -195,7 +248,8 @@ status() {
 
 case "${1:-}" in
     sync) shift; sync "$@" ;;
+    format) format_catalogs "${CATALOGS[@]}" ;;
     verify) verify ;;
     status) shift; status "$@" ;;
-    *) sed -n '3,11p' "$0" | sed 's/^# \{0,1\}//'; exit 64 ;;
+    *) sed -n '3,13p' "$0" | sed 's/^# \{0,1\}//'; exit 64 ;;
 esac

@@ -3,7 +3,6 @@
 //  BrewFeatureDoctor
 //
 
-import AppKit
 import BrewCore
 import BrewRepositoryInterfaces
 import BrewUIComponents
@@ -181,12 +180,6 @@ final class DoctorViewModel {
     }
 
     // MARK: - Intents
-
-    func copyDoctorOutput() {
-        guard let output = rawDoctorOutput else { return }
-        NSPasteboard.general.clearContents()
-        NSPasteboard.general.setString(output, forType: .string)
-    }
 
     func load(forceRefresh: Bool) async {
         await doctorRepository.load(forceRefresh: forceRefresh)

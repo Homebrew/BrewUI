@@ -465,6 +465,22 @@ struct DoctorViewModelTests {
         #expect(!viewModel.shouldFocusList)
     }
 
+    // MARK: - Copy output
+
+    @Test func `rawDoctorOutput is the loaded report's output`() {
+        let report = DoctorReport(issues: [], rawOutput: "Your system is ready to brew.")
+        let viewModel = Self.viewModel(repository: StubDoctorRepository(report: report))
+
+        #expect(viewModel.rawDoctorOutput == "Your system is ready to brew.")
+    }
+
+    /// Or the header offers to copy nothing.
+    @Test func `rawDoctorOutput is nil when the report has no output`() {
+        let viewModel = Self.viewModel(repository: StubDoctorRepository(report: DoctorReport(issues: [])))
+
+        #expect(viewModel.rawDoctorOutput == nil)
+    }
+
     // MARK: - lastCheckedAt
 
     @Test func `lastCheckedAt dates the report the repository holds`() {

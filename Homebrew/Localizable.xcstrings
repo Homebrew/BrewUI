@@ -1,1573 +1,1578 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Administrator password": {
-      "comment": "Askpass: secure password field label",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Administratorpasswort"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Administrator password" : {
+      "comment" : "Askpass: secure password field label",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administratorpasswort"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Mot de passe administrateur"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mot de passe administrateur"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "管理者のパスワード"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "管理者のパスワード"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Administratörslösenord"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "관리자 암호"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "관리자 암호"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пароль администратора"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Пароль адміністратора"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administratörslösenord"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Пароль администратора"
-          }
-        }
-      }
-    },
-    "Authenticate": {
-      "comment": "Askpass: submit the administrator password",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Authentifizieren"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "S’authentifier"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "認証"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autentisera"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "인증"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Підтвердити"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Подтвердить"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пароль адміністратора"
           }
         }
       }
     },
-    "Browse and search %lld+ packages": {
-      "comment": "Window subtitle, Discover; %lld is the approximate catalog size",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Über %lld Pakete entdecken"
+    "Authenticate" : {
+      "comment" : "Askpass: submit the administrator password",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Authentifizieren"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Plus de %lld paquets à découvrir"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "S’authentifier"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Explora y busca %lld+ paquetes"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld件のパッケージを確認・検索"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인증"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "패키지 %lld개 이상 둘러보기 및 검색"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подтвердить"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bläddra bland och sök i %lld+ paket"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autentisera"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "浏览并搜索 %lld 多个软件包"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "瀏覽並搜尋 %lld 多個套件"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Переглядайте та шукайте серед %lld+ пакетів"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Просмотр и поиск по каталогу (%lld+ пакетов)"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Підтвердити"
           }
         }
       }
     },
-    "Browse or search your installed packages": {
-      "comment": "Window subtitle, Installed",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Installierte Pakete ansehen oder durchsuchen"
+    "Browse and search %lld+ packages" : {
+      "comment" : "Window subtitle, Discover; %lld is the approximate catalog size",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über %lld Pakete entdecken"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Parcourir les paquets installés ou en rechercher un"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explora y busca %lld+ paquetes"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Explora o busca tus paquetes instalados"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Plus de %lld paquets à découvrir"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "インストール済みパッケージの確認・検索"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件のパッケージを確認・検索"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "설치된 패키지 둘러보기 및 검색"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "패키지 %lld개 이상 둘러보기 및 검색"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bläddra bland eller sök i dina installerade paket"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просмотр и поиск по каталогу (%lld+ пакетов)"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "浏览或搜索已安装的软件包"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bläddra bland och sök i %lld+ paket"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "瀏覽或搜尋已安裝的套件"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переглядайте та шукайте серед %lld+ пакетів"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Переглядайте або шукайте встановлені пакети"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浏览并搜索 %lld 多个软件包"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Просмотр и поиск установленных пакетов"
-          }
-        }
-      }
-    },
-    "Cancel": {
-      "comment": "Askpass: cancel administrator authentication",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abbrechen"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Annuler"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キャンセル"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avbryt"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "취소"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Скасувати"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Отмена"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "瀏覽並搜尋 %lld 多個套件"
           }
         }
       }
     },
-    "Check your Homebrew installation for problems": {
-      "comment": "Window subtitle, Doctor",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-Installation auf Probleme prüfen"
+    "Browse or search your installed packages" : {
+      "comment" : "Window subtitle, Installed",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installierte Pakete ansehen oder durchsuchen"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Vérifier l’installation de Homebrew"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explora o busca tus paquetes instalados"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Busca problemas en tu instalación de Homebrew"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Parcourir les paquets installés ou en rechercher un"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrewインストールの問題を確認"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール済みパッケージの確認・検索"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 설치의 문제 확인"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치된 패키지 둘러보기 및 검색"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kontrollera din installation av Homebrew efter problem"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просмотр и поиск установленных пакетов"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "检查 Homebrew 安装是否存在问题"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bläddra bland eller sök i dina installerade paket"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檢查 Homebrew 安裝是否有問題"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переглядайте або шукайте встановлені пакети"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Перевірте інсталяцію Homebrew на наявність проблем"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浏览或搜索已安装的软件包"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Проверка установки Homebrew"
-          }
-        }
-      }
-    },
-    "Clean Up…": {
-      "comment": "Tools menu: preview and run brew cleanup",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aufräumen …"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Nettoyer…"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "クリーンアップ…"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Очищення…"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Очистить…"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "瀏覽或搜尋已安裝的套件"
           }
         }
       }
     },
-    "Configuration": {
-      "comment": "Sidebar: brew config and environment",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konfiguration"
+    "Cancel" : {
+      "comment" : "Askpass: cancel administrator authentication",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Configuration"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Annuler"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Configuration"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Configuración"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "취소"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "管理"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "구성"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avbryt"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konfiguration"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "配置"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "配置"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Конфігурація"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Конфигурация"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скасувати"
           }
         }
       }
     },
-    "Could not select the Brewfile": {
-      "comment": "Title when the Brewfile picker cannot open the selected file",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Brewfile konnte nicht ausgewählt werden"
+    "Check your Homebrew installation for problems" : {
+      "comment" : "Window subtitle, Doctor",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-Installation auf Probleme prüfen"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не вдалося вибрати Brewfile"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca problemas en tu instalación de Homebrew"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Не удалось выбрать Brewfile"
-          }
-        }
-      }
-    },
-    "Discover": {
-      "comment": "Sidebar: browse and search the catalog",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Entdecken"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vérifier l’installation de Homebrew"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Découvrir"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrewインストールの問題を確認"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Discover"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 설치의 문제 확인"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Descubrir"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверка установки Homebrew"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "発見"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrollera din installation av Homebrew efter problem"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "둘러보기"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевірте інсталяцію Homebrew на наявність проблем"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Upptäck"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检查 Homebrew 安装是否存在问题"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "发现"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "探索"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Огляд"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Каталог"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "檢查 Homebrew 安裝是否有問題"
           }
         }
       }
     },
-    "Doctor": {
-      "comment": "Sidebar: brew doctor diagnostics",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
+    "Clean Up…" : {
+      "comment" : "Tools menu: preview and run brew cleanup",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufräumen …"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Doctor"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nettoyer…"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリーンアップ…"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить…"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doctor"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очищення…"
           }
         }
       }
     },
-    "Enter your password to allow this.": {
-      "comment": "Askpass: explains that the password allows the change",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gib dein Passwort ein, um dies zu erlauben."
+    "Configuration" : {
+      "comment" : "Sidebar: brew config and environment",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguration"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Saisissez votre mot de passe pour autoriser ces modifications."
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuration"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "許可するにはパスワードを入力してください。"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ange ditt lösenord för att tillåta detta."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Configuration"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 작업을 허용하려면 암호를 입력하세요."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "管理"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Введіть свій пароль, щоб дозволити це."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구성"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Для этого введите свой пароль."
-          }
-        }
-      }
-    },
-    "Homebrew Documentation": {
-      "comment": "Help menu",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-Dokumentation"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конфигурация"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Documentation de Homebrew"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguration"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Documentación de Homebrew"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конфігурація"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrewドキュメント"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 문서"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-dokumentation"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 文档"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 說明文件"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Документація Homebrew"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Документация Homebrew"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置"
           }
         }
       }
     },
-    "Homebrew can run code from the selected file. Choose a Brewfile you trust.": {
-      "comment": "Warning shown inside the Brewfile picker before installing",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew kann Code aus der ausgewählten Datei ausführen. Wähle ein Brewfile, dem du vertraust."
+    "Could not select the Brewfile" : {
+      "comment" : "Title when the Brewfile picker cannot open the selected file",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brewfile konnte nicht ausgewählt werden"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew може виконати код із вибраного файлу. Виберіть Brewfile, якому довіряєте."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось выбрать Brewfile"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew может выполнить код из выбранного файла. Выбирайте только Brewfile, которым доверяете."
-          }
-        }
-      }
-    },
-    "Homebrew environment & diagnostics": {
-      "comment": "Window subtitle, Configuration",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-Umgebung und Diagnosedaten"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Environnement et diagnostic de Homebrew"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Entorno y diagnóstico de Homebrew"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew環境&診断"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 환경 및 진단 정보"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-miljö och diagnostik"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 环境与诊断信息"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 環境與診斷資訊"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Середовище та діагностика Homebrew"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Окружение и диагностика Homebrew"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося вибрати Brewfile"
           }
         }
       }
     },
-    "Homebrew wants to make changes.": {
-      "comment": "Askpass: primary message, standard macOS authorization wording",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew möchte Änderungen vornehmen."
+    "Discover" : {
+      "comment" : "Sidebar: browse and search the catalog",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entdecken"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Homebrew souhaite apporter des modifications."
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discover"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrewが変更を加えようとしています。"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descubrir"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew vill göra ändringar."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Découvrir"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew가 변경하려고 합니다."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "発見"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Програма Homebrew хоче внести зміни."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "둘러보기"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew запрашивает разрешение на внесение изменений."
-          }
-        }
-      }
-    },
-    "Install": {
-      "comment": "Confirmation button in the Brewfile picker",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Installieren"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каталог"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Встановити"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upptäck"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Установить"
-          }
-        }
-      }
-    },
-    "Install from Brewfile…": {
-      "comment": "File menu: choose a Brewfile to install from",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aus Brewfile installieren …"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Огляд"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Встановити з Brewfile…"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发现"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Установить из Brewfile…"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探索"
           }
         }
       }
     },
-    "Installed": {
-      "comment": "Sidebar: installed packages",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Installiert"
+    "Doctor" : {
+      "comment" : "Sidebar: brew doctor diagnostics",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Paquets installés"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Installed"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Instalado"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Doctor"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "インストール済み"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "설치됨"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Installerade"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已安装"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已安裝"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Встановлені"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Установленные"
-          }
-        }
-      }
-    },
-    "OK": {
-      "comment": "Self-upgrade outcome alert: dismiss",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "OK"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "OK"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "OK"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "OK"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "확인"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "OK"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "好"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "好"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Гаразд"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ОК"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doctor"
           }
         }
       }
     },
-    "Report an Issue…": {
-      "comment": "Help menu: opens the GitHub issue form",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Problem melden …"
+    "Enter your password to allow this." : {
+      "comment" : "Askpass: explains that the password allows the change",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib dein Passwort ein, um dies zu erlauben."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Signaler un problème…"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Saisissez votre mot de passe pour autoriser ces modifications."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Informar de un problema…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "許可するにはパスワードを入力してください。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "問題の報告…"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 작업을 허용하려면 암호를 입력하세요."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "문제 신고…"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для этого введите свой пароль."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rapportera ett problem…"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ange ditt lösenord för att tillåta detta."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "反馈问题…"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "回報問題…"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Повідомити про проблему…"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сообщить о проблеме…"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введіть свій пароль, щоб дозволити це."
           }
         }
       }
     },
-    "Review and upgrade outdated packages": {
-      "comment": "Window subtitle, Upgrades",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Veraltete Pakete prüfen und aktualisieren"
+    "Homebrew can run code from the selected file. Choose a Brewfile you trust." : {
+      "comment" : "Warning shown inside the Brewfile picker before installing",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew kann Code aus der ausgewählten Datei ausführen. Wähle ein Brewfile, dem du vertraust."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Mettre à jour les paquets obsolètes"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew может выполнить код из выбранного файла. Выбирайте только Brewfile, которым доверяете."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Revisa y actualiza paquetes desactualizados"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "古いパッケージを確認してアップデート"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "구버전 패키지 검토 및 업그레이드"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Granska och uppgradera inaktuella paket"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "查看并升级有新版本的软件包"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檢視並升級可升級套件"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Переглядайте та оновлюйте застарілі пакети"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Список устаревших пакетов и их обновление"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew може виконати код із вибраного файлу. Виберіть Brewfile, якому довіряєте."
           }
         }
       }
     },
-    "Save Brewfile…": {
-      "comment": "File menu: save the installed packages as a Brewfile",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Brewfile speichern …"
+    "Homebrew Documentation" : {
+      "comment" : "Help menu",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-Dokumentation"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Enregistrer le Brewfile…"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documentación de Homebrew"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Brewfileを保存..."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Documentation de Homebrew"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Brewfile 저장…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrewドキュメント"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spara Brewfile…"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 문서"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Зберегти Brewfile..."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Документация Homebrew"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сохранить Brewfile…"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-dokumentation"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Документація Homebrew"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 文档"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 說明文件"
           }
         }
       }
     },
-    "Services": {
-      "comment": "Sidebar: read-only Homebrew service inventory",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dienste"
+    "Homebrew environment & diagnostics" : {
+      "comment" : "Window subtitle, Configuration",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-Umgebung und Diagnosedaten"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Services"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entorno y diagnóstico de Homebrew"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "サービス"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Environnement et diagnostic de Homebrew"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "서비스"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew環境&診断"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tjänster"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 환경 및 진단 정보"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "服务"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Окружение и диагностика Homebrew"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "服務"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-miljö och diagnostik"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сервіси"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Середовище та діагностика Homebrew"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Службы"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 环境与诊断信息"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 環境與診斷資訊"
           }
         }
       }
     },
-    "The upgrade helper is missing from this build of the Homebrew app.": {
-      "comment": "Shown when the bundled self-upgrade helper executable cannot be found",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In diesem Build der Homebrew-App fehlt das Hilfsprogramm für Updates."
+    "Homebrew wants to make changes." : {
+      "comment" : "Askpass: primary message, standard macOS authorization wording",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew möchte Änderungen vornehmen."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "L’utilitaire de mise à jour est absent de cette version de l’app Homebrew."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Homebrew souhaite apporter des modifications."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No se encuentra el asistente de actualización en esta compilación de la app de Homebrew."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrewが変更を加えようとしています。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrewアプリのこのビルドには、更新ヘルパーが含まれていません。"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew가 변경하려고 합니다."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 Homebrew 앱 빌드에 업그레이드 도우미가 없습니다."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew запрашивает разрешение на внесение изменений."
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uppgraderingshjälparen saknas i den här versionen av Homebrew-appen."
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew vill göra ändringar."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "此 Homebrew 应用构建缺少升级辅助程序。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "這個版本的 Homebrew App 缺少升級輔助程式。"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "У цій збірці програми Homebrew відсутній помічник оновлення."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "В этой сборке приложения Homebrew нет вспомогательной программы обновления."
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Програма Homebrew хоче внести зміни."
           }
         }
       }
     },
-    "Tools": {
-      "comment": "Menu bar: occasional Homebrew maintenance commands",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Werkzeuge"
+    "Install" : {
+      "comment" : "Confirmation button in the Brewfile picker",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installieren"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Outils"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установить"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ツール"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Інструменти"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Инструменты"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Встановити"
           }
         }
       }
     },
-    "Upgrades": {
-      "comment": "Sidebar: outdated packages",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Updates"
+    "Install from Brewfile…" : {
+      "comment" : "File menu: choose a Brewfile to install from",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Brewfile installieren …"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Mises à jour"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установить из Brewfile…"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Upgrades"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Actualizaciones"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アップデート"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "업그레이드"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uppgraderingar"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "升级"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "升級"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Оновлення"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Обновления"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Встановити з Brewfile…"
           }
         }
       }
     },
-    "View your Homebrew services": {
-      "comment": "Window subtitle, read-only Services tab",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew-Dienste ansehen"
+    "Installed" : {
+      "comment" : "Sidebar: installed packages",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installiert"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Vos services Homebrew"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installed"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrewサービスを確認"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instalado"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Homebrew 서비스 보기"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Paquets installés"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa dina tjänster i Homebrew"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール済み"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "查看你的 Homebrew 服务"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치됨"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "檢視你的 Homebrew 服務"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установленные"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Переглядайте ваші сервіси Homebrew"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installerade"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Просмотр служб Homebrew"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Встановлені"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已安装"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已安裝"
           }
         }
       }
     },
-    "Wait for the running Homebrew command to finish, then upgrade the Homebrew app.": {
-      "comment": "Shown when the self-upgrade is attempted while another brew command is still running",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Warte, bis der laufende Homebrew-Befehl abgeschlossen ist, und aktualisiere dann die Homebrew-App."
+    "OK" : {
+      "comment" : "Self-upgrade outcome alert: dismiss",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "machine_translated",
-            "value": "Attendez la fin de la commande Homebrew en cours, puis mettez à jour l’app Homebrew."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Espera a que termine el comando de Homebrew en ejecución y luego actualiza la app de Homebrew."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "OK"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "実行中のHomebrewコマンドが完了するのを待ってから、Homebrewアプリをアップデートしてください。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실행 중인 Homebrew 명령이 끝난 후 Homebrew 앱을 업그레이드하세요."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확인"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vänta tills det pågående Homebrew-kommandot är klart och uppgradera sedan Homebrew-appen."
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ОК"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "请等待当前 Homebrew 命令执行完毕，再升级 Homebrew 应用。"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "請等待執行中的 Homebrew 指令完成，再升級 Homebrew App。"
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гаразд"
           }
         },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Дочекайтеся завершення поточної команди Homebrew, а потім оновіть програму Homebrew."
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "好"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Дождитесь завершения текущей команды Homebrew, затем обновите приложение Homebrew."
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "好"
+          }
+        }
+      }
+    },
+    "Report an Issue…" : {
+      "comment" : "Help menu: opens the GitHub issue form",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Problem melden …"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informar de un problema…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Signaler un problème…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "問題の報告…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "문제 신고…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сообщить о проблеме…"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapportera ett problem…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повідомити про проблему…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "反馈问题…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "回報問題…"
+          }
+        }
+      }
+    },
+    "Review and upgrade outdated packages" : {
+      "comment" : "Window subtitle, Upgrades",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veraltete Pakete prüfen und aktualisieren"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa y actualiza paquetes desactualizados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mettre à jour les paquets obsolètes"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "古いパッケージを確認してアップデート"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구버전 패키지 검토 및 업그레이드"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список устаревших пакетов и их обновление"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Granska och uppgradera inaktuella paket"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переглядайте та оновлюйте застарілі пакети"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "查看并升级有新版本的软件包"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "檢視並升級可升級套件"
+          }
+        }
+      }
+    },
+    "Save Brewfile…" : {
+      "comment" : "File menu: save the installed packages as a Brewfile",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brewfile speichern …"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enregistrer le Brewfile…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brewfileを保存..."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brewfile 저장…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить Brewfile…"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spara Brewfile…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зберегти Brewfile..."
+          }
+        }
+      }
+    },
+    "Services" : {
+      "comment" : "Sidebar: read-only Homebrew service inventory",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dienste"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Services"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サービス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "서비스"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Службы"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tjänster"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервіси"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "服務"
+          }
+        }
+      }
+    },
+    "The upgrade helper is missing from this build of the Homebrew app." : {
+      "comment" : "Shown when the bundled self-upgrade helper executable cannot be found",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In diesem Build der Homebrew-App fehlt das Hilfsprogramm für Updates."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encuentra el asistente de actualización en esta compilación de la app de Homebrew."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’utilitaire de mise à jour est absent de cette version de l’app Homebrew."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrewアプリのこのビルドには、更新ヘルパーが含まれていません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Homebrew 앱 빌드에 업그레이드 도우미가 없습니다."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В этой сборке приложения Homebrew нет вспомогательной программы обновления."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgraderingshjälparen saknas i den här versionen av Homebrew-appen."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У цій збірці програми Homebrew відсутній помічник оновлення."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 Homebrew 应用构建缺少升级辅助程序。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這個版本的 Homebrew App 缺少升級輔助程式。"
+          }
+        }
+      }
+    },
+    "Tools" : {
+      "comment" : "Menu bar: occasional Homebrew maintenance commands",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkzeuge"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Outils"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツール"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инструменты"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Інструменти"
+          }
+        }
+      }
+    },
+    "Upgrades" : {
+      "comment" : "Sidebar: outdated packages",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updates"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upgrades"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mises à jour"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデート"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업그레이드"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновления"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uppgraderingar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оновлення"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "升级"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "升級"
+          }
+        }
+      }
+    },
+    "View your Homebrew services" : {
+      "comment" : "Window subtitle, read-only Services tab",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew-Dienste ansehen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vos services Homebrew"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrewサービスを確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew 서비스 보기"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просмотр служб Homebrew"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visa dina tjänster i Homebrew"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переглядайте ваші сервіси Homebrew"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "查看你的 Homebrew 服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "檢視你的 Homebrew 服務"
+          }
+        }
+      }
+    },
+    "Wait for the running Homebrew command to finish, then upgrade the Homebrew app." : {
+      "comment" : "Shown when the self-upgrade is attempted while another brew command is still running",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warte, bis der laufende Homebrew-Befehl abgeschlossen ist, und aktualisiere dann die Homebrew-App."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espera a que termine el comando de Homebrew en ejecución y luego actualiza la app de Homebrew."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Attendez la fin de la commande Homebrew en cours, puis mettez à jour l’app Homebrew."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行中のHomebrewコマンドが完了するのを待ってから、Homebrewアプリをアップデートしてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 중인 Homebrew 명령이 끝난 후 Homebrew 앱을 업그레이드하세요."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дождитесь завершения текущей команды Homebrew, затем обновите приложение Homebrew."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vänta tills det pågående Homebrew-kommandot är klart och uppgradera sedan Homebrew-appen."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дочекайтеся завершення поточної команди Homebrew, а потім оновіть програму Homebrew."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请等待当前 Homebrew 命令执行完毕，再升级 Homebrew 应用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請等待執行中的 Homebrew 指令完成，再升級 Homebrew App。"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.3"
 }

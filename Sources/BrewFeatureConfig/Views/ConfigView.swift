@@ -3,6 +3,8 @@
 //  BrewFeatureConfig
 //
 
+// NSPasteboard: SwiftUI has no API for a button to write to the clipboard.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewAccessibilityID
 import BrewCore

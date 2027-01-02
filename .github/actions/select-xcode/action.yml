@@ -1,0 +1,19 @@
+name: Select Xcode
+description: Selects the Xcode named in .xcode-version for the rest of the job, or fails if the runner lacks it.
+
+runs:
+  using: composite
+  steps:
+    - name: Select Xcode from .xcode-version
+      shell: bash -euo pipefail {0}
+      run: |
+        version="$(tr -d '[:space:]' < .xcode-version)"
+        developer_dir="/Applications/Xcode_${version}.app/Contents/Developer"
+        if [[ ! -d "${developer_dir}" ]]
+        then
+          echo "::error::Xcode ${version} from .xcode-version is not installed on this runner image. Installed:"
+          ls -d /Applications/Xcode*.app
+          exit 1
+        fi
+        sudo xcode-select --switch "${developer_dir}"
+        xcodebuild -version

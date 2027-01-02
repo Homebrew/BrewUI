@@ -3,6 +3,8 @@
 //  BrewFeatureConsole
 //
 
+// NSTextView: SwiftUI text cannot select across the whole console output the way Terminal does.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewAccessibilityID
 import BrewCore

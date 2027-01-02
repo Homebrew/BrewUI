@@ -3,6 +3,8 @@
 //  BrewFeatureConsole
 //
 
+// NSFont, NSColor and paragraph styles: the console draws attributed text in an NSTextView.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewCore
 import BrewUIComponents

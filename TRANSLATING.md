@@ -59,7 +59,8 @@ Terminal, the Homebrew documentation and bug reports, so the words they type int
 
 Most of these are shown with `Text(verbatim:)` or passed into `String(localized:)` as arguments, so
 translators rarely see them. If one appears inside a key, keep it exactly as written in your
-translation.
+translation. `scripts/localize verify` enforces this for `brew` commands, flags, `HOMEBREW_*`
+variables, `~/` paths, "Homebrew" and "Brewfile".
 
 | Term | Examples | Why |
 | --- | --- | --- |
@@ -90,6 +91,10 @@ grammar strictly needs, such as a particle in Japanese or Korean, and never infl
 
 When a term needs explaining, put the explanation in the translator comment on the key, not as a gloss
 in the translation.
+
+`scripts/localize verify` enforces this table: a translation of a key that uses one of these terms must
+contain it in English, ignoring case and plural endings. It cannot spot a gloss added alongside the
+term, so reviewers still check for those.
 
 ### Translate normally, and consistently
 

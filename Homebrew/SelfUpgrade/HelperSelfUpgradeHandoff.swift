@@ -3,6 +3,8 @@
 //  Brew
 //
 
+// NSApplication.terminate: the upgrade helper waits for this process to exit.
+// swiftlint:disable:next appkit_import
 import AppKit
 import BrewCore
 import BrewRepositories

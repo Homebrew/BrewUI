@@ -1,0 +1,144 @@
+name: Check screenshots
+
+on:
+  # `pull_request_target` has a write token, so this workflow must only ever run trusted
+  # base-branch code and must never checkout or execute pull request head code.
+  pull_request_target: # zizmor: ignore[dangerous-triggers] Labels fork PRs; no checkout or head code execution.
+    types:
+      - opened
+      - edited
+      - reopened
+      - synchronize
+      - ready_for_review
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash -euo pipefail {0}
+
+concurrency:
+  group: "check-screenshots-${{ github.event.pull_request.number }}"
+  cancel-in-progress: true
+
+jobs:
+  label:
+    # Labels and comments only. It never fails a check or closes a pull request: every API error
+    # becomes a warning.
+    if: >-
+      github.repository == 'Homebrew/BrewUI' &&
+      !github.event.pull_request.draft &&
+      github.event.pull_request.user.login != 'BrewTestBot' &&
+      github.event.pull_request.user.login != 'brew-commit-app[bot]' &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      # Labels and comments on a pull request go through the issues API, so they need issues: write.
+      issues: write
+      pull-requests: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      LABEL: needs screenshots
+      HAS_LABEL: ${{ contains(github.event.pull_request.labels.*.name, 'needs screenshots') }}
+      PR_TEMPLATE_URL: ${{ github.server_url }}/${{ github.repository }}/blob/main/.github/PULL_REQUEST_TEMPLATE.md
+    steps:
+      - name: Verify no checkout
+        run: |
+          if git -C "${GITHUB_WORKSPACE:?}" rev-parse --is-inside-work-tree &>/dev/null
+          then
+            echo "Refusing to run after a repository checkout in ${GITHUB_WORKSPACE}." >&2
+            exit 1
+          fi
+
+      - name: Check for screenshots
+        id: check
+        env:
+          # Bind PR-controlled strings as environment variables instead of interpolating them into
+          # shell code.
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if ! gh api --paginate "repos/${GITHUB_REPOSITORY:?}/pulls/${PR_NUMBER:?}/files" --jq '.[].filename' \
+            >"${RUNNER_TEMP:?}/changed-files"
+          then
+            echo "::warning::Could not list the changed files, so screenshots were not checked."
+            echo "needs_screenshots=unknown" >>"${GITHUB_OUTPUT:?}"
+            exit 0
+          fi
+
+          # Views, shared chrome and theme, asset catalogs, the app icon and menu commands all change
+          # what people see.
+          visible='^(Sources/(BrewFeature[^/]+|BrewUIComponents)/Views/|Sources/BrewUIComponents/(Chrome|Commands|Theme)/|Homebrew/(.+/)?Views/|Homebrew/.+Commands\.swift$|Homebrew/AppIcon\.icon/|.+\.xcassets/)'
+          if ! grep -qE "${visible}" "${RUNNER_TEMP}/changed-files"
+          then
+            echo "needs_screenshots=false" >>"${GITHUB_OUTPUT}"
+            exit 0
+          fi
+
+          # The Screenshots section runs from its heading to the next heading of the same level.
+          # Images, uploaded videos or an explicit "Not applicable" all satisfy it. The template's own
+          # HTML comments mention "Not applicable", so they are stripped first.
+          screenshots="$(
+            printf "%s\n" "${PR_BODY}" |
+              perl -0pe 's/<!--.*?-->//gs' |
+              awk '/^## /{inside = ($0 ~ /^## Screenshots/)} inside'
+          )"
+          if grep -qiE '<img|!\[|<video|user-attachments/assets/|not applicable' <<<"${screenshots}"
+          then
+            echo "needs_screenshots=false" >>"${GITHUB_OUTPUT}"
+          else
+            echo "needs_screenshots=true" >>"${GITHUB_OUTPUT}"
+          fi
+
+      - name: Update label and comment
+        if: steps.check.outputs.needs_screenshots == 'true' || steps.check.outputs.needs_screenshots == 'false'
+        env:
+          NEEDS_SCREENSHOTS: ${{ steps.check.outputs.needs_screenshots }}
+        run: |
+          # Another run or a maintainer may already have made the change, so a 404 counts as done and
+          # any other failure is only a warning.
+          gh_write() {
+            local output
+            if ! output="$(gh api "$@" 2>&1)"
+            then
+              grep -q "HTTP 404" <<<"${output}" || echo "::warning::gh api ${*:1:3} failed: ${output}"
+            fi
+          }
+
+          if ! comment_ids="$(
+            gh api --paginate "repos/${GITHUB_REPOSITORY:?}/issues/${PR_NUMBER:?}/comments" \
+              --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | contains("<!-- needs-screenshots -->"))) | .id'
+          )"
+          then
+            echo "::warning::Could not read the pull request comments, so the label and comment were left alone."
+            exit 0
+          fi
+
+          if [[ "${NEEDS_SCREENSHOTS}" == "true" ]]
+          then
+            if [[ "${HAS_LABEL}" != "true" ]]
+            then
+              gh_write --method POST "repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/labels" \
+                --raw-field "labels[]=${LABEL:?}"
+            fi
+            if [[ -z "${comment_ids}" ]]
+            then
+              gh_write --method POST "repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/comments" \
+                --raw-field body="$(
+                  cat <<COMMENT
+          <!-- needs-screenshots -->
+          This pull request changes what the app looks like, so please add before and after screenshots to the Screenshots section of the [pull request template](${PR_TEMPLATE_URL:?}). If nothing visible changes, replace the table with "Not applicable" and say why. The label is removed once the description is updated.
+          COMMENT
+                )"
+            fi
+          else
+            if [[ "${HAS_LABEL}" == "true" ]]
+            then
+              gh_write --method DELETE "repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/labels/needs%20screenshots"
+            fi
+            while IFS= read -r comment_id
+            do
+              [[ -n "${comment_id}" ]] || continue
+              gh_write --method DELETE "repos/${GITHUB_REPOSITORY}/issues/comments/${comment_id}"
+            done <<<"${comment_ids}"
+          fi
