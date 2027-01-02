@@ -1,0 +1,48 @@
+name: Pull request size
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review, labeled, unlabeled]
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash -euo pipefail {0}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  swift-lines:
+    name: Swift lines added
+    # Drafts are skipped so a fork contributor can open a dependent pull request before the one it
+    # builds on has merged. Marking it ready for review runs the check.
+    if: >-
+      !github.event.pull_request.draft &&
+      !contains(github.event.pull_request.labels.*.name, 'large pr approved')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      MAX_SWIFT_LINES: 1000
+      SIZE_DOCS_URL: ${{ github.server_url }}/${{ github.repository }}/blob/main/CONTRIBUTING.md#pull-request-size
+    steps:
+      - name: Count added Swift lines
+        run: |
+          added="$(
+            gh api --paginate "repos/${GITHUB_REPOSITORY:?}/pulls/${PR_NUMBER:?}/files" \
+              --jq '.[] | select(.filename | endswith(".swift")) | .additions' |
+              awk '{ sum += $1 } END { print sum + 0 }'
+          )"
+          echo "Added Swift lines: ${added} (limit ${MAX_SWIFT_LINES})" >>"${GITHUB_STEP_SUMMARY:?}"
+
+          if (( added > MAX_SWIFT_LINES ))
+          then
+            echo "::error::This pull request adds ${added} lines of Swift, over the ${MAX_SWIFT_LINES} line limit. Split it into smaller pull requests: ${SIZE_DOCS_URL}"
+            exit 1
+          fi

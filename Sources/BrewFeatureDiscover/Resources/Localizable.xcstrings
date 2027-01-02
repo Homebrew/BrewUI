@@ -563,7 +563,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caskar"
+            "value": "Casks"
           }
         },
         "ko": {
@@ -587,7 +587,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Каски"
+            "value": "Casks"
           }
         }
       }
@@ -994,13 +994,13 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Formules"
+            "value": "Formulae"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fórmulas"
+            "value": "Formulae"
           }
         },
         "zh-Hans": {
@@ -1018,7 +1018,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formler"
+            "value": "Formulae"
           }
         },
         "ko": {
@@ -1042,7 +1042,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Формулы"
+            "value": "Formulae"
           }
         }
       }
@@ -1869,7 +1869,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inga caskar matchar"
+            "value": "Inga casks matchar"
           }
         },
         "ko": {
@@ -1893,7 +1893,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет подходящих касков"
+            "value": "Нет подходящих casks"
           }
         }
       }
@@ -1975,13 +1975,13 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Aucune formule correspondante"
+            "value": "Aucune formula ne correspond"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ninguna fórmula coincide"
+            "value": "Ninguna formula coincide"
           }
         },
         "zh-Hans": {
@@ -1999,7 +1999,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inga formler matchar"
+            "value": "Inga formulae matchar"
           }
         },
         "ko": {
@@ -2023,7 +2023,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подходящих формул нет"
+            "value": "Подходящих formulae нет"
           }
         }
       }
@@ -2259,7 +2259,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Populära caskar"
+            "value": "Populära casks"
           }
         },
         "ko": {
@@ -2283,7 +2283,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Популярные каски"
+            "value": "Популярные casks"
           }
         }
       }
@@ -2300,13 +2300,13 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Formules populaires"
+            "value": "Formulae populaires"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fórmulas populares"
+            "value": "Formulae populares"
           }
         },
         "zh-Hans": {
@@ -2324,7 +2324,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Populära formler"
+            "value": "Populära formulae"
           }
         },
         "ko": {
@@ -2348,7 +2348,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Популярные формулы"
+            "value": "Популярные formulae"
           }
         }
       }
@@ -2365,19 +2365,19 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Installé à partir d’un binaire précompilé le %@"
+            "value": "Installé à partir d’une bottle le %@"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instalado desde binario precompilado — %@"
+            "value": "Instalado desde bottle — %@"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从预编译包安装 — %@"
+            "value": "从 bottle 安装 — %@"
           }
         },
         "zh-Hant": {
@@ -2389,7 +2389,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installerades från binärpaket: %@"
+            "value": "Installerades från bottle: %@"
           }
         },
         "ko": {
@@ -2413,7 +2413,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Установлено из готовой сборки — %@"
+            "value": "Установлено из bottle — %@"
           }
         }
       }

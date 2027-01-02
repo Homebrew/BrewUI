@@ -1547,7 +1547,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caskar"
+            "value": "Casks"
           }
         },
         "ko": {
@@ -1571,7 +1571,7 @@
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Каски"
+            "value" : "Casks"
           }
         }
       }
@@ -2173,13 +2173,13 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Formules"
+            "value": "Formulae"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fórmulas"
+            "value": "Formulae"
           }
         },
         "zh-Hans": {
@@ -2197,7 +2197,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formler"
+            "value": "Formulae"
           }
         },
         "ko": {
@@ -2221,7 +2221,7 @@
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Формулы"
+            "value" : "Formulae"
           }
         }
       }
@@ -2705,7 +2705,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keg-only（不链接到前缀目录）"
+            "value": "Keg-only"
           }
         },
         "zh-Hant": {
@@ -2717,7 +2717,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endast keg"
+            "value": "Keg-only"
           }
         },
         "ko": {
@@ -2735,13 +2735,13 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Лише Keg"
+            "value": "Keg-only"
           }
         },
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Без симлинков в основном каталоге"
+            "value" : "Keg-only"
           }
         }
       }
@@ -3828,19 +3828,19 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Installé à partir d’un binaire précompilé le %@"
+            "value": "Installé à partir d’une bottle le %@"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instalado desde binario precompilado — %@"
+            "value": "Instalado desde bottle — %@"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从预编译包安装 — %@"
+            "value": "从 bottle 安装 — %@"
           }
         },
         "zh-Hant": {
@@ -3852,7 +3852,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installerades från binärpaket: %@"
+            "value": "Installerades från bottle: %@"
           }
         },
         "ko": {
@@ -3876,7 +3876,7 @@
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Установлено из готовой сборки — %@"
+            "value" : "Установлено из bottle — %@"
           }
         }
       }
@@ -5431,7 +5431,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uppgraderar alla inaktuella caskar"
+            "value": "Uppgraderar alla inaktuella casks"
           }
         },
         "ko": {
@@ -5455,7 +5455,7 @@
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обновляет все устаревшие каски"
+            "value" : "Обновляет все устаревшие casks"
           }
         }
       }
@@ -5472,13 +5472,13 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Met à jour toutes les formules obsolètes."
+            "value": "Met à jour toutes les formulae obsolètes."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualiza todas las fórmulas desactualizadas"
+            "value": "Actualiza todas las formulae desactualizadas"
           }
         },
         "zh-Hans": {
@@ -5496,7 +5496,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uppgraderar alla inaktuella formler"
+            "value": "Uppgraderar alla inaktuella formulae"
           }
         },
         "ko": {
@@ -5520,7 +5520,7 @@
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обновляет все устаревшие формулы"
+            "value" : "Обновляет все устаревшие formulae"
           }
         }
       }

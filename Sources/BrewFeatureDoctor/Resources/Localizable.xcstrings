@@ -267,13 +267,13 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnose"
+            "value": "Doctor"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Diagnostic"
+            "value": "Doctor"
           }
         },
         "es": {
@@ -285,43 +285,43 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "诊断"
+            "value": "Doctor"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "診斷"
+            "value": "Doctor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostik"
+            "value": "Doctor"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "진단"
+            "value": "Doctor"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "診断"
+            "value": "Doctor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Діагностика "
+            "value": "Doctor"
           }
         },
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Диагностика"
+            "value" : "Doctor"
           }
         }
       }
@@ -332,13 +332,13 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gefundene Probleme"
+            "value": "Von Doctor gefundene Probleme"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Problèmes détectés par le diagnostic"
+            "value": "Problèmes détectés par Doctor"
           }
         },
         "es": {
@@ -350,43 +350,43 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "诊断问题"
+            "value": "Doctor 问题"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "診斷問題"
+            "value": "Doctor 問題"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostikproblem"
+            "value": "Doctor-problem"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "진단 문제"
+            "value": "Doctor 문제"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "診断で見つかった問題"
+            "value": "Doctor で見つかった問題"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проблеми діагностики "
+            "value": "Проблеми Doctor"
           }
         },
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Список проблем диагностики"
+            "value" : "Проблемы, найденные Doctor"
           }
         }
       }

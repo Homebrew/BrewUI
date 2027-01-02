@@ -1765,7 +1765,7 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Les services des formules installées s’afficheront ici."
+            "value": "Les services des formulae installées s’afficheront ici."
           }
         },
         "zh-Hans": {
@@ -1783,7 +1783,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tjänster från installerade formler visas här."
+            "value": "Tjänster från installerade formulae visas här."
           }
         },
         "ko": {
@@ -1801,13 +1801,13 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сервіси зі встановлених формул зʼявляться тут."
+            "value": "Сервіси зі встановлених formulae зʼявляться тут."
           }
         },
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Здесь появятся службы из установленных формул."
+            "value" : "Здесь появятся службы из установленных formulae."
           }
         }
       }

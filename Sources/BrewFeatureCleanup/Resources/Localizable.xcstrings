@@ -586,7 +586,7 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Ces formules ont été installées uniquement comme dépendances d’autres formules qui n’en ont plus besoin."
+            "value": "Ces formulae ont été installées uniquement comme dépendances d’autres formulae qui n’en ont plus besoin."
           }
         },
         "ja": {
@@ -598,13 +598,13 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Встановлено лише як залежності формул, яким вони більше не потрібні."
+            "value": "Встановлено лише як залежності formulae, яким вони більше не потрібні."
           }
         },
         "ru": {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эти пакеты были установлены только как зависимости и больше не нужны ни одной формуле."
+            "value" : "Эти пакеты были установлены только как зависимости formulae, которым они больше не нужны."
           }
         }
       }

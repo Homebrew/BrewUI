@@ -543,13 +543,13 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnose"
+            "value": "Doctor"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Diagnostic"
+            "value": "Doctor"
           }
         },
         "en-GB": {
@@ -567,43 +567,43 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "診断"
+            "value": "Doctor"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "진단"
+            "value": "Doctor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostik"
+            "value": "Doctor"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "诊断"
+            "value": "Doctor"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "診斷"
+            "value": "Doctor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Діагностика"
+            "value": "Doctor"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Диагностика"
+            "value": "Doctor"
           }
         }
       }
@@ -755,7 +755,7 @@
         "fr": {
           "stringUnit": {
             "state": "machine_translated",
-            "value": "Environnement et diagnostic"
+            "value": "Environnement et diagnostic de Homebrew"
           }
         },
         "es": {

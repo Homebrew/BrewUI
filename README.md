@@ -22,10 +22,13 @@ brew install --cask homebrew-app
 
 ## Homebrew configuration
 
-Put Homebrew options in `brew.env` and relaunch BrewUI after changing them. Shell aliases and
+Put Homebrew options in `brew.env` and relaunch the Homebrew app after changing them. Shell aliases and
 exported variables do not configure the app. See [Homebrew configuration](ARCHITECTURE.md#homebrew-configuration).
 
 ## 🛠️ Development
+
+Build and test with the latest release of Xcode. Older versions write the string catalogs differently,
+which shows up as unrelated changes in pull requests.
 
 After cloning:
 
@@ -45,56 +48,65 @@ The hook also runs BrewUILint over the production tree. If unresolved lint viola
 See [development setup](AGENTS.md#development-setup) for signing configuration, [conventions and testing](AGENTS.md#coding-conventions)
 for contributor guidance and [architecture](ARCHITECTURE.md) for system design.
 
+## 🤝 Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. It covers feature scope, what a
+pull request needs and the size limit.
+
 ## 🌍 Translations
 
-Translations are community-sourced and a partial one is welcome: any string without a translation
-falls back to English. Copy lives in one `Localizable.xcstrings` catalog per UI target, `Homebrew/`
-for the window, sidebar and menus, and `Resources/` in `BrewUIComponents` and each `BrewFeature*`
-package. Edit a catalog in Xcode. See [localisation](AGENTS.md#localisation) for the reasoning
-behind the steps below.
+Translations are community-sourced and a partial one is welcome. [TRANSLATING.md](TRANSLATING.md)
+walks through adding a language and translating strings, and its glossary lists the Homebrew terms
+that stay in English.
 
-### Adding a language
+## 🔍 Reviewing pull requests
 
-1. Open `Homebrew/Localizable.xcstrings`, press `+`, pick the language and translate at least one
-   string there. macOS only lists a language in the per-app picker under *Applications* in System
-   Settings when the app bundle ships it, so a language that exists only in a package catalog never
-   loads and `scripts/localize verify` fails. Adding it also records the language in `knownRegions`
-   in `Homebrew.xcodeproj`; commit that.
-2. Add the language to each package catalog you want to translate and do as much of it as you like.
-3. Never leave a translation blank. An empty value renders as empty text rather than falling back to
-   English, so delete the entry instead of clearing it. `verify` fails on a blank.
-4. Run `scripts/localize verify`, then `scripts/localize status` to see how far the language has got.
+This section is for Homebrew maintainers. The app's main maintainer is sometimes unavailable for a
+while, and most pull requests do not need Swift or macOS expertise to review, so any Homebrew
+maintainer can help keep them moving. What a pull request needs before it can merge depends on what
+it changes:
 
-### Translating a string
+| Change | Who can approve and merge | Before merging |
+| --- | --- | --- |
+| Translations and documentation | Any Homebrew maintainer | CI and the CodeRabbit review |
+| Bug fixes | Any Homebrew maintainer | The above, plus manual verification |
+| Features, enhancements and UX or UI changes | An Apple platform maintainer | Design and architecture review |
 
-1. Find the catalog that holds it:
-   `grep -rl "Run Again" Homebrew/Localizable.xcstrings Sources/*/Resources/Localizable.xcstrings`.
-2. Read the comment before translating. It says where the string appears and what each `%@` or
-   `%lld` stands for.
-3. Keep every format specifier the English has, and number them (`%1$@`, `%2$lld`) if your language
-   needs a different order. Nothing checks this for you and a mismatch shows the wrong value at
-   runtime.
-4. English needs only two plural forms, so the code picks between two keys itself (`1 package` and
-   `%lld packages`). A language with more categories varies the `%lld` key by plural
-   (*Vary By Plural* in Xcode) and translates `1 package` as well.
-5. Mark the string as reviewed once you are happy with it. One left in *Needs Review* still ships,
-   so the state is a note to yourself rather than a gate.
-6. Run `scripts/localize verify`.
+If a pull request mixes categories, it needs whatever the strictest one requires. If you are unsure
+which category it falls into, treat it as a feature.
 
-### Changing English copy
+### Translations and documentation
 
-The key is the English text, so rewording a string makes a new entry rather than editing one.
+1. Check the diff only touches what it should. A translation changes `.xcstrings` catalogs, and
+   `knownRegions` in `Homebrew.xcodeproj` when it adds a language. Documentation changes Markdown.
+   In a translation, check that the [glossary](TRANSLATING.md#glossary) terms are still in English.
+2. Wait for CI to pass. *Swift Quality* runs `scripts/localize verify`, which catches blank
+   translations and languages missing from the app catalog.
+3. Read the CodeRabbit review and check that each comment has been fixed or answered.
+4. Approve and merge.
 
-1. Change the literal in the Swift source, keeping `bundle: #bundle` and updating the `comment:` if
-   the meaning moved.
-2. Run `scripts/localize sync`, which an Xcode build does for you. It adds the new key and marks the
-   old one `"extractionState" : "stale"`, keeping its translations.
-3. Carry each translation over to the new key where the wording still means the same thing. Where it
-   does not, leave it behind so the string falls back to English until someone translates it again.
-4. Delete the stale entry once its translations have been carried over or discarded. Nothing fails
-   while one lingers, but a catalog full of them buries the entries still worth rescuing.
-5. Commit the `.xcstrings` changes with the code. CI compares the catalogs against the built sources
-   and fails if they have drifted.
+You do not need to read the language. A translation that is wrong in places is still better than
+falling back to English, and native speakers can correct it later.
+
+### Bug fixes
+
+Do the same checks, then confirm the fix in the app before approving:
+
+1. Follow [development setup](AGENTS.md#development-setup), build `main` in Xcode and reproduce the
+   bug using the steps in the pull request.
+2. Check out the pull request with `gh pr checkout <number>`, build it and confirm the bug is gone
+   and nothing nearby has broken.
+3. Check that the pull request adds a regression test, or explains why one is impractical.
+4. Approve and merge, noting in your review what you checked.
+
+If the fix changes how something looks or behaves beyond the bug itself, treat it as a feature.
+
+### Features, enhancements and UX or UI changes
+
+These need a review from a maintainer with Apple platform experience. They decide whether the change
+fits the app, follows the [architecture](ARCHITECTURE.md), [conventions](AGENTS.md#coding-conventions)
+and [design system](AGENTS.md#design-system), and works with the keyboard, VoiceOver and both
+appearances. Other maintainers are still welcome to review them and leave comments.
 
 ## 🚧 Status
 

@@ -3,9 +3,11 @@
 Read this file before working in the repository. It is the single source of agent guidance.
 [`CLAUDE.md`](CLAUDE.md) is a relative symlink to this file.
 
-Project overview, motivation, technology, installation, development and status live in
-[`README.md`](README.md). System structure and Homebrew configuration live in [`ARCHITECTURE.md`](ARCHITECTURE.md). Contributor
-workflows, coding conventions, testing and the [design system](#design-system) live here. Update the
+Project overview, motivation, technology, installation, development, review guidelines and status
+live in [`README.md`](README.md). The pull request process lives in
+[`CONTRIBUTING.md`](CONTRIBUTING.md) and the translation guide in [`TRANSLATING.md`](TRANSLATING.md).
+System structure and Homebrew configuration live in [`ARCHITECTURE.md`](ARCHITECTURE.md). Coding
+conventions, testing and the [design system](#design-system) live here. Update the
 relevant document when those change. Do not create separate memory logs, progress templates,
 tool-specific rule files or a documentation site.
 
@@ -18,8 +20,9 @@ tool-specific rule files or a documentation site.
   refactoring. Check active issues and the requested deliverable before implementing future work.
 - Surface ambiguous requirements and conflicts with documented decisions rather than guessing silently.
 - For bugs and regressions, use red-green TDD and change the fewest lines needed.
-- Prefer self-documenting code and brief comments for non-obvious behaviour. Code examples should
-  compile, include required imports and handle errors unless pseudocode is explicitly requested.
+- Prefer self-documenting code and follow [documentation and comments](#documentation-and-comments).
+  Code examples should compile, include required imports and handle errors unless pseudocode is
+  explicitly requested.
 - Use UK spelling without Oxford commas or em dashes, gender-neutral language and one space after
   sentences. Use title case for document titles and sentence case for section headings. Use relative
   Markdown links for repository documentation.
@@ -27,6 +30,26 @@ tool-specific rule files or a documentation site.
   without accumulating a chronological session history.
 - Inspect `git diff` and run checks appropriate to the change before reporting completion. Summarise
   what changed, why, validation results and anything not checked.
+
+### Documentation and comments
+
+Write code, comments and documentation in English, the project's working language. Agents tend to
+over-document: before opening a PR, cut generated prose down to what a maintainer needs.
+
+- **Comments:** document public and shared API whose purpose is not clear from its name, such as an
+  error enum. Otherwise comment only behaviour the code cannot explain itself, in one or two lines.
+  Do not narrate what the code does, record history or leave notes to reviewers.
+- **[ARCHITECTURE.md](ARCHITECTURE.md):** module boundaries, data flow and decisions that cut across
+  features, not how one feature is implemented. One paragraph per topic is usually enough.
+- **[README.md](README.md):** what the app does today, installation, development and the review
+  process. Never unreleased or in-progress features.
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** and **[TRANSLATING.md](TRANSLATING.md):** the pull request
+  process and the translation guide.
+- **AGENTS.md:** coding conventions, testing and the design system that contributors and agents must
+  follow.
+- **User-facing copy:** call the app "the Homebrew app" so it is not confused with the command-line
+  tool. "BrewUI" is the repository and project name only. Follow macOS wording patterns ("Homebrew wants to make changes. Enter your password to allow
+  this.") and avoid jargon such as "for sudo".
 
 ## Verify changing values
 
@@ -51,7 +74,9 @@ CI workflows and git hooks are the source of truth for executable enforcement.
   and non-Swift changes when no commit is being made.
 - After changing user-facing copy, run `scripts/localize sync` and commit the `.xcstrings` changes
   with the code. See [localisation](#localisation).
-- For UI changes, run `scripts/test-ui` and review the manual checks in [testing](#testing).
+- Run `scripts/test-ui` locally only when adding or changing UI tests, and then only those tests:
+  `scripts/test-ui -only-testing:BrewUITests/ConsoleUITests`. CI runs the full suite on every PR.
+  For other UI changes, do the manual checks in [testing](#testing).
 - Never run `scripts/test-e2e` unless explicitly asked. It uses real Homebrew and the network and
   installs and uninstalls `hello`. `scripts/test-ui` is the deterministic suite.
 - Fix failing checks before committing. Surface unrelated regressions or environment blockers;
@@ -64,6 +89,9 @@ When asked for a PR description, inspect the branch diff and commits against its
 and results and disclose AI assistance accurately. Do not invent issue links or validation.
 Return the description in chat unless the user requests a file. Include before and after screenshots
 for visible changes; explain when screenshots do not apply. Keep the template short.
+
+Before opening a PR, read [`CONTRIBUTING.md`](CONTRIBUTING.md) and follow it. Split changes over the
+size limit as described there rather than asking for the `large pr approved` label.
 
 ## Guardrails
 
@@ -102,8 +130,7 @@ strict SwiftLint validation. It also runs BrewUILint over the production tree. I
 fully staged files that the tools changed; if formatting changes a partially staged file, it blocks
 so that unstaged work is not accidentally committed. Package tests remain a separate check.
 
-Use [the PR template](.github/PULL_REQUEST_TEMPLATE.md), report actual validation and include before
-and after screenshots for visible changes. Keep each commit focused with an imperative subject.
+Keep each commit focused with an imperative subject.
 
 ## Coding conventions
 
@@ -119,10 +146,18 @@ Follow the [Swift API Design Guidelines](https://www.swift.org/documentation/api
   shared state is required and concurrency-safe.
 - Repositories fetch, parse and map source data. Put hard-coded guidance and display-only derived
   strings in presentation layers. Domain models must not acquire UI-facing extensions.
-- Keep AppKit bridges in the view layer; ViewModels do not import AppKit.
 - Extract repeated call sequences only when they express one shared operation at multiple call sites.
   Name the function for its intent and make component functions private when they have no other callers.
 - Prefer Foundation and SwiftUI; justify additional packages in `Package.swift` and lock versions.
+
+### Platform APIs
+
+- Use SwiftUI and the newest SwiftUI and macOS APIs the deployment target supports. Use AppKit only
+  when SwiftUI cannot meet a requirement.
+- Strictly no AppKit or Cocoa in ViewModels or non-UI layers, such as domain models, repositories,
+  commands, networking and services.
+- In views and app code, give each AppKit import a one-line comment saying why.
+- Do not use APIs deprecated on the deployment target.
 
 ### Presentation and errors
 
@@ -164,8 +199,9 @@ scripts/test-ui
 ```
 
 `scripts/test` runs both Swift packages, BrewKit and BrewUILint, matching CI. `scripts/test-ui`
-runs the deterministic `Brew-UI` plan. It opens real windows: keep the screen unlocked and avoid
-using the keyboard or mouse during the run. See [troubleshooting UI tests](#test-troubleshooting).
+runs the deterministic `Brew-UI` plan, which CI runs in full on every PR. Locally, run only the UI
+tests you added or changed, with `-only-testing:`. It opens real windows: keep the screen unlocked
+and avoid using the keyboard or mouse during the run. See [troubleshooting UI tests](#test-troubleshooting).
 For visible changes, also check keyboard navigation, VoiceOver, light/dark appearance and the relevant
 manual workflow. Include actual results and any checks not run in the PR.
 
@@ -211,7 +247,7 @@ between runs to avoid rebuilding SwiftSyntax.
 
 The app follows the macOS language, including the per-app language under *Applications* in System
 Settings, and falls back to English for each untranslated string, so a partially translated language
-is fine to ship. Homebrew's own console output is always English.
+is fine to ship. Homebrew's own console output is always English. Do not add an in-app language picker.
 
 ### Translating
 
@@ -219,8 +255,9 @@ Each UI target keeps its strings in a `Localizable.xcstrings` catalog: `Homebrew
 sidebar and menus, and `Resources/` in `BrewUIComponents` and each `BrewFeature*` package. The key is
 the English copy, and each entry's comment says where it appears and what any `%@` or `%lld` stands
 for. Add a language in Xcode with `+`, or by hand as a `localizations` entry on the string.
-[Translations](README.md#-translations) in the README walks a contributor through adding a language,
-translating a string and changing English copy.
+[`TRANSLATING.md`](TRANSLATING.md) walks a contributor through adding a language, translating a
+string and changing English copy. Its [glossary](TRANSLATING.md#glossary) says which Homebrew terms
+stay in English.
 
 - macOS only lists a language in the per-app picker if the app bundle ships it, so
   `Homebrew/Localizable.xcstrings` needs a translation in your language before the package catalogs
@@ -776,8 +813,8 @@ Follows an 8pt base grid, with a 4pt half-step for tight internal spacing.
 | `spacing.xxl` | `32pt` | Empty state vertical margins |
 | `layout.sidebarWidth` | `220pt` | Default sidebar width |
 | `layout.inspectorWidth` | `280pt` | Detail inspector panel width |
-| `layout.minWindowWidth` | `800pt` | Minimum supported window width |
-| `layout.minWindowHeight` | `520pt` | Minimum supported window height |
+| `layout.minWindowWidth` | `820pt` | Minimum supported window width |
+| `layout.minWindowHeight` | `680pt` | Minimum supported window height |
 
 ---
 
