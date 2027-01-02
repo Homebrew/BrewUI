@@ -48,184 +48,16 @@ The hook also runs BrewUILint over the production tree. If unresolved lint viola
 See [development setup](AGENTS.md#development-setup) for signing configuration, [conventions and testing](AGENTS.md#coding-conventions)
 for contributor guidance and [architecture](ARCHITECTURE.md) for system design.
 
-## 🧭 Feature scope
+## 🤝 Contributing
 
-Before 1.0 the app favours the everyday flows (discover, install, upgrade, uninstall and diagnose)
-over power-user features.
-
-- Build the smallest version that achieves the goal, then iterate.
-- Change layout gradually, one visual change per pull request.
-- Support performance changes with traces or measurements from the path that is actually slow. Do not
-  add caches or indexes that duplicate existing state without them.
-
-## ✅ Pull request expectations
-
-Every pull request should be ready for a maintainer to review when you open it:
-
-- **Run it on a Mac.** Build the change and check the affected workflow by hand. A pull request that
-  has never run is not ready for review.
-- **Show visible changes.** Include before and after screenshots, or a short video for an
-  interaction.
-- **Describe it.** Fill in the [pull request template](.github/PULL_REQUEST_TEMPLATE.md) with what
-  changed, why and how you checked it. Say if AI helped, and check its output yourself.
-- **Get CI green before asking for review.** Run the [Swift quality](AGENTS.md#swift-quality) checks
-  and `scripts/test` locally first. If a check fails for a reason outside your change, say so.
-- **Look for duplicates.** Search [open pull requests](https://github.com/Homebrew/BrewUI/pulls)
-  first and build on an existing one rather than opening a second.
-
-## 📏 Pull request size
-
-Keep each pull request to 1000 added lines of Swift or fewer. The *Swift lines added* check counts
-lines added across every `.swift` file, tests and fixtures included, and fails above the limit.
-Removed lines, string catalogs and documentation do not count, so delete as much as you like.
-
-Small pull requests get reviewed sooner, are easier to verify by hand and are easier to revert. When a
-change is bigger than that, split it into pull requests that each build, pass tests and are safe to
-ship on their own.
-
-### Splitting a large feature
-
-Some features are big by nature. Land them in pieces, each of which is reachable in the app when it
-merges. Code that nothing in the app reaches yet is reported as unused by
-[dead-code analysis](AGENTS.md#dead-code-analysis).
-
-1. **Write down the plan.** Put it in the first pull request's description, or in a gist that pull
-   request links to, listing each pull request you intend to open. Later pull requests link back to
-   it. An Apple platform maintainer reviews the plan along with the first pull request, so agreeing
-   the design does not wait for the whole feature.
-2. **Refactors first.** Reshape existing code in its own pull request, with no change in behaviour.
-3. **Smallest complete version.** One pull request that goes all the way from the repository to the
-   sidebar entry or menu command while doing as little as possible. A new tab might only list what
-   it shows, with no detail pane or actions yet.
-4. **Extend it a slice at a time.** Each later pull request adds one capability through every layer
-   it touches, such as the detail pane, then the actions, then any settings.
-
-Keep tests in the same pull request as the code they cover.
-
-### Stacking pull requests
-
-If you can push branches to this repository, use GitHub's
-[stacked pull requests](https://docs.github.com/en/pull-requests/get-started/about-stacked-prs). Each
-pull request in a stack is diffed against the one below it, so the size check counts each layer on
-its own.
-
-GitHub does not support stacks across forks, so from a fork:
-
-1. Open the first pull request against `main` as usual.
-2. Open each pull request that builds on it against `main` as a **draft**, and say which pull
-   request it depends on and which commits are new. The size check skips drafts.
-3. Once the pull request below has merged, rebase onto `main` and mark the draft ready for review.
-   The size check then counts only what is left.
-
-### Exceptions
-
-Mechanical changes such as a formatter upgrade or a rename across the codebase can be larger. A
-maintainer can add the `large pr approved` label to skip the check; say why in the pull request.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. It covers feature scope, what a
+pull request needs and the size limit.
 
 ## 🌍 Translations
 
-Translations are community-sourced and a partial one is welcome: any string without a translation
-falls back to English. Copy lives in one `Localizable.xcstrings` catalog per UI target, `Homebrew/`
-for the window, sidebar and menus, and `Resources/` in `BrewUIComponents` and each `BrewFeature*`
-package. Edit a catalog in Xcode. See [localisation](AGENTS.md#localisation) for the reasoning
-behind the steps below.
-
-### Adding a language
-
-1. Open `Homebrew/Localizable.xcstrings`, press `+`, pick the language and translate at least one
-   string there. macOS only lists a language in the per-app picker under *Applications* in System
-   Settings when the app bundle ships it, so a language that exists only in a package catalog never
-   loads and `scripts/localize verify` fails. Adding it also records the language in `knownRegions`
-   in `Homebrew.xcodeproj`; commit that.
-2. Add the language to each package catalog you want to translate and do as much of it as you like.
-3. Never leave a translation blank. An empty value renders as empty text rather than falling back to
-   English, so delete the entry instead of clearing it. `verify` fails on a blank.
-4. Run `scripts/localize verify`, then `scripts/localize status` to see how far the language has got.
-
-### Translating a string
-
-1. Find the catalog that holds it:
-   `grep -rl "Run Again" Homebrew/Localizable.xcstrings Sources/*/Resources/Localizable.xcstrings`.
-2. Read the comment before translating. It says where the string appears and what each `%@` or
-   `%lld` stands for. Check the [glossary](#glossary) for Homebrew terms that stay in English.
-3. Keep every format specifier the English has, and number them (`%1$@`, `%2$lld`) if your language
-   needs a different order. Nothing checks this for you and a mismatch shows the wrong value at
-   runtime.
-4. English needs only two plural forms, so the code picks between two keys itself (`1 package` and
-   `%lld packages`). A language with more categories varies the `%lld` key by plural
-   (*Vary By Plural* in Xcode) and translates `1 package` as well.
-5. Mark the string as reviewed once you are happy with it. One left in *Needs Review* still ships,
-   so the state is a note to yourself rather than a gate.
-6. Run `scripts/localize verify`.
-
-### Changing English copy
-
-The key is the English text, so rewording a string makes a new entry rather than editing one.
-
-1. Change the literal in the Swift source, keeping `bundle: #bundle` and updating the `comment:` if
-   the meaning moved.
-2. Run `scripts/localize sync`, which an Xcode build does for you. It adds the new key and marks the
-   old one `"extractionState" : "stale"`, keeping its translations.
-3. Carry each translation over to the new key where the wording still means the same thing. Where it
-   does not, leave it behind so the string falls back to English until someone translates it again.
-4. Delete the stale entry once its translations have been carried over or discarded. Nothing fails
-   while one lingers, but a catalog full of them buries the entries still worth rescuing.
-5. Commit the `.xcstrings` changes with the code. CI compares the catalogs against the built sources
-   and fails if they have drifted.
-
-### Glossary
-
-Homebrew is an English command-line tool and the app is a window onto it. People move between the app,
-Terminal, the Homebrew documentation and bug reports, so the words they type into `brew` and the words
-`brew` prints must look the same everywhere. Use this glossary to decide what to translate.
-
-#### Never translate
-
-Most of these are shown with `Text(verbatim:)` or passed into `String(localized:)` as arguments, so
-translators rarely see them. If one appears inside a key, keep it exactly as written in your
-translation.
-
-| Term | Examples | Why |
-| --- | --- | --- |
-| `brew` commands, subcommands and flags | `brew install`, `brew doctor`, `brew cleanup`, `--cask` | People type these |
-| The kind badges | `FORMULA`, `CASK` | Homebrew keywords, matching `--formula` and `--cask` |
-| Package, tap and service names | `wget`, `homebrew/core`, `postgresql@16` | Identifiers |
-| Versions, paths and file names | `1.2.3`, `/opt/homebrew`, `~/.homebrew/brew.env` | Identifiers |
-| Environment variables | `HOMEBREW_PREFIX`, `HOMEBREW_NO_AUTO_UPDATE` | Identifiers |
-| Anything Homebrew printed | `brew doctor` findings, console output, caveats, package descriptions | It changes between Homebrew releases and must match what people report and search for |
-| The product name | **Homebrew** | Say "the Homebrew app", translating only "app", so it is not confused with the command-line tool. "BrewUI" is only the repository name and never appears in the app |
-
-#### Keep the Homebrew term in English inside a translated sentence
-
-These are Homebrew's own words with specific meanings. Translate the sentence around them but keep the
-term itself in English, so it matches the command line and the documentation. Adapt only what your
-grammar strictly needs, such as a particle in Japanese or Korean, and never inflect the term itself.
-
-| Term | Meaning in Homebrew |
-| --- | --- |
-| formula, formulae | A package built from source or installed from a bottle (`brew install <formula>`) |
-| cask, casks | A package that installs a macOS app or binary (`brew install --cask`) |
-| tap | A third-party repository of formulae and casks (`brew tap`) |
-| bottle | A precompiled binary package. "Poured from bottle" means installed from one |
-| keg, keg-only | The installed directory of a formula. Keg-only formulae are not linked into the prefix |
-| Cellar | Where kegs are installed |
-| Brewfile | The file `brew bundle` reads and writes |
-| Doctor | The tab named after `brew doctor`. It stays "Doctor" in every language |
-
-When a term needs explaining, put the explanation in the translator comment on the key, not as a gloss
-in the translation.
-
-#### Translate normally, and consistently
-
-Everyday words are translated, even when they share a name with a command. Use the same translation for
-a word everywhere in your language.
-
-| Term | Note |
-| --- | --- |
-| Installed, Outdated, Deprecated | Including the upper-case badges `INSTALLED`, `OUTDATED` and `DEPRECATED` |
-| Install, Uninstall, Upgrade, Upgrade All | Buttons and menu items, not the `brew` commands |
-| Pinned, Dependencies, Services | Plain descriptions, even though `brew pin` and `brew services` exist |
-| Clean Up, Discover, Configuration | Menu items and tab names |
+Translations are community-sourced and a partial one is welcome. [TRANSLATING.md](TRANSLATING.md)
+walks through adding a language and translating strings, and its glossary lists the Homebrew terms
+that stay in English.
 
 ## 🔍 Reviewing pull requests
 
@@ -247,7 +79,7 @@ which category it falls into, treat it as a feature.
 
 1. Check the diff only touches what it should. A translation changes `.xcstrings` catalogs, and
    `knownRegions` in `Homebrew.xcodeproj` when it adds a language. Documentation changes Markdown.
-   In a translation, check that the [glossary](#glossary) terms are still in English.
+   In a translation, check that the [glossary](TRANSLATING.md#glossary) terms are still in English.
 2. Wait for CI to pass. *Swift Quality* runs `scripts/localize verify`, which catches blank
    translations and languages missing from the app catalog.
 3. Read the CodeRabbit review and check that each comment has been fixed or answered.

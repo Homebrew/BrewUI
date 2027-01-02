@@ -30,7 +30,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       PR_NUMBER: ${{ github.event.pull_request.number }}
       MAX_SWIFT_LINES: 1000
-      SIZE_DOCS_URL: ${{ github.server_url }}/${{ github.repository }}/blob/main/README.md#-pull-request-size
+      SIZE_DOCS_URL: ${{ github.server_url }}/${{ github.repository }}/blob/main/CONTRIBUTING.md#pull-request-size
     steps:
       - name: Count added Swift lines
         run: |

@@ -3,8 +3,9 @@
 Read this file before working in the repository. It is the single source of agent guidance.
 [`CLAUDE.md`](CLAUDE.md) is a relative symlink to this file.
 
-Project overview, motivation, technology, installation, development, the pull request process,
-review guidelines, translation and status live in [`README.md`](README.md).
+Project overview, motivation, technology, installation, development, review guidelines and status
+live in [`README.md`](README.md). The pull request process lives in
+[`CONTRIBUTING.md`](CONTRIBUTING.md) and the translation guide in [`TRANSLATING.md`](TRANSLATING.md).
 System structure and Homebrew configuration live in [`ARCHITECTURE.md`](ARCHITECTURE.md). Coding
 conventions, testing and the [design system](#design-system) live here. Update the
 relevant document when those change. Do not create separate memory logs, progress templates,
@@ -40,8 +41,10 @@ over-document: before opening a PR, cut generated prose down to what a maintaine
   Do not narrate what the code does, record history or leave notes to reviewers.
 - **[ARCHITECTURE.md](ARCHITECTURE.md):** module boundaries, data flow and decisions that cut across
   features, not how one feature is implemented. One paragraph per topic is usually enough.
-- **[README.md](README.md):** what the app does today, installation, the contribution and review
-  process and translation. Never unreleased or in-progress features.
+- **[README.md](README.md):** what the app does today, installation, development and the review
+  process. Never unreleased or in-progress features.
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** and **[TRANSLATING.md](TRANSLATING.md):** the pull request
+  process and the translation guide.
 - **AGENTS.md:** coding conventions, testing and the design system that contributors and agents must
   follow.
 - **User-facing copy:** call the app "the Homebrew app" so it is not confused with the command-line
@@ -87,9 +90,7 @@ and results and disclose AI assistance accurately. Do not invent issue links or 
 Return the description in chat unless the user requests a file. Include before and after screenshots
 for visible changes; explain when screenshots do not apply. Keep the template short.
 
-Before opening a PR, read the README's [feature scope](README.md#-feature-scope),
-[pull request expectations](README.md#-pull-request-expectations) and
-[pull request size](README.md#-pull-request-size) sections and follow them. Split changes over the
+Before opening a PR, read [`CONTRIBUTING.md`](CONTRIBUTING.md) and follow it. Split changes over the
 size limit as described there rather than asking for the `large pr approved` label.
 
 ## Guardrails
@@ -254,10 +255,9 @@ Each UI target keeps its strings in a `Localizable.xcstrings` catalog: `Homebrew
 sidebar and menus, and `Resources/` in `BrewUIComponents` and each `BrewFeature*` package. The key is
 the English copy, and each entry's comment says where it appears and what any `%@` or `%lld` stands
 for. Add a language in Xcode with `+`, or by hand as a `localizations` entry on the string.
-[Translations](README.md#-translations) in the README walks a contributor through adding a language,
-translating a string and changing English copy.
-
-The README [glossary](README.md#glossary) says which Homebrew terms stay in English.
+[`TRANSLATING.md`](TRANSLATING.md) walks a contributor through adding a language, translating a
+string and changing English copy. Its [glossary](TRANSLATING.md#glossary) says which Homebrew terms
+stay in English.
 
 - macOS only lists a language in the per-app picker if the app bundle ships it, so
   `Homebrew/Localizable.xcstrings` needs a translation in your language before the package catalogs
